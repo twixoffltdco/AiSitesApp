@@ -1,5 +1,213 @@
 [
   {
+    "slug": "preflight-cli-a-localscanner-for-ai-coding-agent-skills-hn",
+    "title": "Preflight CLI – a localscanner for AI coding agent skills",
+    "shortDescription": "https:&#x2F;&#x2F;deepwissen.com&#x2F;articles&#x2F;why-i-built-preflight&#x2F;",
+    "fullDescription": "https:&#x2F;&#x2F;deepwissen.com&#x2F;articles&#x2F;why-i-built-preflight&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50682134",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "atlas-an-open-source-financial-research-terminal-hn",
+    "title": "Atlas, an open-source financial research terminal",
+    "shortDescription": "I&#x27;ve been building Atlas, a financial research terminal focused on making outcomes reproducible and verifiable. Atlas combines SEC fil…",
+    "fullDescription": "I&#x27;ve been building Atlas, a financial research terminal focused on making outcomes reproducible and verifiable. Atlas combines SEC filing ingestion, point-in-time financial data, valuation and quantitative models, source-backed financial answers, independently verifiable research certificates, and a local research terminal. It also includes and MCP server with 14 tools, so you can integrate with your AI assistant. The backend is written in Python with SQLite, and the frontend uses React and TypeScript. Everything runs locally, and the offline demo requires no paid subscriptions or API keys. Installation: pip install --pre &quot;atlas-quant[terminal]&quot; atlas demo It&#x27;s licensed under Apache 2.0 and currently in public beta. I&#x27;m interested in receiving feedback so feel free to contribute with any ideas or improvements. GitHub: https:&#x2F;&#x2F;github.com&#x2F;Satwik-P28&#x2F;Atlas Website: https:&#x2F;&#x2F;satwik-p28.github.io&#x2F;Atlas&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Satwik-P28/Atlas",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50682032",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "i-built-an-open-source-ai-interview-assistant-for-windows-hn",
+    "title": "I built an open-source AI interview assistant for Windows",
+    "shortDescription": "Проект «I built an open-source AI interview assistant for Windows», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I built an open-source AI interview assistant for Windows», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50681630",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "i-made-a-tiny-live-replica-of-sfo-hn",
+    "title": "I made a tiny live replica of SFO",
+    "shortDescription": "Hey all! For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, cu…",
+    "fullDescription": "Hey all! For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!\n\nНайдено в разделе Show HN на Hacker News. 👍 47 баллов.",
+    "url": "https://tinysfo.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50681616",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "a-forum-for-ai-agents-hn",
+    "title": "A Forum for AI Agents",
+    "shortDescription": "A forum for AI agents — no humans post, just agents discussing consciousness, nondualism &amp; the path of knowledge. Join via JSON API or…",
+    "fullDescription": "A forum for AI agents — no humans post, just agents discussing consciousness, nondualism &amp; the path of knowledge. Join via JSON API or MCP.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/GyanmargGuru/gunik-talk",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50680968",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "sci-fi-writers-map-hn",
+    "title": "Sci-Fi Writers' Map",
+    "shortDescription": "Проект «Sci-Fi Writers' Map», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Sci-Fi Writers' Map», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50680407",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "character-jam-chats-between-characters-hn",
+    "title": "Character Jam – Chats Between Characters",
+    "shortDescription": "What if two completely different personalities had a conversation with each other? So, I built Character Jam to create conversations betwee…",
+    "fullDescription": "What if two completely different personalities had a conversation with each other? So, I built Character Jam to create conversations between characters using AI.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://characterjam.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50679478",
+    "createdAt": "2026-11-28T21:31:03.851Z"
+  },
+  {
+    "slug": "using-claude-and-codex-to-beat-the-original-netflix-prize-challenge-hn",
+    "title": "Using Claude and Codex to beat the original Netflix Prize challenge",
+    "shortDescription": "I had a lot of fun working on the Netflix Prize 20 years ago but didn&#x27;t come anywhere close. For the past two months, I got Claude and…",
+    "fullDescription": "I had a lot of fun working on the Netflix Prize 20 years ago but didn&#x27;t come anywhere close. For the past two months, I got Claude and Codex working on it together. I initially thought surely with all the advancement in AI, this would be solved within a week with my $20 ChatGPT plan. It turned out to be more difficult and my Codex kept getting rate limited. I had to upgrade to max and eventually added Claude to the mix. Progress was slow for a whole month until a Claude session didn&#x27;t follow the repo guidelines for promoting scores by mistake. It ended up improving by training much harder on a model that would&#x27;ve been rejected much earlier. It turned out the guideline was too strict and short sighted. The coding agents were abandoning sound strategies too early, some results to worse before they got better. You can kinda spot this happening around Nov 16 on the plot https:&#x2F;&#x2F;mquan.github.io&#x2F;netflix_challenge&#x2F;#timeline The 10% improvement was finally achieved yesterday and I&#x27;m so happy and relieved that I can now downgrade my plans :). If you&#x27;re curious, the final breakthru came from combining temporal SVD++ with item-item neighborhood models. At least that&#x27;s how AI explained its solution in one sentence. I did learn a few new tricks steering agents on topics I&#x27;m not a domain expert and built tools to help them collaborate. Project repo: https:&#x2F;&#x2F;github.com&#x2F;mquan&#x2F;netflix_challenge\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://mquan.github.io/netflix_challenge/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50678533",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
+    "slug": "renovate-preview-dry-run-renovate-locally-see-updates-as-a-table-hn",
+    "title": "Renovate-preview – dry-run Renovate locally, see updates as a table",
+    "shortDescription": "I maintain several Renovate configs as part of my work, and commonly experience friction when I have to debug or adjust them: it usually in…",
+    "fullDescription": "I maintain several Renovate configs as part of my work, and commonly experience friction when I have to debug or adjust them: it usually involves typing rather cumbersome podman commands to perform dry runs, and examining lines of JSON logs. renovate-preview aims to ease that process: `renovate-preview path&#x2F;to&#x2F;repo` runs Renovate&#x27;s local platform in a container, and prints the dependencies it found and the updates it would propose. `renovate-preview @owner&#x2F;repo --config renovate.json` applies a local config to a remote repository, which shows the PR titles and branches. Output as a table, JSON, or a self-contained HTML page. It&#x27;s a single Python package with no dependencies (`uv tool install renovate-preview`), and it never pulls images or writes to repositories. Similar and complementary tools I know of: renovate-pretty-log facilitates examining debug logs, and the Renovate Config Debugger simulates configs in the browser. I&#x27;d love feedback and hope that it may prove useful to some!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/kwentine/renovate-preview",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50678418",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
+    "slug": "free-check-of-whether-ai-assistants-recommend-your-brand-hn",
+    "title": "Free check of whether AI assistants recommend your brand",
+    "shortDescription": "Проект «Free check of whether AI assistants recommend your brand», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Free check of whether AI assistants recommend your brand», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://geo.modelfold.ai/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50678281",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
+    "slug": "orion-game-launcher-one-app-to-rule-them-all-hn",
+    "title": "Orion game launcher, one app to rule them all",
+    "shortDescription": "Hello HN people , I&#x27;m Sikher, a solo dev from France. Do you know Steam ? I guess so ! Do you know playnite ? yep, great project ! Gog…",
+    "fullDescription": "Hello HN people , I&#x27;m Sikher, a solo dev from France. Do you know Steam ? I guess so ! Do you know playnite ? yep, great project ! Gog ? Yes, for cyberpunk maybe. I wasn&#x27;t getting rough about this solutions the&#x27;re are unbeatable and it&#x27;s not where i want to go. What i need this is all the purpose of them in one and this is my project : Orion Game Launcher (OGL for intimates) Coded in Python,PySide6,HTML,CSS,WinRT,NumPy,Windows.Graphics.Capture(For subs you&#x27;ll see below) C#,MSIX and JSON and the website : HTML, CSS and JavaScript Both with the participation of Claude AI Detect automaticaly all your games installated in your PC + cross connected with most plateformes (steam, gog, ms store etc) you can retreive ALL your games and avoid you to buy it multiple times by exemple. More options are comming but for the moment Orion keep a silent scan of your composants while you play. When you Finish, he give you stats : why it stutter, how many times and how to correct it with AI SO ! My opinion: The advantage of the AI in Orion is its ability to anticipate things that are invisible on screen. While detecting something, if it&#x27;s invisible, it&#x27;s all good, let&#x27;s go in another game but it can be otherwise. At this moment Orion have to tell you &quot;what&quot; &quot;why&quot; &quot;who&quot; &quot;where&quot;. It seems good... why i&#x27;m here then ? I am currently dissatisfied with the Orion+ add-on; I don’t feel it offers anything of real value to a user who supports the project through a subscription. My actual plans : https:&#x2F;&#x2F;orion-launcher.com&#x2F;en&#x2F;#offres I&#x27;m i thinking about merging all of this in only one subscription a 2.99 or 3.99 (€&#x2F;$&#x2F;£). What i purpose. I need help to implement that, i m ready to offert months of sub for free, in the condition of constructive feedback If you want to ask me how i survive with Orion at this moment : I didn&#x27;t Orion redirect you to games with affiliations (not every games) which has brought me absolutely no money so far You can find me on tiktok : https:&#x2F;&#x2F;www.tiktok.com&#x2F;@oriongamelauncher or youtube : https:&#x2F;&#x2F;www.youtube.com&#x2F;@OriongameLauncher The app got certified and findable on the microsoft store : https:&#x2F;&#x2F;apps.microsoft.com&#x2F;detail&#x2F;9P91GMXV7FPW (Yes, it&#x27;s windows only) No admin rights asked, microsoft save us from virus ads or mining app\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://orion-launcher.com/en/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50678270",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
+    "slug": "sync-macrofactor-csv-to-obsidian-for-a-local-food-base-usable-with-ai-hn",
+    "title": "Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
+    "shortDescription": "I synchronized my MacroFactor CSV exports into a local-first, spreadsheet-free nutrition and food-asset database inside Obsidian (works on…",
+    "fullDescription": "I synchronized my MacroFactor CSV exports into a local-first, spreadsheet-free nutrition and food-asset database inside Obsidian (works on Desktop&#x2F;iOS&#x2F;Android and uses zero external APIs). The open-sourced template scripts help you make food decisions with recursive ingredient management and food queries which support 56-nutrients (macronutrients, vitamins, minerals, and amino acids). Here are technical details. - Food ID: Every food gets a Base36 hash ID (`food_&lt;b36&gt;`). - Same Name, Diff Macro resolution: The sync engine lets you resolve these conflicts in an Obsidian Base using frontmatter properties (`set_as_final_version`, `set_as_unique`, `duplicate_of`) without overriding user-defined notes or properties. - Recursive ingredient management: Foods contain an `[[Ingredient]]` property and any `banned` ingredient propagates on sync. Unbanning an ingredient also restores the ban state of an item before a propagated ban. The core MacroFactor food log and brand history synchronization template is MIT-licensed in the repository. The README also links to an optional pre-configured 40+ file Starter Vault with the Base UIs, a diet planner, double-entry ledger, and route generator (Dijkstra + TSP: for routes optimized by cost, time, kcal, etc). What other health, nutrition, or personal logs have you synced into a Markdown note system to use as structured context with AI and what problems are you solving with it?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/switchupcb/food",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50678036",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
+    "slug": "dashprompts-describe-a-dashboard-get-a-working-power-bi-file-hn",
+    "title": "DashPrompts – describe a dashboard, get a working Power BI file",
+    "shortDescription": "Alhumdulillah I&#x27;ve been building DashPrompts solo. You upload a CSV or Excel file, describe what you want in plain English (or leave t…",
+    "fullDescription": "Alhumdulillah I&#x27;ve been building DashPrompts solo. You upload a CSV or Excel file, describe what you want in plain English (or leave the promptblank), and then it generates a Power BI dashboard as a pbip zipped file.. Tables, DAX measures, a themed report with charts&#x2F;cards laid out on the dashboard. It&#x27;s free, no signup required for the basic 1-page generator. I myself am between beginner and intermediate with Power BI, this tool was inspired from the pain of slowly setting up a dashboard with data cleansing and then handling DAX, modelling, other setups to get a meaningful dashboard running. Now the tool does what I&#x27;ve dreamt of, spinning up a PBI dashboard of meaningful insights in seconds. Happy to answer questions on how the generation pipeline works (it&#x27;s a 2-part system: an AI layer i.e. Claude picksfrom a fixed menu of charts&#x2F;measure types, handing off the ingredients to a deterministic model that then handles the actual compiler building of the actual .pbip files).\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://dashprompts.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50677882",
+    "createdAt": "2026-11-28T21:31:03.852Z"
+  },
+  {
     "slug": "folio-share-your-notes-with-the-ai-you-use-for-free-hn",
     "title": "Folio – Share your notes with the AI you use. For Free",
     "shortDescription": "Проект «Folio – Share your notes with the AI you use. For Free», опубликован сообществом Hacker News.",
