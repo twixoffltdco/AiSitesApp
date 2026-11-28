@@ -1,5 +1,101 @@
 [
   {
+    "slug": "folio-share-your-notes-with-the-ai-you-use-for-free-hn",
+    "title": "Folio – Share your notes with the AI you use. For Free",
+    "shortDescription": "Проект «Folio – Share your notes with the AI you use. For Free», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Folio – Share your notes with the AI you use. For Free», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://folio-eta-bay-59.vercel.app",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50676952",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
+    "slug": "agentic-signal-build-ai-agents-from-nodes-run-them-on-local-models-hn",
+    "title": "Agentic Signal – build AI agents from nodes, run them on local models",
+    "shortDescription": "Проект «Agentic Signal – build AI agents from nodes, run them on local models», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Agentic Signal – build AI agents from nodes, run them on local models», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/code-forge-temple/agentic-signal",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50676922",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
+    "slug": "turbotap-open-source-cli-for-ai-agents-to-drive-an-iphone-over-wi-fi-hn",
+    "title": "Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+    "shortDescription": "I’ve been trying to make more of my daily life AI-driven, and my iPhone was becoming the bottleneck. If an app didn’t have a web version, a…",
+    "fullDescription": "I’ve been trying to make more of my daily life AI-driven, and my iPhone was becoming the bottleneck. If an app didn’t have a web version, an MCP, or an API, I still had to pick up the phone and do it myself. After lots of searching I finally found a solution that worked. I put a spare iPhone in developer mode, installed WebDriverAgent, and left it on my home Wi-Fi. WebDriverAgent is built on Apple’s official UI testing framework. It’s literally computer use for iPhone. I tried mirroring the screen with AirPlay and even streaming a camera, but nothing beat WebDriverAgent. Stock WebDriverAgent was still slow in a lot of apps, so I patched it and had an agent keep improving it by trying it across tons of apps. That became Turbotap. Now I can just ask AI to change a setting, stress-test my app on a real iPhone, or do something in an app I used to have to do by hand. Honestly, I built it out of irritation and increasing inflammation in my hands, but it’s unlocked so many things I can automate with LLMs. The AI can use the actual iPhone app the same way I would, even if there’s no web version, MCP, or API. That’s why I’m excited to share it. You need Xcode on a Mac to sign and install WebDriverAgent over USB. Once it’s running, you can drive the phone headlessly from a Mac or Linux machine on the same Wi-Fi. It’s free and open source. https:&#x2F;&#x2F;github.com&#x2F;Maxteabag&#x2F;turbotap\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Maxteabag/turbotap",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50676699",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
+    "slug": "started-open-source-course-for-devops-engineers-with-open-governance-hn",
+    "title": "Started open source course for DevOps engineers with open governance",
+    "shortDescription": "Hey, HN guys. I&#x27;ve just released course for wannabe DevOps engineers. It&#x27;s free, totally open and you even can run it on a local…",
+    "fullDescription": "Hey, HN guys. I&#x27;ve just released course for wannabe DevOps engineers. It&#x27;s free, totally open and you even can run it on a local machine or rented server. Moreover you can join our GitHub organization and contribute in a course platform with me. I&#x27;ll help to convert your experience in a new course too. You will find in this course Linux and K8s emulator that run inside browser or could be installed on local machine, a lot of tasks and AI connectors for explaining every part of course and tasks. Besides there are other courses and more courses coming soon (Kubernetes deep dive, PC architecture, Networks, Modern OSs, Emacs, Vim). If you find it useful and interesting please send it to your friend, colleagues, join our organization yourself or send a request for a new course that you need.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://damn.academy/?lang=en#/profession/devops",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50676369",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
+    "slug": "voicehook-see-which-coding-agent-is-waiting-on-you-answer-by-voice-hn",
+    "title": "Voicehook – see which coding agent is waiting on you, answer by voice",
+    "shortDescription": "Проект «Voicehook – see which coding agent is waiting on you, answer by voice», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Voicehook – see which coding agent is waiting on you, answer by voice», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://voicehook.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50676154",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
+    "slug": "fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines-hn",
+    "title": "Fleetlayer – Framework for running many AI agents on multiple machines",
+    "shortDescription": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up…",
+    "fullDescription": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts meant that I couldn&#x27;t use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It&#x27;s a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account. Then I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can&#x27;t see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn&#x27;t help me with anything in the browser. It&#x27;s really handy when they can access services that I&#x27;m already signed into. I set out to solve all of these problems and I ended up building Fleetlayer. It&#x27;s a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.) It has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, session summaries, secrets management, and pages and apps (our own self-hosted version of claude.ai artifacts). A few ways to think of it: - The &quot;Nextcloud&quot; of claude.ai features (your own self-hosted artifacts, remote control, browser use, etc.) - The &quot;Arch Linux&quot; of OpenClaw (build your own agentic systems from swappable components and plugins) You can run everything on your laptop to try it out, then easily move any component to a different machine. If you want to build a proper production-grade home server to run many AI agents, Rust builds, and CI runners, I&#x27;ve also open sourced my own setup as a boilerplate IaC example repo. You just need to install Proxmox and then point your AI agent at the guide [1]. I&#x27;d be interested to know if anyone else would find Fleetlayer useful. Please let me know if you have any feature requests! [1] https:&#x2F;&#x2F;fleetlayer.ai&#x2F;docs&#x2F;guides&#x2F;server-setup&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 16 баллов.",
+    "url": "https://fleetlayer.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50675831",
+    "createdAt": "2026-11-28T13:51:47.672Z"
+  },
+  {
     "slug": "ai-visual-prompt-cookbook-github",
     "title": "ai-visual-prompt-cookbook",
     "shortDescription": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
