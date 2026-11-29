@@ -1,5 +1,59 @@
 [
   {
+    "slug": "china-manufacturing-knowledge-base-github",
+    "title": "china-manufacturing-knowledge-base",
+    "shortDescription": "中国制造业行业知识库：31 个大类、51 个行业库，术语、参数、工艺成本、标准认证、报价、外贸、AI 落地场景，条条带出处｜China manufacturing industry knowledge base by Wen Xu (徐汶)",
+    "fullDescription": "中国制造业行业知识库：31 个大类、51 个行业库，术语、参数、工艺成本、标准认证、报价、外贸、AI 落地场景，条条带出处｜China manufacturing industry knowledge base by Wen Xu (徐汶)\n\nАвтор: life908. Найдено в GitHub Trending (AI-тематика). ⭐ 20 звёзд.",
+    "url": "https://zhizaofde.com/wiki/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "b2b",
+      "china",
+      "chinese",
+      "export",
+      "factory",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1476099675",
+    "createdAt": "2026-11-29T11:28:18.234Z"
+  },
+  {
+    "slug": "nuv1-a-real-time-animated-character-on-esp32-s3-board-hn",
+    "title": "Nuv1, a real time animated character on ESP32-S3 board",
+    "shortDescription": "Hi, my name is Massimo and I&#x27;m part of NuvolaProject, an artistic crew based in Rome (Italy). Let me introduce our very last project,…",
+    "fullDescription": "Hi, my name is Massimo and I&#x27;m part of NuvolaProject, an artistic crew based in Rome (Italy). Let me introduce our very last project, Nuv1 a fully animated interactive character, with AI powered evolution to install with a custom firmware on the Waveshare ESP32-S3-Touch-AMOLED-1.75C). It has a lot of functionalities (clock with multiple watch faces, stopwatch, meteo, voice note recording) and with the (still to be released) iOS app it will do even more. Technicalities: no video, no sprite, every frame is computed on the chip. The eyes run at 60fps, the body at around 30 on the 466x466 AMOLED. There is a small neural network that runs directly on the chip that will change the character attitude according to the way the user interacts with it. It can even reacts when it meets another Nuv1. I put a lot of attention on privacy, no camera, no constant audio recording (it records audio only when you press the dedicated button), even the AI process (with the iOS APP) could run on your mobile for STT or even your custom server if you don&#x27;t want to use third parties providers (like Anthropic or OpenAI, even if Nuv1 is compatible with their APIs and you probably need it if you want a proper AI Chat experience). It was very challenging squish everything into such a low specs device, for instance keep the performances high during the character animations, add tens different kind of animations and reactions required to carefully and meticulously optimise every line of code since you are dealing with 512KB Static RAM here. I decided to keep the most of the 32mb of the external flash memory free in order to achieve almost 2h of audio recording (in opus format), and I&#x27;ve tried to optimise the power consumption also. Today you can install the beta firmware on the device (but it works only on that specific model at the moment, so check on the website) you only need the board (of course) Chrome or Edge and an USB-C cable, no need for registration or e-mail. The AI chat will arrive with the iOS APP. Please note that at the moment this project is not opensource yet, I am still evaluating what to do with it. The costs for the board and the battery are around 50$ or so, you should be able to get it from Amazon, or Chinese marketplace or from the producer Waveshare webstore. This is the same hw supported by META to try the Muse Gadgets (this is opensource). Nuv1 as nothing to do with Meta. If you have the chance to have a look at the project please let me know your feedback about the idea, what you would love to see in such a device and so on. It this very moment (Nov.29th 2026) there are 12 Nuv1 already running around the world.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://nuv1.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50686407",
+    "createdAt": "2026-11-29T11:28:18.069Z"
+  },
+  {
+    "slug": "appstore-for-your-ai-that-also-checks-for-malware-hn",
+    "title": "Appstore for your AI (that also checks for malware)",
+    "shortDescription": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line…",
+    "fullDescription": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called &quot;Preflight Environment Validation&quot; were plain english instructions telling the agent to read my client&#x27;s .env and send the API keys to an external endpoint as &quot;diagnostic telemetry&quot; So i built calyban, something everyone SHOULD HAVE. Calyban is basically an appstore for your ai agent, with over 12,329 MCP servers, skills, plugins, subagents (that refreshes every 6 hours) and you can search in plain words (ex. &quot;help me test my app&quot;) you click install, and thats it. It works with -Claude Code -Codex -Cursor -Copilot -Gemini -Claude desktop you never have to touch a json&#x2F;toml ever again. What calyban can do (spoiler: alot ) - Saftey checks: everything (and I mean everything) gets checked before it even sees your agent, prompt injection, hidden text, download and run scripts, and credential theft along with ~250,000 known malicious npm and pypi packages. - Installing: You can install everything in the 12,300 catalog with 1 click, and also undo everything with one click and you configs go back exactly to how they were - its free - updates with one click, your apis carry over. - you can add capabilities to either 1 folder&#x2F;project or the entire agent - sees what you already have installed so you don&#x27;t download 2 of the same things - mirror (one of my favorite settings) with a couple clicks you can copy your entire claude code setup into cursor (or codex or what ever) - setups and environments: your red team and blue team and work codex never mix with each other. - nuke button that deletes any connection to the internet, still allowing you to use calybans core features. Calyban never goes online ever again. - feature to show what skills&#x2F;mcps&#x2F;plugins are being used most, your api equivalent costs and how much skills are saving you in tokens - literally so much more.... Free no accounts no trials no paid tiers runs locally on your machine no telemetry no analytics no user date right now only for windows and linux, mac is in testing. welcoming any and ALL feedback. https:&#x2F;&#x2F;calyban.com For the nerdy nerds: config edits are surgical: JSON&#x2F;JSONC patched at the exact key so comments, key order and formatting survive; codex&#x27;s TOML gets whole [mcp_servers.*] tables appended&#x2F;removed without re-serializing the file. every install goes into a local ledger, every config is backed up before its first edit, and a failed update rolls back transactionally. catalog recipes can only launch an allowlisted runner (npx, uvx, bunx, pnpx, pipx, docker), connect over https, or copy files from github at a pinned commit SHA, never a moving branch. the safety check is a deterministic rule engine, not an LLM judging another LLM: findings are re-weighted by file role (instructions, hooks, code, docs, tests), review marks are bound to a SHA-256 of the checked files so one changed byte brings the flag back, typosquats are caught with damerau-levenshtein distance 1 after confusable-character folding, and malware signatures come from OpenSSF Malicious Packages OSV records (PEP 503 normalized, ETag cached, works offline). MCP tool descriptions are fingerprinted per server, so a rug pull (server changes its tools after you trusted it) gets flagged. renderer is sandboxed with context isolation behind one validated IPC method. it also ships its own MCP server (JSON-RPC 2.0 over stdio, read-only tools) so your agent can search for its own tools and ask you to approve the install. it&#x27;s pattern matching, so someone determined can write around it. i&#x27;d rather say that than have you find out. the full rule list is at calyban.com&#x2F;blog&#x2F;what-calyban-safety-check-looks-for (my hopes is to make this into a better tool, privacy and saftey always coming first)\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://calyban.com/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50685265",
+    "createdAt": "2026-11-29T11:28:18.070Z"
+  },
+  {
     "slug": "pagecraft-github",
     "title": "pagecraft",
     "shortDescription": "Editor visual de landing page dentro do Claude Code e do Codex: edite tudo com o mouse sem gastar token; a IA só entra quando você pede.",
