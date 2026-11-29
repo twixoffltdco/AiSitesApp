@@ -1,5 +1,103 @@
 [
   {
+    "slug": "pagecraft-github",
+    "title": "pagecraft",
+    "shortDescription": "Editor visual de landing page dentro do Claude Code e do Codex: edite tudo com o mouse sem gastar token; a IA só entra quando você pede.",
+    "fullDescription": "Editor visual de landing page dentro do Claude Code e do Codex: edite tudo com o mouse sem gastar token; a IA só entra quando você pede.\n\nАвтор: matheusmongarde. Найдено в GitHub Trending (AI-тематика). ⭐ 20 звёзд.",
+    "url": "https://github.com/matheusmongarde/pagecraft",
+    "category": "no-code",
+    "tags": [
+      "ai",
+      "animation",
+      "claude",
+      "claude-code",
+      "codex",
+      "html",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475512206",
+    "createdAt": "2026-11-29T02:47:21.927Z"
+  },
+  {
+    "slug": "quanta-github",
+    "title": "Quanta",
+    "shortDescription": "Can your machine run it? Ultra-lightweight (920 KB), zero-dependency native C17/C++23 AI model compatibility checker, memory calculator, ha…",
+    "fullDescription": "Can your machine run it? Ultra-lightweight (920 KB), zero-dependency native C17/C++23 AI model compatibility checker, memory calculator, hardware profiler & benchmark utility.\n\nАвтор: miladinovst. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://miladinovst.github.io/Quanta/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "benchmark",
+      "cpp",
+      "gguf",
+      "hardware",
+      "llm",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475505616",
+    "createdAt": "2026-11-29T02:47:21.927Z"
+  },
+  {
+    "slug": "nuxt-llm-context-github",
+    "title": "nuxt-llm-context",
+    "shortDescription": "A Nuxt module & CLI that analyzes your project structure and generates a compressed llms.txt to cut LLM context waste by ~60%.",
+    "fullDescription": "A Nuxt module & CLI that analyzes your project structure and generates a compressed llms.txt to cut LLM context waste by ~60%.\n\nАвтор: V-CodeSmith. Найдено в GitHub Trending (AI-тематика). ⭐ 5 звёзд.",
+    "url": "https://github.com/V-CodeSmith/nuxt-llm-context",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "copilot",
+      "cursor",
+      "developer-tools",
+      "llm",
+      "llm-txt",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1474565265",
+    "createdAt": "2026-11-29T02:47:21.927Z"
+  },
+  {
+    "slug": "compunity-local-llm-with-monitoring-hn",
+    "title": "Compunity – Local LLM with Monitoring",
+    "shortDescription": "Hi HN, I used local llm for me and clients, but monitoring was not so good. Thats why i built compunity for us. Its super early, but i thou…",
+    "fullDescription": "Hi HN, I used local llm for me and clients, but monitoring was not so good. Thats why i built compunity for us. Its super early, but i thought - why not building it based on your feedback. Let me know what you need i will build it in 24h. Masih Minawal\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://compunity.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50683931",
+    "createdAt": "2026-11-29T02:47:21.788Z"
+  },
+  {
+    "slug": "i-built-a-live-prediction-market-for-sushi-sumo-hn",
+    "title": "I built a live prediction market for sushi sumo",
+    "shortDescription": "Hi everyone Yesterday on ShowHn there was a live prediction market pachinko demo which was ace. I’ve been working on something similar. My…",
+    "fullDescription": "Hi everyone Yesterday on ShowHn there was a live prediction market pachinko demo which was ace. I’ve been working on something similar. My one has two AI-controlled sushi wrestlers. I have no idea why. Fights are live and determined by seed server side. You start with free play credits and can buy or sell shares just like in Polymarket ( but its like fake money) in either wrestler as the odds move. There are also replays so you can see how the odds moved during a comeback or just for fun. Please let me know, if its good, if the UI sucks or if the sumo idea is boring. There is no point spending more time on it unless I know people like it. Thanks again for your time and checking it out. This probably wont even get an upvote but hey, it was fun to build atleast. Thanks and have a good evening.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://moai.studio/SUMOMARKET/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50683085",
+    "createdAt": "2026-11-29T02:47:21.788Z"
+  },
+  {
     "slug": "preflight-cli-a-localscanner-for-ai-coding-agent-skills-hn",
     "title": "Preflight CLI – a localscanner for AI coding agent skills",
     "shortDescription": "https:&#x2F;&#x2F;deepwissen.com&#x2F;articles&#x2F;why-i-built-preflight&#x2F;",
