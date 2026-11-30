@@ -1,5 +1,160 @@
 [
   {
+    "slug": "operator-clipper-github",
+    "title": "operator-clipper",
+    "shortDescription": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
+    "fullDescription": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.\n\nАвтор: theoperatorlogs. Найдено в GitHub Trending (AI-тематика). ⭐ 18 звёзд.",
+    "url": "https://theoperatorlogs.com",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "claude",
+      "clipping",
+      "content-creation",
+      "ffmpeg",
+      "instagram-reels",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475505808",
+    "createdAt": "2026-11-30T01:34:45.073Z"
+  },
+  {
+    "slug": "neuronia-github",
+    "title": "neuronia",
+    "shortDescription": "AI-проект с GitHub без описания.",
+    "fullDescription": "AI-проект с GitHub без описания.\n\nАвтор: MacWulf. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/MacWulf/neuronia",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "autonomous-agent",
+      "deep-reinforcement-learning",
+      "game-ai",
+      "godot",
+      "indie-game",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1476618395",
+    "createdAt": "2026-11-30T01:34:45.073Z"
+  },
+  {
+    "slug": "lares-github",
+    "title": "lares",
+    "shortDescription": "Lares  · 家灵 - Agent-native AI companion engine: causal memory, a persistent self, and proactive care that respects the user.",
+    "fullDescription": "Lares  · 家灵 - Agent-native AI companion engine: causal memory, a persistent self, and proactive care that respects the user.\n\nАвтор: HugoXK. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://github.com/HugoXK/lares",
+    "category": "ai-tool",
+    "tags": [
+      "agent",
+      "ai",
+      "ai-companion",
+      "deepseek",
+      "llm",
+      "memory",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475386061",
+    "createdAt": "2026-11-30T01:34:45.073Z"
+  },
+  {
+    "slug": "model-cost-replay-github",
+    "title": "model-cost-replay",
+    "shortDescription": "Replay AI model costs offline. Separate token usage from price changes and gate cost overruns in CI.",
+    "fullDescription": "Replay AI model costs offline. Separate token usage from price changes and gate cost overruns in CI.\n\nАвтор: vxxqv. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://github.com/vxxqv/model-cost-replay/releases/latest",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "ai-engineering",
+      "budgets",
+      "cli",
+      "continuous-integration",
+      "cost-estimation",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475959358",
+    "createdAt": "2026-11-30T01:34:45.073Z"
+  },
+  {
+    "slug": "llmpdf-github",
+    "title": "llmpdf",
+    "shortDescription": "Run a small Chinese chat model in a PDF file",
+    "fullDescription": "Run a small Chinese chat model in a PDF file\n\nАвтор: XTxiaoting14332. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://llmpdf.n1ghtw1nd.com",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "llm",
+      "pdf",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1475632652",
+    "createdAt": "2026-11-30T01:34:45.073Z"
+  },
+  {
+    "slug": "ask-for-anything-well-find-the-person-who-can-help-hn",
+    "title": "Ask for anything, we'll find the person who can help",
+    "shortDescription": "There is someone out there who can help you with literally anything you need. Write your request in plain English, the way you would say it…",
+    "fullDescription": "There is someone out there who can help you with literally anything you need. Write your request in plain English, the way you would say it to a friend. MatchClick will find the person who can help with your request and setup a chat. It also takes your personality into consideration, so that you don&#x27;t clash. It&#x27;s intelligent enough to know if you need someone close by, far away, or online. Or you can offer your own skills and services, or just chat to people we think you would get on well with.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.matchclick.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50694246",
+    "createdAt": "2026-11-30T01:34:44.974Z"
+  },
+  {
+    "slug": "trippacket-offline-trip-binder-qr-wallet-and-gps-tours-with-ai-hn",
+    "title": "TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
+    "shortDescription": "Проект «TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://jamesrome.com/trippacket-offline-ai-planner",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50693247",
+    "createdAt": "2026-11-30T01:34:44.974Z"
+  },
+  {
+    "slug": "hampora-ai-autonomous-ai-marketing-platform-rish-ai-labs-hn",
+    "title": "Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+    "shortDescription": "Проект «Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://hamporaai.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50692156",
+    "createdAt": "2026-11-30T01:34:44.975Z"
+  },
+  {
     "slug": "cosprite-github",
     "title": "cosprite",
     "shortDescription": "Cooperative sprite making with AI",
