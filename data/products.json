@@ -1,5 +1,123 @@
 [
   {
+    "slug": "ai-limit-pc-trainer-github",
+    "title": "ai-limit-pc-trainer",
+    "shortDescription": "AI Limit — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.1.3).",
+    "fullDescription": "AI Limit — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v2.1.3).\n\nАвтор: bracketclojure8141. Найдено в GitHub Trending (AI-тематика). ⭐ 212 звёзд.",
+    "url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-cheat",
+      "ai-limit",
+      "ai-limit-cheat",
+      "ai-limit-mod-menu",
+      "ai-limit-mods",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1477149585",
+    "createdAt": "2026-11-30T11:00:17.708Z"
+  },
+  {
+    "slug": "finshield-windows-appcontainer-sandboxing-for-mainstream-ai-agents-hn",
+    "title": "FinShield – Windows AppContainer sandboxing for mainstream AI agents",
+    "shortDescription": "Проект «FinShield – Windows AppContainer sandboxing for mainstream AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «FinShield – Windows AppContainer sandboxing for mainstream AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/finogeeks/finsafe",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50698267",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
+    "slug": "made-my-first-web-extension-which-exports-ai-chats-as-diff-files-hn",
+    "title": "Made my first web extension which exports AI chats as diff files",
+    "shortDescription": "Проект «Made my first web extension which exports AI chats as diff files», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Made my first web extension which exports AI chats as diff files», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50697549",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
+    "slug": "gistsmith-ai-meeting-notes-for-mac-and-iphone-no-bot-joins-hn",
+    "title": "Gistsmith – AI meeting notes for Mac and iPhone, no bot joins",
+    "shortDescription": "Проект «Gistsmith – AI meeting notes for Mac and iPhone, no bot joins», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Gistsmith – AI meeting notes for Mac and iPhone, no bot joins», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gistsmith.com/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50696878",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
+    "slug": "mingent-a-supply-chain-resistant-ai-agent-for-windows-hn",
+    "title": "MinGent – A supply-chain-resistant AI agent for Windows",
+    "shortDescription": "I keep very few apps on my PC, and two of them, Notepad++ and HWMonitor, got hacked, so I uninstalled most of the rest. I still wanted an A…",
+    "fullDescription": "I keep very few apps on my PC, and two of them, Notepad++ and HWMonitor, got hacked, so I uninstalled most of the rest. I still wanted an AI agent, and the ones I found pull in a lot of npm or pip packages. So I used AI to build one in plain C# with no dependencies. It compiles with csc.exe, which ships with Windows.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://mingent.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50696223",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
+    "slug": "keen-the-key-evidence-engine-open-source-ismsgrc-tool-hn",
+    "title": "Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
+    "shortDescription": "Hi HN, I&#x27;m Miguel. At the start of 2026 I began developing an ISMS&#x2F;compliance management tool for an ISO27001-accredited org. Tha…",
+    "fullDescription": "Hi HN, I&#x27;m Miguel. At the start of 2026 I began developing an ISMS&#x2F;compliance management tool for an ISO27001-accredited org. That org ended up recently going insolvent (boo), but allowed me to open source the tool a month or two ago (yay). It&#x27;s a bit of a bland topic, but Keen (the Key Evidence ENgine) is for organisations that need ISO 27001, SOC 2, Cyber Essentials or similar but can&#x27;t justify the cost of the commercial platforms (Drata, Vanta etc), don&#x27;t want their compliance evidence kept in someone else&#x27;s walled garden, and want a deeper integration with the raw day-to-day data that &#x27;lives and breathes&#x27; the goals of their ISMS. The idea is &quot;evidence first&quot;. Instead of ticking boxes and uploading screenshots once a year, Keen collects what actually happened in your infrastructure or 3rd party services (via audit logs or other exportable&#x2F;ingestable API endpoints), and maps it to controls using match rules you control. Built-in ingesters include data from GitHub, GitLab and Forgejo, Jenkins jobs, logs from Loki, Elasticsearch and CloudWatch, Google Workspace events, cloud posture from AWS, Azure, GCP and others, RSS feeds, audit logs from Cloudflare, Bitwarden, inbound webhooks, and manual diary entries. You can also define your own custom API ingesters. My ultimate goal: not have to speak to the auditor :) because all the answers are already there and attached to the appropriate control. This comes from observing that I think about data from infrastructure and workflow perspective, whereas the auditor is control or clause focused. Getting it into the right place for the auditor saves us both times and avoids it looking like I&#x27;m scrambling to find evidence. The rest of an ISMS is built around that: - a risk register with a likelihood × impact heatmap (and a library of &#x27;sample&#x27; risks to build from) - Statement of Applicability - Document management for policies and procedures - Asset and Access matrices (mapped to org charts and vendors) - Effectiveness measures (including webhooks to automatically register SLAs and other metrics) - Legal register - Audits (recurring or one-off) - Staff awareness quizzes - a browseable &#x27;Mind map&#x27; of how all of it connects Frameworks and cross-mapped controls are seeded from the Creative Commons data at Open Security Architecture https:&#x2F;&#x2F;www.opensecurityarchitecture.org&#x2F; (thank you, you magnificent people!). You can also make your own frameworks. There are two optional extras. Keen Agent is a small Go agent for servers and workstations that reports security events and workstation posture (disk encryption, screen lock, updates and so on), encrypted end to end to your own instance. An MCP server (built on FastMCP) lets AI apps read or edit Keen&#x27;s data (except deletions, which are never allowed via MCP) scoped to a person&#x27;s own permissions, if you are into that sort of thing (I&#x27;ve no intention of ramming it down your throat). Ways to find out more: - Git repo: https:&#x2F;&#x2F;github.com&#x2F;FERCBusters&#x2F;keen - Watch: captioned walkthroughs recorded on a demo instance: https:&#x2F;&#x2F;www.youtube.com&#x2F;playlist?list=PLTlvHJoSgK5o - Try: https:&#x2F;&#x2F;keen.cloud gives you your own isolated 30-day demo with sample data. You sign in with an email code and give no payment details, and the instance and its data are deleted at the end. - Self-host: Docker Compose, instructions in the README. - Talk: https:&#x2F;&#x2F;github.com&#x2F;FERCBusters&#x2F;keen&#x2F;discussions , or #keengrc:matrix.org on Matrix. I&#x27;d value feedback most from people who run an ISMS, or perform audits of them. What&#x27;s missing, what&#x27;s confusing, and where would evidence mapping fall short for your stack? What&#x27;s one thing you wished your ISMS (or your customer&#x27;s ISMS) had but doesn&#x27;t?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://keen.cloud",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50695999",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
+    "slug": "inkfolio-handwritten-notes-app-with-ai-for-ipad-and-iphone-hn",
+    "title": "InkFolio – Handwritten notes app with AI for iPad and iPhone",
+    "shortDescription": "Проект «InkFolio – Handwritten notes app with AI for iPad and iPhone», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «InkFolio – Handwritten notes app with AI for iPad and iPhone», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50695103",
+    "createdAt": "2026-11-30T11:00:23.516Z"
+  },
+  {
     "slug": "operator-clipper-github",
     "title": "operator-clipper",
     "shortDescription": "Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
