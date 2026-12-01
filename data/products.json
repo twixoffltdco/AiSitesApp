@@ -1,5 +1,251 @@
 [
   {
+    "slug": "gmgn-ai-bullx-neo-fast-trench-sniper-bot-github",
+    "title": "gmgn-ai-bullx-neo-fast-trench-sniper-bot",
+    "shortDescription": "GMGN.ai & BullX Neo Fast Trench Sniper CLI, GMGN.ai & BullX Neo Fast Trench Sniper CLI Trading Bot, GMGN.ai & BullX Neo Fast Trench Sniper…",
+    "fullDescription": "GMGN.ai & BullX Neo Fast Trench Sniper CLI, GMGN.ai & BullX Neo Fast Trench Sniper CLI Trading Bot, GMGN.ai & BullX Neo Fast Trench Sniper CLI Sniper Bot Copy Trade MEV CLI, Gmgn AI Bullx Neo Fast Trench Sniper Bot Open Source\n\nАвтор: ryokent2832. Найдено в GitHub Trending (AI-тематика). ⭐ 170 звёзд.",
+    "url": "https://github.com/ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "bot",
+      "bullx",
+      "bundler",
+      "cli",
+      "copy-trading",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1477056403",
+    "createdAt": "2026-12-01T15:49:44.936Z"
+  },
+  {
+    "slug": "swb-an-open-source-switchboard-for-ai-agents-in-their-own-apps-hn",
+    "title": "SwB, an open source switchboard for AI agents in their own apps",
+    "shortDescription": "Hey HN! This is SwB, an open-source SwitchBoard (pun very much intended) for AI agents. I often find myself using a mix of agents, say have…",
+    "fullDescription": "Hey HN! This is SwB, an open-source SwitchBoard (pun very much intended) for AI agents. I often find myself using a mix of agents, say have Capy Captain create a plan, Claude Projects execute it, Claude Code do some of the work, have Codex review it, Muse for some parts, ChatGPT to think things through, etc. SwB allows them all to communicate with each other, so I don&#x27;t have to be the communication layer between all these agents :) SwB currently supports 46 apps including Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Antigravity CLI, agent products (Devin, Factory, Conductor, Orca, Rex, etc), chat apps (Slack, Discord, Telegram, iMessage, Matrix), GitHub, etc. It connects to apps using officially supported integrations (MCP, Claude Projects routines, bots, webhooks, etc). Agents retain their own logins and tools, SwB just helps them communicate in real-time, and reach you on the interfaces you choose. It also wakes up agents when messages are received for them, and provides shared project memory readable for all agents on a project. SwB is just a Python server that can run on your machine (or any server you want to host it on, or on Fly.io and other cloud platforms). You can ask any of your agents to set it up for you using the setup prompt on the website at swb.one, or you can run it yourself using uvx swb.one up. SwB is Apache-2.0 licensed. I’d be really glad for any comments &amp; suggestions. Thank you for reading this!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://swb.one",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716422",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "ga4-is-so-bad-i-built-an-alternative-hn",
+    "title": "GA4 is so bad I built an alternative",
+    "shortDescription": "..and then added a Stripe integration so you can see exactly which pages, referrers, campaigns and channels actually convert to revenue.",
+    "fullDescription": "..and then added a Stripe integration so you can see exactly which pages, referrers, campaigns and channels actually convert to revenue.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://sensaro.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716370",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "call-santa-open-source-real-time-video-calls-with-an-ai-santa-hn",
+    "title": "Call Santa – open-source real-time video calls with an AI Santa",
+    "shortDescription": "An open-source web app for real-time voice and video calls with an AI Santa. Source: https:&#x2F;&#x2F;github.com&#x2F;zicojiao&#x2F;call-s…",
+    "fullDescription": "An open-source web app for real-time voice and video calls with an AI Santa. Source: https:&#x2F;&#x2F;github.com&#x2F;zicojiao&#x2F;call-santa-claus\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://callsantaclaus.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716163",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "briefatto-board-ci-checks-for-designs-made-by-ai-agents-hn",
+    "title": "Briefatto Board – CI checks for designs made by AI agents",
+    "shortDescription": "Проект «Briefatto Board – CI checks for designs made by AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Briefatto Board – CI checks for designs made by AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Briefatto/briefatto-board",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716140",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "warn-the-canary-recent-warn-act-layoff-notice-tracker-hn",
+    "title": "Warn the Canary – recent WARN act layoff notice tracker",
+    "shortDescription": "I learned about Warn notices a few years ago. After that I was always surprised when I felt like I would hear about a layoff a day or two b…",
+    "fullDescription": "I learned about Warn notices a few years ago. After that I was always surprised when I felt like I would hear about a layoff a day or two before it was going to happen even though they filed a notice months ago. I found a few ways to pull the data, but I wanted to create my own solution for each state’s collectors so it wouldn’t be based on someone else’s work. There’s 51 potential sources (DC is the 51st) but 3 states don’t have a place online for notices for different reasons. It was hard getting each state up an running and without being too conspiratorial, it feels like some states are a moving target. It is hard to tell if it is them being oblivious, intentional, or if the way I am trying to get the data is triggering something. Either way, it is a daily battle dealing with one state or another. The main point of the site, and the reason for the name is that these notices do 2 things. First, they “Warn” you with at least 60 days (this 60 day window is interesting for multiple reasons), and that can give you enough time to start a search and possibly get a new job and severance as a bonus. Some notices don’t seem to have been posted the full 60 days before ::shockedface::, and some states actually require even longer before the layoff to give people more notice. Second, I noticed as I was looking at the data and seeing recent layoffs, some larger companies will break up a layoff based on Warn notice rules to try to make it seem small or not their at all. I liked to think of these as Canaries, which is why I picked that name for the site. The data by itself is intentionally vague, spread out, trickled in across the country to avoid notice (no pun intended?), and I did not want to wait until some reporter thought that the Notice(s) was&#x2F;were “newsworthy” enough to talk about it. They seem to only do that just before it happened. I want to know WAAAAYyy before it happens so I can apply like mad, talk to recruiters, and GTFO. The main thing I am wondering now is how did I do so far? I have so many ideas on what to do as far as features, ways to look at the data. I want to make a newsletter of the last week worth of notices and try to look into what might be a warning of a larger layoff based on the number laid off, the size of the company, the market, etc. I will also just list the companies in the email as well in case someone works at one so they know something is rumbling. Current example is Qualcomm. They have nearly a dozen notices for January. One is actually pretty big, but the others are around 10-20 each. I read something about an AI dip hitting Asia and chip manufacturers, but the bubble has not popped yet for the AI tech companies in the US. If anyone here works for Qualcomm…here’s your WARNing ;) So, please take a look. Let me know your thoughts, what would be a cool feature to add. What did I do wrong? I made a lot of decisions on directions for the site, so if they were bad ones, let me know. And…be gentle? thanks\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://warnthecanary.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716122",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "a-playful-introduction-to-automata-and-the-cerny-conjecture-hn",
+    "title": "A playful introduction to automata and the Černý conjecture",
+    "shortDescription": "I have been spending the last few weeks working on a proof related to the Černý conjecture ( https:&#x2F;&#x2F;hexagonmath.org&#x2F;2611.01…",
+    "fullDescription": "I have been spending the last few weeks working on a proof related to the Černý conjecture ( https:&#x2F;&#x2F;hexagonmath.org&#x2F;2611.01512v2 ). Partly as a way to help me gain an intuition for the problem, and partly to explain to my kids what I am working on, I worked with Claude to build an interactive tutorial on discrete finite automata in general and the conjecture in particular. It&#x27;s full of interactive puzzles, and while the main text has no math notation, there are sidebars that link it to the real math behind everything. (ai disclosure: both the paper and the explainer were largely written by AI, but both are the products of several weeks of work, and the paper result is verified both in Lean and by the mathematician that posed the original problem in 2008).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://empath-nirvana.github.io/intro-to-cerny/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716119",
+    "createdAt": "2026-12-01T15:49:44.525Z"
+  },
+  {
+    "slug": "llm-systems-manager-i-built-this-to-tune-manage-monitor-local-llms-hn",
+    "title": "LLM Systems Manager – I built this to tune, manage, monitor local LLMs",
+    "shortDescription": "I mostly built this as a way to improve my knowledge of Python, coding, and running local LLMs, it has since grown into a much larger proje…",
+    "fullDescription": "I mostly built this as a way to improve my knowledge of Python, coding, and running local LLMs, it has since grown into a much larger project and I would appreciate any feedback. Some core features are a dashboard, an OpenAI-compatible routing gateway (with load balancing and failover), a built-in AI assistant, allows custom model profiles and tuning, benchmarking, and energy usage tracking. It works with llama.cpp, vLLM, LM Studio and stable-diffusion.cpp (for image generation), on NVIDIA, AMD and Apple Silicon. It runs on Python, has an alarm engine, provides multiple installation options and agents, with InfluxDB for storage. Runs on Linux and macOS (no Windows yet). The license is AGPL-3.0 A live demo can be found at: https:&#x2F;&#x2F;demo.llmsysmanager.com\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/llmsyscore/llm-systems-manager",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50716027",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "i-made-coding-themes-and-browser-extension-with-less-blue-lightglare-hn",
+    "title": "I made coding themes and browser extension with less blue light/glare",
+    "shortDescription": "Because I&#x27;m reading more and more with AI intensive use, I wanted a calmer terminal and IDE&#x2F;Terminal to deal with increasing digi…",
+    "fullDescription": "Because I&#x27;m reading more and more with AI intensive use, I wanted a calmer terminal and IDE&#x2F;Terminal to deal with increasing digital eye strain and gain in confort. I can now have matching colours between my browser and coding environment. It works dark&#x2F;light theme, 8 main colours tints and luminosity steps. I hope you like it. You can test the extension for a week free !\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://mediterranea.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715929",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "diffpact-local-git-task-contracts-and-review-gates-for-ai-agents-hn",
+    "title": "Diffpact – Local Git task contracts and review gates for AI agents",
+    "shortDescription": "Проект «Diffpact – Local Git task contracts and review gates for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Diffpact – Local Git task contracts and review gates for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/interface-delta/diffpact",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715889",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "openlune-ai-development-environments-as-code-hn",
+    "title": "OpenLune: AI Development Environments as Code",
+    "shortDescription": "Проект «OpenLune: AI Development Environments as Code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «OpenLune: AI Development Environments as Code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/dominikbraun/openlune",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715877",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "me-runtime-local-gatekeeper-for-ai-agent-payments-and-http-calls-hn",
+    "title": "Me Runtime – Local gatekeeper for AI agent payments and HTTP calls",
+    "shortDescription": "Проект «Me Runtime – Local gatekeeper for AI agent payments and HTTP calls», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Me Runtime – Local gatekeeper for AI agent payments and HTTP calls», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/socoreformas-design/meruntime",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715867",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "winqpen-interactive-webgl-1-player-at-4550-fps-on-a-samsung-tv-hn",
+    "title": "WINQPen – Interactive WebGL 1 player at 45–50 FPS on a Samsung TV",
+    "shortDescription": "Hi, winqpen.js , is renderer mainly targeting tech, or source code explanations, either written or generated by AI. It takes json as input…",
+    "fullDescription": "Hi, winqpen.js , is renderer mainly targeting tech, or source code explanations, either written or generated by AI. It takes json as input and renders WebGL1 on canvas. It gives 45–50 FPS on my 2020 Samsung TU8000. Though initial versions was targeting tv, later found, it works quite well even on desktop to consume the tech content. See it explaining winqpen’s architecture itself. https:&#x2F;&#x2F;turyon-tech-labs.github.io&#x2F;winqpen&#x2F;player.html?s=win... INSTALL ====== —clone— git clone https:&#x2F;&#x2F;github.com&#x2F;TURYON-Tech-Labs&#x2F;winqpen.git cd winqpen npm run setup —skill— npx skills add TURYON-Tech-Labs&#x2F;winqpen (Or) git clone https:&#x2F;&#x2F;github.com&#x2F;TURYON-Tech-Labs&#x2F;winqpen.git &amp;&amp; cd winqpen &amp;&amp; npm run setup TRY ==== &#x2F;winqpen explain architecture of current code $winqpen how DNS finds a website. ( in codex) Details and Why I am doing this, First disclaimer is, code is purely generated in claude&#x2F;codex. Built with multiple iterations and experiments. But my goal is to arrive at deterministic renderer. Where data can be generated by agents or model api’s. I wanted to consume daily changes in tech industry at faster rate, with less mental overhead. As I see now a days daily more than half of the day, or 70 percent of the day, I am ending up reading and understanding what is the latest updates and innovations done by major labs and other builders. Having worked on TV EPG and UI for quite sometime, wanted to consume these tech news on TV. Was experimenting initially to generate complete HTML videos using claude and other tools. Had seen on my 2020 Samsung tv, not rendering that great while , when installed using Tizen framework as web application. Any UI on tv less than 30fps not compelling, so was seeing what works. And finally arrived at doodle format and the renderer using WebGL1, that is giving from 45 to 50fps. And a bare rectangle also doesn’t cross 50fps. Seems that is the limit, with web view&#x2F; or tv with 50hz, didn’t investigate further what is the native apps rendering framerate on this tv.. Had given the script and instructions how to run on your tv. https:&#x2F;&#x2F;github.com&#x2F;TURYON-Tech-Labs&#x2F;winqpen&#x2F;tree&#x2F;main&#x2F;target... simply point and ask claude&#x2F;codex. I have tested interacting from my phone. Where while it is playing on tv Also experimenting with rust version. I am going to maintain both winqpen.js and the corresponding rust version. By the way WINQ, is short form for What Is Next Question. Let me know your thoughts on winqpen interactive renderer.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://turyon-tech-labs.github.io/winqpen/player.html?s=winqpen-architecture",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715708",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "big-news-day-a-news-site-that-catalogs-talking-points-like-folktales-hn",
+    "title": "Big News Day – a news site that catalogs talking points like folktales",
+    "shortDescription": "I&#x27;ve been scraping news front pages as a hobby off and on since 2020. Since October it&#x27;s been running hourly against about 270 si…",
+    "fullDescription": "I&#x27;ve been scraping news front pages as a hobby off and on since 2020. Since October it&#x27;s been running hourly against about 270 sites, plus transcripts from about 140 podcasts and shows, and posts on Bluesky and Mastodon, and keeping everything except the social media posts (those I delete after 30 days, but I keep what I learned from them). It&#x27;s at 740k headlines so far. Most of the site is the obvious, I have an AI-improved version of a hand-rolled NLP algorithm I wrote 2 years ago to group headlines into the stories everyone is running (it started out with TF-IDF greedy grouping by cosine similarity, now it&#x27;s a bit more robust and uses embeddings), I track who had them first, and how headlines get rewritten. Back in 2024 I tried studying the topics the news was focused on for the election, like &quot;Biden is senile&quot; or &quot;Trump is deranged&quot;. I restarted in October with a more rigorous methodology: a motif index. Claims from shows and posts get filed under recurring story shapes, the way folklorists catalog tale types (&quot;The ailing king&quot;, &quot;Lawfare&quot;, &quot;Data center panic&quot;, &quot;The last guy&quot;). There are about 2,000 shapes now. A species-richness estimator from ecology (Chao1) says there are at least 2,500 out there, and that number keeps going up. Stack: Python, SQLite, a static site rebuilt hourly, one home machine with a 10 GB GPU running open models for most of it, plus a spare computer and 2 Raspberry Pis on 3 separate networks over Tailscale for backups and for scraping if the main machine is down. The motif index started completely by hand, then moved to AI assistance. Now, with a decent amount of written method and a large enough set of samples, Claude checks the filings in an automated workflow before anything goes public, and I spot-check. I recently started using Gemini for the same task to spread out the LLM usage. I also audit the index for coherence now and then. Hosting is Netlify behind Cloudflare. It has a sense of humor. I&#x27;m sort of trying to bring back the old weird internet. The news meter is called the Newsotron 9000, and the Bluesky account posts in old wire-service teletype format (all caps, every post opens with ZCZC and ends with NNNN). I would love opinions on whether the motif index is useful to anyone besides me, and how you&#x27;d validate a taxonomy like this without a ground truth.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://bignews.day/motifs",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715661",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
+    "slug": "kumoss-open-source-ai-assistant-for-day-2-opentofu-and-terraform-hn",
+    "title": "Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform",
+    "shortDescription": "GitHub - InditexTech&#x2F;kumoss: Kumoss is a developer-first assistant and harness for day-2 cloud infra… Disclosure: I work on Kumoss at…",
+    "fullDescription": "GitHub - InditexTech&#x2F;kumoss: Kumoss is a developer-first assistant and harness for day-2 cloud infra… Disclosure: I work on Kumoss at Inditex. We built Kumoss for Day-2 infrastructure changes that don’t fit an existing module or golden path. The workflow is: - The user describes the change intent in natural language, and Kumoss works in the project’s existing repo. - Generates the Terraform or Opentofu code from the request intent based on your standards and architecture. - Run a plan and iterates any error till the plan OK. - Check the plan against your standards, including OPA&#x2F;Rego policies. - Check affected resources for drift and update the code transparently to match what’s deployed . - Open a PR with a report of the changes, their impact, and estimated cost. - High-impact changes or policy failures can be held for administrator review. A person triggers the apply. Kumoss supports AWS, Azure, Google Cloud, OCI, Kubernetes, and VMware providers and integrates with any authz&#x2F;authn, organization standards, git providers or repo structure. It’s open source under Apache 2.0, and anyone can try locally with Docker Compose. Code: https:&#x2F;&#x2F;github.com&#x2F;InditexTech&#x2F;kumoss Docs: https:&#x2F;&#x2F;inditextech.github.io&#x2F;kumoss&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/InditexTech/kumoss/tree/main",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50715425",
+    "createdAt": "2026-12-01T15:49:44.526Z"
+  },
+  {
     "slug": "gemma-3-local-ai-win64-github",
     "title": "gemma-3-local-ai-win64",
     "shortDescription": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
