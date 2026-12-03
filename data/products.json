@@ -1,5 +1,279 @@
 [
   {
+    "slug": "comfyui-github",
+    "title": "ComfyUI",
+    "shortDescription": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Window…",
+    "fullDescription": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.\n\nАвтор: PrivateInverter. Найдено в GitHub Trending (AI-тематика). ⭐ 214 звёзд.",
+    "url": "https://github.com/PrivateInverter/ComfyUI",
+    "category": "image-video",
+    "tags": [
+      "ai",
+      "comfyui",
+      "custom-nodes",
+      "desktop-app",
+      "diffusion",
+      "flux",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1481344444",
+    "createdAt": "2026-12-03T16:17:09.941Z"
+  },
+  {
+    "slug": "upscayl-github",
+    "title": "Upscayl",
+    "shortDescription": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and…",
+    "fullDescription": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.\n\nАвтор: BarrierPupa58. Найдено в GitHub Trending (AI-тематика). ⭐ 214 звёзд.",
+    "url": "https://github.com/BarrierPupa58/Upscayl",
+    "category": "ai-tool",
+    "tags": [
+      "agpl",
+      "ai",
+      "ai-art",
+      "batch-processing",
+      "desktop-app",
+      "esrgan",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1481344467",
+    "createdAt": "2026-12-03T16:17:09.941Z"
+  },
+  {
+    "slug": "boss-ai-github",
+    "title": "boss-ai",
+    "shortDescription": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
+    "fullDescription": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。\n\nАвтор: yaojingang. Найдено в GitHub Trending (AI-тематика). ⭐ 49 звёзд.",
+    "url": "https://github.com/yaojingang/boss-ai",
+    "category": "productivity",
+    "tags": [
+      "agents",
+      "ai",
+      "claude-code",
+      "codex",
+      "docker",
+      "feishu",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1479331697",
+    "createdAt": "2026-12-03T16:17:09.941Z"
+  },
+  {
+    "slug": "depthfield-photo-a-mac-photo-editor-that-knows-what-you-clicked-hn",
+    "title": "DepthField Photo – a Mac photo editor that knows what you clicked",
+    "shortDescription": "Hi, I&#x27;m Jens, solo dev of DepthField Photo. I have been building software for 30 years and DepthField Photo is the futuristic-UI image…",
+    "fullDescription": "Hi, I&#x27;m Jens, solo dev of DepthField Photo. I have been building software for 30 years and DepthField Photo is the futuristic-UI image editor I always wanted (someone else) to build. From mid-2025 I worked on an online world for AI agents and needed to create a ton of 2D assets with generative AI, so I began building tools for generating my character sprites, locations, and items, and found that I enjoyed working on the genAI tools more than the world itself. So I pivoted in March, and the result became DepthField. DepthField Photo combines layer-based photo editing with filters, RAW, local depth-aware features etc. and generative AI with the latest image models. It also sees what&#x27;s in the image, segments and classifies what you click, and shows recommendations for contextual tools&#x2F;edits. So when you click a dog, it will offer &#x27;Brighten fur&#x27; as an option, whereas clicking a film camera will get you &#x27;Crisp product shot&#x27; and &#x27;Change color&#x27;. The recommendations are all made 100% locally using EfficientViT-SAM and SigLIP 2 with a curated vocabulary, so nothing is sent to the cloud unless the user chooses to make an AI edit. Everything works offline except the cloud AI models, which are available either via a managed service or zero-markup BYOK to your own account on Fal, Replicate, WavespeedAI, Runware, Google AI Studio, or OpenAI. It supports open file formats like OpenRaster, and its own format (.dfp) is open and fully documented. The stack: Svelte SPA in a Tauri shell, closed source. The compositor runs on WebGPU and stores each layer as 256x256 px tiles, so it can work with 100+ megapixel documents without having to load all the data onto one giant canvas. The Rust side runs on-device ML through ONNX Runtime’s Core ML provider and native Core ML. For each local model I measured performance on Neural Engine and the GPU and picked the winner. It also uses Apple’s Vision, Core Image and PDFKit through objc2 and a small Swift dylib. The code is agent-written but with human architecture and oversight. The codebase is around 440k SLoC with 16k test cases taking up 190k SLoC, so almost half the codebase is tests. Test coverage is close to 90%, by design. It runs on Apple Silicon, macOS 26+. To try it: Free trial, no email, card, or account, download on https:&#x2F;&#x2F;depthfield.photo&#x2F; . After the trial it&#x27;s $69 once ($29 until Dec 31st), which covers 2 Macs. A learning along the way: Not everything should run on the native Neural Engine. The depth model (Depth Anything v2 Small) was 20% faster on ANE, but compiling it for ANE took 150-200 seconds on the first startup after install, which made all the depth features unavailable for several minutes for no good reason. Moving it from ONNX Runtime&#x27;s Core ML provider on the Neural Engine to native Core ML on the GPU eliminated that wait. I would love to hear from anyone who uses generative AI -- what is your workflow between purely AI generators and more traditional editing? What&#x27;s hard, missing, or annoying? What would the ideal workflow look like to you? And if you are curious about any of the technical details or anything else, ask away!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://depthfield.photo/",
+    "category": "image-video",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50747466",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "hijack-an-ai-agent-and-try-to-make-it-overspend-hn",
+    "title": "Hijack an AI agent and try to make it overspend",
+    "shortDescription": "Проект «Hijack an AI agent and try to make it overspend», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Hijack an AI agent and try to make it overspend», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://passcontrol.vertias.eu/hijack",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50747360",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "squidmaps-make-web-maps-without-code-and-publish-them-instantly-hn",
+    "title": "Squidmaps – make web maps without code and publish them instantly",
+    "shortDescription": "I built squidmaps as an affordable, no-code map builder to help with the pain of hosting and publishing web maps. It&#x27;s designed with s…",
+    "fullDescription": "I built squidmaps as an affordable, no-code map builder to help with the pain of hosting and publishing web maps. It&#x27;s designed with simpler use cases in mind like nearby attractions maps, travel maps, food tours, territory maps, journalism maps, planning maps, etc. Squidmaps gives you an intuitive set of drawing and editing tools, allows for data import from just about any format, and gives you a nice github-style URL for your maps (think `username&#x2F;map-id`). All maps are defined with an open spec, and there&#x27;s an ephemeral maps endpoint which allows you to bring your own AI-assistant to generate a map. Once you have it looking they way you want, you can &quot;claim&quot; the map to add it to your account. I&#x27;d love your feedback on the editor UI or the flow of creating a map from your AI assistant. No signup necessary to try them.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://squidmaps.io/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50747231",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "free-pdf-road-maps-of-all-of-the-us-canada-and-mexico-in-36-gb-hn",
+    "title": "Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+    "shortDescription": "I built Common Knowledge Maps after an emergency preparedness workshop earlier this year, as a first step toward developing free and easily…",
+    "fullDescription": "I built Common Knowledge Maps after an emergency preparedness workshop earlier this year, as a first step toward developing free and easily shared knowledge references for households. Most of us have come to rely on phones for navigation and no longer keep paper maps. So without cell service or pre-cached tiles, many will likely have no map at all. CoMaps and other offline map apps are awesome but can take up a lot of space, especially on a phone, and aren&#x27;t easily shared if the internet&#x27;s not available. Common Knowledge Maps are ~5MB PDFs each, and open-able on nearly every smartphone, with a single PDF typically covering multiple counties&#x2F;districts. When there&#x27;s no internet you can easily send anyone nearby a map of your region using AirDrop or Quick Share. I&#x27;d love to hear how your phone handles these maps, whether the hyperlinking works well for you, and what&#x27;s missing that you&#x27;d want to see added. Maps are free to download and CC BY 4.0 licensed. Map data © OpenStreetMap contributors.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://ourcommonknowledge.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50747123",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "cubicle-a-pixel-campus-where-ai-agents-work-on-your-repo-as-a-team-hn",
+    "title": "Cubicle – A pixel campus where AI agents work on your repo as a team",
+    "shortDescription": "Проект «Cubicle – A pixel campus where AI agents work on your repo as a team», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Cubicle – A pixel campus where AI agents work on your repo as a team», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/JustVugg/cubicle",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746897",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "sisoco-one-uk-company-checks-for-ai-agents-no-api-key-to-try-hn",
+    "title": "Sisoco One – UK company checks for AI agents, no API key to try",
+    "shortDescription": "Проект «Sisoco One – UK company checks for AI agents, no API key to try», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Sisoco One – UK company checks for AI agents, no API key to try», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://api.sisoco.co.uk/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746615",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "who-owes-whom-in-the-ai-buildout-mapped-from-sec-filings-hn",
+    "title": "Who owes whom in the AI buildout, mapped from SEC filings",
+    "shortDescription": "Проект «Who owes whom in the AI buildout, mapped from SEC filings», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Who owes whom in the AI buildout, mapped from SEC filings», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://data.beetl.io/ai-bubble/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746400",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "ag-ui-an-open-protocol-for-connecting-ai-agents-to-front-ends-hn",
+    "title": "AG-UI, An open protocol for connecting AI agents to front ends",
+    "shortDescription": "Проект «AG-UI, An open protocol for connecting AI agents to front ends», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AG-UI, An open protocol for connecting AI agents to front ends», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/akshaypalekar15/ag-ui-inspector",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746304",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "six-ais-score-each-others-responses-hn",
+    "title": "Six Ai's score each others responses",
+    "shortDescription": "Проект «Six Ai's score each others responses», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Six Ai's score each others responses», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://cheyx.net/how-it-works/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746143",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "locally-a-local-cloud-emulator-for-azure-and-microsoft-entra-hn",
+    "title": "Locally – a local cloud emulator for Azure and Microsoft Entra",
+    "shortDescription": "Hey HN. I&#x27;ve spent the better part of the last decade working on tooling for Azure, most of it as the engineering lead for the AzureRM…",
+    "fullDescription": "Hey HN. I&#x27;ve spent the better part of the last decade working on tooling for Azure, most of it as the engineering lead for the AzureRM Terraform Provider. The one thing that’s really bugged me over the years has been the feedback loop. Sometimes resources can take a while to provision, sometimes there’s not enough quota available in that region, and sometimes that region can’t be used at all (like an outage, or a new account not being able to use that region). I’ve been working on Locally, which is a local emulator for both Microsoft Azure and Microsoft Entra, it implements both the Control Plane side (Azure Resource Manager) and the Data Plane side (things like Application Insights, Key Vault, Storage, etc). Locally lets you provision your infrastructure and then deploy and run your applications on it - all on your local machine. It&#x27;s easy to get started too - you can run Azure CLI commands against Locally just by prefixing them with &quot;locally run&quot;, for example: &gt; locally run az group list You get multiple subscriptions, real identities (as users, service principals and managed identities), real role-based access control and real policy integration. That means you can give each AI agent its own subscription, or run multiple sets of tests in parallel, each against its own subscription. It works with the tools you use every day (like HashiCorp Terraform, OpenTofu, Pulumi, and the Azure CLI) - meaning that you can deploy your existing Terraform configurations to Locally - and currently supports 39 different Resource Providers and 18 Data Plane emulators, with more on the way. Locally also goes beyond what you can do in Azure. You can simulate outages (to learn how your application actually behaves), see the minimum permissions your deployment needs, pause and resume Service Bus queues, and a whole lot more. Locally is now in Public Preview (with all features for free), and once it&#x27;s out of preview there&#x27;ll be a generous free tier and paid plans to support development. I&#x27;d love to hear what you think - you can try it for yourself and read the launch announcement using the links below: * Docs: https:&#x2F;&#x2F;locally.build&#x2F;docs&#x2F;getting-started * Launch announcement: https:&#x2F;&#x2F;locally.build&#x2F;blog&#x2F;2026-11-27&#x2F;introducing-locally-fo...\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://locally.build/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50746036",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "ai-keyboard-hn",
+    "title": "AI Keyboard",
+    "shortDescription": "Write smarter with powerful AI tools built directly into your keyboard. Improve your messages change your tone and communicate with confide…",
+    "fullDescription": "Write smarter with powerful AI tools built directly into your keyboard. Improve your messages change your tone and communicate with confidence without switching apps.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.aikeyboard.in/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50745995",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "extremely-autonomous-agents-an-open-source-ai-agency-on-your-desktop-hn",
+    "title": "EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+    "shortDescription": "Проект «EXTREMELY Autonomous Agents – an open-source AI agency on your desktop», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «EXTREMELY Autonomous Agents – an open-source AI agency on your desktop», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50744631",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
+    "slug": "platform-for-crowdfunding-forest-restoration-hn",
+    "title": "Platform for Crowdfunding Forest Restoration",
+    "shortDescription": "Hello everyone! I’d like to share an update on the ecosystem restoration project I’ve been working on. It’s a project for crowdfunding fore…",
+    "fullDescription": "Hello everyone! I’d like to share an update on the ecosystem restoration project I’ve been working on. It’s a project for crowdfunding forest restoration, where people can contribute to gradually plant a whole forest through planting plans and get real-time feedback on their positive impact, while we do all fieldwork with our local partners. It also addresses the main issues of many tree-planting initiatives, like reforesting industrial plantations or assigning impact of an adult tree to all seedlings. We aim to turn degraded land into diverse ecosystems and provide reliable feedback on each contributor’s impact. Recently we’ve done a major overhaul of the website and application, to improve overall look, performance, and user experience. Main changes include: graphic redesign of the website, app, and email reports, improved messaging, addition of the Polish language and more affordable plan option. As for future development, we plan to add information about our planting sites, including their descriptions, photos, and other updates, streamline and automate offer for business, and expand reporting on other ecosystem services. Although, we still need more contributors to advance to the next stage and prepare our first fieldwork for the next season. I’d appreciate any suggestions or contact recommendations that could help us bring in more people to the platform.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://greenwedge.eco/en",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50744342",
+    "createdAt": "2026-12-03T16:17:09.573Z"
+  },
+  {
     "slug": "gonzalomo-sdxl-workflows-local-ai-github",
     "title": "gonzalomo-sdxl-workflows-local-ai",
     "shortDescription": "GonzaLomo SDXL Workflows, GonzaLomo SDXL Workflows Download Free Windows x64, GonzaLomo SDXL Workflows Pro Portable Studio Setup, Gonzalomo…",
