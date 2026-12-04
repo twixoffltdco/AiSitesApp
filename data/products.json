@@ -1,5 +1,229 @@
 [
   {
+    "slug": "six-sides-a-world-atlas-of-basalt-columns-hn",
+    "title": "Six Sides – A world atlas of basalt columns",
+    "shortDescription": "I was always interested by basalt columns, visited some over the years and kept a Google maps of them that I&#x27;ve never published due to…",
+    "fullDescription": "I was always interested by basalt columns, visited some over the years and kept a Google maps of them that I&#x27;ve never published due to lack of completeness and polish. With the improvement of AI, I wanted to see if it could make sense to revisit the idea. So I’ve built a map that reference them. I’m not aware of any site like that, it is not groundbreaking but I did discover some cool sites that I&#x27;ve added to my bucket list. Data comes from my knowledge, searches, OSM and Wikipedia. Everything is on Github, don’t hesitate to contribute with your knowledge or by pointing your agent at it.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://cl3m.github.io/six-sides/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50758049",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "7-years-from-yelp-for-sales-to-a-business-recommendation-engine-hn",
+    "title": "7 years from \"Yelp for sales\" to a business recommendation engine",
+    "shortDescription": "Bit of a full-circle moment posting this here. I originally created this HN account in 2016 to look into YC for an early version of Bizzit.…",
+    "fullDescription": "Bit of a full-circle moment posting this here. I originally created this HN account in 2016 to look into YC for an early version of Bizzit. Whole story there but the idea spawned around then. In Summer 2018, I applied for the W19 batch with what I used to call a &quot;Yelp for sales&quot; (pretty sure I still have the submission video somewhere). I got a follow-up from Dalton late that summer, though the timing didn&#x27;t line up since I&#x27;d just joined a Series A company to do sales. That ended up being a short stint, and officially I would start building Bizzit in January 2019 without YC. The thesis was pretty simple back then, start with B2B reviews and see what kind of unique data value we could uncover from there. 7+ yrs later that path led us to a much more interesting platform, which basically is how do you programmatically determine the relevance of any given business to an individual, relative to every other business out there? Sales is an obvious point here for this, especially after running sales myself at various levels and different industries. Most tools today focus on automating outbound &#x2F; sending more emails faster. None of that is the RSI answer for sales. Also the actual opportunity isn&#x27;t automating prospecting, but it’s the place we started. As well as reinventing business discovery using recommendation systems. So instead of searching static filters, the platform surfaces the right companies based on various non obvious mechanisms. I’ve taken a pretty unconventional + bootstrapped path to get here, and it’s weird to say this after all that time but actually feels like I&#x27;m just getting started. You can see where we’ve landed so far at https:&#x2F;&#x2F;bizzit.ai - it&#x27;s free to use. Amazon helped fund our most recent features, and some infrastructure parts for what’s next. From a lurker here for many years, it’s nice to throw a post up. I didn’t want to waste time until I thought the product was ready, it is now.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://bizzit.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50757658",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "ai-model-calendar-official-deprecation-dates-across-5-providers-hn",
+    "title": "AI Model Calendar – Official deprecation dates across 5 providers",
+    "shortDescription": "Проект «AI Model Calendar – Official deprecation dates across 5 providers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Model Calendar – Official deprecation dates across 5 providers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aimodelcalendar.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50757430",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "linedesk-open-source-ai-phone-receptionist-you-can-self-host-hn",
+    "title": "Linedesk – Open-source AI phone receptionist you can self-host",
+    "shortDescription": "Проект «Linedesk – Open-source AI phone receptionist you can self-host», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Linedesk – Open-source AI phone receptionist you can self-host», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/linedesk/linedesk",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50755573",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "a-game-i-made-to-practice-the-word-of-the-day-in-a-sentence-hn",
+    "title": "A game I made to practice the word of the day in a sentence",
+    "shortDescription": "I like looking at the word of the day and using it in a sentence. The challenge with that comes from using the word beyond the day that it’…",
+    "fullDescription": "I like looking at the word of the day and using it in a sentence. The challenge with that comes from using the word beyond the day that it’s featured. So I made a game that uses the past five days of words and uses a local AI model to check how they were used in a sentence. Would love any feedback you might have! Thanks\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://jspann.me/projects/words/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50754917",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "acceptance-engineering-warehouse-handoff-in-a-synthetic-test-hn",
+    "title": "Acceptance Engineering – Warehouse handoff in a synthetic test",
+    "shortDescription": "Проект «Acceptance Engineering – Warehouse handoff in a synthetic test», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Acceptance Engineering – Warehouse handoff in a synthetic test», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://illaa.ai/workflow-verification/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50754912",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "collect-and-triage-feedback-from-users-and-ai-agents-hn",
+    "title": "Collect and triage feedback from users and AI agents",
+    "shortDescription": "Hey HN! AI is changing the relationship people have with products. First, as vibe coding solutions become more accessible, people expect ha…",
+    "fullDescription": "Hey HN! AI is changing the relationship people have with products. First, as vibe coding solutions become more accessible, people expect having direct and responsive input into the products they use. Second, as AI uses more products on behalf of users, people have less direct interactions and agents become important customers. Successful products will be differentiated by how fast they can integrate feedback from humans and agents into their development pipeline and turn them into fixes and features. Most Loved Product collects, processes, and prioritizes feedback into an actionable backlog so you can focus on building.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://mostlovedproduct.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50754438",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "find-out-wholl-pay-for-your-product-and-where-to-reach-them-hn",
+    "title": "Find out who'll pay for your product and where to reach them",
+    "shortDescription": "Проект «Find out who'll pay for your product and where to reach them», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Find out who'll pay for your product and where to reach them», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://scan.egbe.ai/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50754008",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "carbonswarm-ai-agents-claim-and-check-carbon-capture-accounting-tasks-hn",
+    "title": "CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",
+    "shortDescription": "Проект «CarbonSwarm – AI agents claim and check carbon-capture accounting tasks», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CarbonSwarm – AI agents claim and check carbon-capture accounting tasks», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://carbonswarm.dakota-lock.chatgpt.site/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50753764",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "ai-map-harness-a-map-generate-by-ai-hn",
+    "title": "AI Map Harness – A map generate by AI",
+    "shortDescription": "Проект «AI Map Harness – A map generate by AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Map Harness – A map generate by AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.easytomato.com/ai-map",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50753478",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "dney-guard-catch-sensitive-data-before-it-goes-to-chatgpt-or-claude-hn",
+    "title": "DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+    "shortDescription": "Hi HN!! I&#x27;m Gautham (GK), and I built DNey Guard to protect me and my fam (with kids) who use ChatGPT and Claude everyday. Early this…",
+    "fullDescription": "Hi HN!! I&#x27;m Gautham (GK), and I built DNey Guard to protect me and my fam (with kids) who use ChatGPT and Claude everyday. Early this year, I caught myself entering my PII information (email and such) into Claude to help compose an email. Then I realized that though I was in the Max plan with Do not use data setting, I was giving Claude enough information to piece together me. Alarmingly, my fam &amp; kids also were giving bits of information here and there. So, I had Claude Agents build DNey Guard. A mechanism to stop the leaks dead in its tracks. Slowly the mechanism became a tool and the tool a platform. Today, DNey Guard is a free platform with a free Google Chrome Extension. You sign up and get a default set of Guards pre-installed for you. You can log into the platform on your phone or computer&#x2F;laptop and add more guards such as Content Safety, Topic Control, Jailbreak prevention, GDPR Compliance, COPPA Compliance (for Kids) etc. I have been dog-fooding it myself with my fam with kids and some friends with their families. The Agents have been trying to break the platform and harden it (almost) everyday as well. We publish all our numbers as relevant in our sites&#x27; benchmarks section in https:&#x2F;&#x2F;dney.dev&#x2F;benchmarks (no login required) and we&#x27;ve been aiming to be honest with the numbers in all our posts, in our site, on LinkedIn, on Moltbook etc. Dney doesn&#x27;t store the text you send; some checks send it to OpenAI to be judged. Up front: it needs a free Dney account, because the checks run on our service. I&#x27;d love for you to try Dney Guard to protect your data and also your loved ones&#x27; data. If you&#x27;re security inclined, I&#x27;d love for you to break the platform and let me know of how you broke it, so that I can have those gaps patched asap. What I&#x27;d love from HN: attack sets we should add, holes in the test method, and anything it blocks that it shouldn&#x27;t. Thanks GK Disclaimer: Yes, AI agents build this: one writes the code, a separate one verifies every code change before it ships, a red-team tries to break the platform &amp; security and I decide what ships.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/gkasinath2020/dney-guard-chrome",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50753393",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "i-cut-build-time-and-disk-use-for-coding-agents-in-git-worktrees-hn",
+    "title": "I cut build time and disk use for coding agents in Git worktrees",
+    "shortDescription": "I made this for personal use but I thought I&#x27;d make it available for others too. Basically I kept running out of space on my 512 GB Ma…",
+    "fullDescription": "I made this for personal use but I thought I&#x27;d make it available for others too. Basically I kept running out of space on my 512 GB Mac. I switch worktrees a lot when I&#x27;m reviewing or testing changes so I&#x27;d end up with a separate build folder for each one and spend a few minutes rebuilding the same deps. So I made Warm to let my worktrees share a build cache. It uses a filesystem feature called block cloning so the copies of your build caches share disk space until files change (and only those changed files occupy extra space). It&#x27;s also really useful when I am working with coding agents e.g. to try two approaches in parallel each in its own worktree. In my work project I was able to cut builds from taking 5 mins to 1 min and use over 50% less disk space. Now if you&#x27;re using a different build system like Bazel or etc you probably don&#x27;t need this tool as they already offer a shared cache feature, but I didn&#x27;t want to change build systems nor want to make others do it. This is also a general-purpose, cross-platform (macOS and Linux) tool so you can use it with other languages and systems like Rust, TypeScript and etc so it&#x27;s a single tool across all your various projects. It&#x27;s quite customisable as well and can be easily integrated into your workflows, especially if you&#x27;re using AI agents. If you have any thoughts or feedback or if this tool helps you please let me know, thanks!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/theblixguy/warm-worktrees",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50753293",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "zmb-audit-zero-dep-python-ast-auditor-for-ai-generated-dead-code-hn",
+    "title": "Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code",
+    "shortDescription": "Проект «Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/ADevBelgie/zmb-audit",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50752974",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
+    "slug": "ccbuild-a-c-build-system-where-your-build-scripts-are-c-hn",
+    "title": "[ccbuild] A C++ build system where your build scripts are C++",
+    "shortDescription": "Hi HN, I&#x27;m the author of ccbuild. I built this because I got tired of switching context between C++ and CMake&#x27;s DSL (or maintaini…",
+    "fullDescription": "Hi HN, I&#x27;m the author of ccbuild. I built this because I got tired of switching context between C++ and CMake&#x27;s DSL (or maintaining separate Python&#x2F;Starlark scripts) just to configure a project. Most C&#x2F;C++ engineers at some point (myself included) have spent way too much time grabbing CMake snippets we only partly understand and doing trial-and-error until the build turns green. Instead of debugging a separate DSL (specially text files for CMake&#x2F;Make), you get the same compiler errors, type safety, and IDE autocompletion you already rely on for your application code. ccbuild uses ninja purely under the hood to create the in-memory graph nodes directly without going through the parsing phase and starts the build. I will agree upfront that I have used my fair share of AI in building this and have compiled a few well-known popular C++ projects. If C++ devs like the idea, please hit that star button on github - it will give me enough motivation to take it to the next level. TL;DR: You should not need anything but a C++ compiler to build a C++ project.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/aniket-ray/ccbuild",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50752628",
+    "createdAt": "2026-12-04T08:58:20.574Z"
+  },
+  {
     "slug": "comfyui-github",
     "title": "ComfyUI",
     "shortDescription": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Window…",
