@@ -1,5 +1,181 @@
 [
   {
+    "slug": "doom-mcp-chatgpt-plays-games-incl-in-voice-mode-hn",
+    "title": "Doom MCP – ChatGPT plays games incl. in Voice Mode",
+    "shortDescription": "Who says LLMs can&#x27;t have fun? We made ChatGPT play DOOM on its own. We run DOOM (headless as WebAssembly) on a Vercel server and pipe…",
+    "fullDescription": "Who says LLMs can&#x27;t have fun? We made ChatGPT play DOOM on its own. We run DOOM (headless as WebAssembly) on a Vercel server and pipe it into the chat via the MCP Apps extension. Works in both Claude and ChatGPT. And if you&#x27;re not happy with its performance you can tell it what to do with Voice Mode: &quot;go left&quot;, &quot;go through the door&quot;. It&#x27;s slow but it works. Voice tool calling is not made for realtime games so we also added time-freeze to compensate for that. The most fun part is that if you give it a goal, it iterates on its own (sending commands in batch) and it can even complete levels! Demo was a couple of weeks ago at AI Tinkerers Berlin. We built it together with my colleague Eros (we&#x27;re MCP Apps developers during the day..)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ionut85/doom-mcp-app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50764206",
+    "createdAt": "2026-12-04T17:49:12.478Z"
+  },
+  {
+    "slug": "ai-news-daily-what-shipped-in-ai-today-every-morning-6am-pacific-hn",
+    "title": "AI News Daily – What shipped in AI today. Every morning, 6am Pacific",
+    "shortDescription": "Проект «AI News Daily – What shipped in AI today. Every morning, 6am Pacific», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI News Daily – What shipped in AI today. Every morning, 6am Pacific», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ai.bl0ggers.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50764102",
+    "createdAt": "2026-12-04T17:49:12.478Z"
+  },
+  {
+    "slug": "qed-codex-index-of-human-and-ai-informalizations-of-lean-proofs-hn",
+    "title": "QED Codex – index of human and AI informalizations of Lean proofs",
+    "shortDescription": "The idea is that we&#x27;re going to be overwhelmed with AI generated Lean proofs that are difficult if not impossible for humans to unders…",
+    "fullDescription": "The idea is that we&#x27;re going to be overwhelmed with AI generated Lean proofs that are difficult if not impossible for humans to understand. AI is good at formalizing, perhaps it&#x27;s good at informalizing and we crowd source informalizaitons to help humans understand what the AI is generating. If you have spare tokens and would like to contribute: https:&#x2F;&#x2F;qedcodex.org&#x2F;join.txt Feedback welcome, especially from anyone with expertise in interpreting large formalizations and Lean proofs.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://qedcodex.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50764042",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "mechy-hn",
+    "title": "Mechy",
+    "shortDescription": "We just released a beta version of Mechy.ai, an ai native worksapce for physical design. Based on the benchmarks we have run it&#x27;s the…",
+    "fullDescription": "We just released a beta version of Mechy.ai, an ai native worksapce for physical design. Based on the benchmarks we have run it&#x27;s the best harness for physical design.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://twitter.com/farevalo27/status/2128891951617323027",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50763299",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "we-fed-1-article-into-8-ai-infographic-tools-raw-outputs-hn",
+    "title": "We fed 1 article into 8 AI infographic tools – raw outputs",
+    "shortDescription": "Проект «We fed 1 article into 8 AI infographic tools – raw outputs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «We fed 1 article into 8 AI infographic tools – raw outputs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.summagraph.com/best-ai-infographic-generators",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50762691",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "tempora-1-an-open-weight-27b-model-for-semantic-video-segmentation-hn",
+    "title": "Tempora-1 – An open-weight 27B model for semantic video segmentation",
+    "shortDescription": "Проект «Tempora-1 – An open-weight 27B model for semantic video segmentation», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Tempora-1 – An open-weight 27B model for semantic video segmentation», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://goambient.ai/blog/tempora-1/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50762428",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "bcl-v35-deterministic-ai-context-and-merkle-ledger-193ms-latency-hn",
+    "title": "BCL v3.5 – Deterministic AI Context and Merkle Ledger (1.93ms Latency)",
+    "shortDescription": "Проект «BCL v3.5 – Deterministic AI Context and Merkle Ledger (1.93ms Latency)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «BCL v3.5 – Deterministic AI Context and Merkle Ledger (1.93ms Latency)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.starkaiindustry.com/bcl-details.html",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50761960",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "i-made-a-free-directory-to-find-the-best-x-articles-by-topic-hn",
+    "title": "I made a free directory to find the best X Articles by topic",
+    "shortDescription": "Hi HN – my name is Imran. I’m a solo developer. Whilst there is some great in-depth material on X, it can be difficult to find. The X searc…",
+    "fullDescription": "Hi HN – my name is Imran. I’m a solo developer. Whilst there is some great in-depth material on X, it can be difficult to find. The X search functionality is optimised for searching for tweets and therefore, even good articles may become less easily searchable a few days after being published. I have created a basic index which enables people to explore X Articles. Articles can then be filtered by area of interest (for example, AI or marketing) and users can view the source article on X. Only thumbnails, titles, brief descriptions and links are provided. Nothing is hosted or duplicated so the source material and its audience continue to belong to the author. Some points to note: - There is no X API. As this is chargeable I wanted to keep this index free. Therefore, articles are manually and also community-sourced. - It has been created using Astro and is intentionally basic. - It favours the user. The intention is to create a superior solution for exploring and consuming material rather than for authoring it. At present, it is still largely populated with articles that I myself have found and enjoyed so remains a limited resource. I’d greatly value your views on: 1. What areas and&#x2F;or filters might prove most helpful? 2. Would you use an index such as this to locate articles or is X’s search already sufficient for this purpose? 3. What would persuade you to confidently source an article via such an index? I’m happy to discuss in more detail how this index has been constructed.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://directory.tweet-brain.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50760720",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "speichermd-git-backed-markdown-reader-with-idp-and-mcp-access-control-hn",
+    "title": "Speicher.md Git-backed Markdown reader with IdP and MCP access control",
+    "shortDescription": "Hi, I’m Ferdi. Sharing multi-file Markdown through Google Docs or OneDrive is clunky, and tools like Obsidian aren&#x27;t built for fine-gr…",
+    "fullDescription": "Hi, I’m Ferdi. Sharing multi-file Markdown through Google Docs or OneDrive is clunky, and tools like Obsidian aren&#x27;t built for fine-grained access control (especially if you also want AI agents over MCP to query it). Over the past six months, I built speicher.md to sync Markdown from Git remotes and define access rules as code via per-folder .speicher.yaml files. Users can authenticate with Entra ID, GitHub, or magic links, and their permissions are then enforced in the web reader, search and MCP endpoint via OAuth. I see the following use-cases: - Sharing technical documentation internally or with external customers&#x2F;partners using their identity provider. - Maintaining a shared &quot;company brain&quot; where sensitive docs need to stay restricted by user or group. We already use it at my company to share technical documentation with customers via their own identity providers, and I use it to share documents across university groups. - Live demo (our own docs): https:&#x2F;&#x2F;docs.speicher.md - Repo: https:&#x2F;&#x2F;github.com&#x2F;coPetence&#x2F;speicher.md\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/coPetence/speicher.md",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50760530",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "wee-made-weemuu-a-friendly-ai-team-hn",
+    "title": "Wee made weemuu, a friendly AI team",
+    "shortDescription": "Проект «Wee made weemuu, a friendly AI team», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Wee made weemuu, a friendly AI team», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/tmlunde/weemuu",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50760450",
+    "createdAt": "2026-12-04T17:49:12.479Z"
+  },
+  {
+    "slug": "everglow-a-private-ai-journal-for-iphone-that-cites-your-own-entries-hn",
+    "title": "Everglow – a private AI journal for iPhone that cites your own entries",
+    "shortDescription": "I built Everglow, an iphone and ipad journal where you can write entries, chat with companion, and ask questions across everything you wrot…",
+    "fullDescription": "I built Everglow, an iphone and ipad journal where you can write entries, chat with companion, and ask questions across everything you wrote. The reason why I built it was as I&#x27;m growing older, I felt like my memory is getting worse and worse, so I need a journal app to help me remember what happens in my daily life. I tried lots of journal apps out there and always felt like there&#x27;s something missing. I&#x27;m an engineer myself and I can build my own app that fits what I, and how I felt others as well, need. The journal stays on your device, there&#x27;s no account, icloud sync is optional, and you can export your journal anytime. The AI runs on-device, BYOT, or LLM service hosted by me. It has free quotas for you to try it. I&#x27;d love feedbacks!\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50760218",
+    "createdAt": "2026-12-04T17:49:12.480Z"
+  },
+  {
     "slug": "six-sides-a-world-atlas-of-basalt-columns-hn",
     "title": "Six Sides – A world atlas of basalt columns",
     "shortDescription": "I was always interested by basalt columns, visited some over the years and kept a Google maps of them that I&#x27;ve never published due to…",
