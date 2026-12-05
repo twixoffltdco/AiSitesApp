@@ -1,5 +1,117 @@
 [
   {
+    "slug": "study-with-a-pen-and-paper-using-ai-as-a-tutor-and-grader-hn",
+    "title": "Study with a pen and paper, using AI as a tutor and grader",
+    "shortDescription": "Проект «Study with a pen and paper, using AI as a tutor and grader», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Study with a pen and paper, using AI as a tutor and grader», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/nichochar/ari",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50778562",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "status-pane-steer-your-ai-agents-plan-in-real-time-via-terminal-pane-hn",
+    "title": "Status Pane – steer your AI agent's plan in real-time via terminal pane",
+    "shortDescription": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and…",
+    "fullDescription": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others are coming\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/naorlov/status-pane",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50777205",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "keep-the-ai-polish-show-your-human-thinking-for-social-media-posts-hn",
+    "title": "Keep the AI polish. Show your human thinking for social media posts",
+    "shortDescription": "Проект «Keep the AI polish. Show your human thinking for social media posts», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Keep the AI polish. Show your human thinking for social media posts», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://original-thinking.github.io/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50776821",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "3700-ai-ugc-reactions-for-tiktok-and-instagram-to-promote-your-app-hn",
+    "title": "3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+    "shortDescription": "Проект «3,700 AI UGC reactions for TikTok and Instagram to promote your app», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «3,700 AI UGC reactions for TikTok and Instagram to promote your app», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://www.ugcreactionvideos.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50776387",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "keyvo-native-voice-keyboard-for-mac-windows-ios-and-android-hn",
+    "title": "Keyvo – Native Voice Keyboard for Mac, Windows, iOS, and Android",
+    "shortDescription": "Проект «Keyvo – Native Voice Keyboard for Mac, Windows, iOS, and Android», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Keyvo – Native Voice Keyboard for Mac, Windows, iOS, and Android», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://keyvo.needslab.ai/en/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50776275",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "meetwing-meetups-your-ai-agent-arranges-for-you-hn",
+    "title": "Meetwing – meetups your AI agent arranges for you",
+    "shortDescription": "Проект «Meetwing – meetups your AI agent arranges for you», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Meetwing – meetups your AI agent arranges for you», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://meetwing.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50776200",
+    "createdAt": "2026-12-05T23:48:46.211Z"
+  },
+  {
+    "slug": "fewer-ai-tokens-better-context-no-silent-information-loss-hn",
+    "title": "Fewer AI tokens. Better context. No silent information loss",
+    "shortDescription": "I use AI coding agents for almost all my side projects and I kept running into usage limits. At some point, I started to look at what my to…",
+    "fullDescription": "I use AI coding agents for almost all my side projects and I kept running into usage limits. At some point, I started to look at what my tokens were actually being used for. A surprising amount was just passing tests, repetitive logs, huge JSON responses and terminal output that the agent didn&#x27;t actually need. I tried some existing tools that address this problem. Although it helped reduce token consumption, I wasn&#x27;t very satisfied with their reliability in my own testing. My biggest concern was that: what happens when the information being removed is the exact information the agent needs? So I started building Pithio. It&#x27;s an open-source tool that runs locally and compresses the output that AI agents read. The difference I wanted was that the agent should know when something has been omitted and be able to retrieve the original details when needed. While benchmarking , I noticed something interesting. In some workloads, reducing the amount of context actually improved answer accuracy. Here are some of my initial results using Claude Haiku: *Developer tool outputs (171 questions):* - 29% fewer input tokens - Accuracy went from 86.5% to 91.8% *System logs (54 questions):* - 60% fewer input tokens - Accuracy went from 57.4% to 74.1% These are initial benchmark results, not a claim that compression always improves accuracy. I&#x27;ve made the methodology publicly available in my website so others can check it out. Pithio supports terminal output, logs, JSON, CSV, web pages and MCP tools, with integration options for Claude Code, Codex and custom agents. I first built it for myself as a simple terminal application, but decided to open-source it since I believe other developers might be facing this same problem. GitHub: https:&#x2F;&#x2F;github.com&#x2F;allenjoseph05&#x2F;pithio Website: https:&#x2F;&#x2F;pithio.dev&#x2F; I&#x27;m still in the early stages and would really appreciate technical feedback especially from people who have used similar tools. What would make you trust a context compression tool enough to use it in your daily coding workflow? And if you&#x27;ve encountered such cases where existing tools removed important information, I&#x27;d love to hear about them and use those cases to improve Pithio. I know the application might not be perfect and there is always a room for improvement, hence I don&#x27;t want to make any guaranteed claim and would really appreciate feedbacks and improve it. Thank you in advance.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/allenjoseph05/pithio",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50776066",
+    "createdAt": "2026-12-05T23:48:46.212Z"
+  },
+  {
     "slug": "9routerx-vscode-github",
     "title": "9routerx-vscode",
     "shortDescription": "9RouterX VS Code extension - model picker, status bar, dashboard link",
