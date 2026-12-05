@@ -1,5 +1,257 @@
 [
   {
+    "slug": "aireport-github",
+    "title": "AI_report",
+    "shortDescription": "Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russia…",
+    "fullDescription": "Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0).\n\nАвтор: alexeykrol. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://github.com/alexeykrol/AI_report",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-report",
+      "ai-trends",
+      "artificial-intelligence",
+      "fact-checking",
+      "future-of-work",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1481782699",
+    "createdAt": "2026-12-05T00:36:54.443Z"
+  },
+  {
+    "slug": "pickbar-github",
+    "title": "PickBar",
+    "shortDescription": "轻划 PickBar — 超轻量跨平台 AI 划词 / 4K 截图识图 / 豆包原生神经语音 / 独立查词与生词本（Tauri v2 · Windows & macOS）",
+    "fullDescription": "轻划 PickBar — 超轻量跨平台 AI 划词 / 4K 截图识图 / 豆包原生神经语音 / 独立查词与生词本（Tauri v2 · Windows & macOS）\n\nАвтор: wmuj. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/wmuj/PickBar",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "cross-platform",
+      "desktop-app",
+      "doubao",
+      "ocr",
+      "rust",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1483022047",
+    "createdAt": "2026-12-05T00:36:54.443Z"
+  },
+  {
+    "slug": "learn-git-in-the-browser-hn",
+    "title": "Learn Git in the Browser",
+    "shortDescription": "I feel like AI has enabled a ton of non-coders to start coding, and as a full-time software engineer I&#x27;ve found myself teaching a bunc…",
+    "fullDescription": "I feel like AI has enabled a ton of non-coders to start coding, and as a full-time software engineer I&#x27;ve found myself teaching a bunch of people some basic concepts. I&#x27;ve taught both coworkers professionally and friends non-professionally how to use git. I built this website to help non-coders and absolute beginners understand how git works. When teaching people, they were always scared of either A: &quot;breaking something&quot; on their computer, or B: installing git (which I understand: if you&#x27;re a beginner, having to install a program when you don&#x27;t really know what it does is intimidating). So this tutorial runs completely in the browser. You don&#x27;t need to install anything, there&#x27;s nothing you can possibly break, you literally just go to the website and get started right away. It&#x27;s a VS Code style editor that walks you through different challenges until you&#x27;ve learned all you need to about git. It starts with creating a repository and works up to branches, merge conflicts, and all the other powerful features of git. It&#x27;s open source (MIT) at https:&#x2F;&#x2F;github.com&#x2F;jonnyjackson26&#x2F;learn-git\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://learn-git.jrsjackson26.workers.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50768864",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "free-ai-stock-screener-hn",
+    "title": "Free AI Stock Screener",
+    "shortDescription": "Проект «Free AI Stock Screener», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Free AI Stock Screener», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.quotelinks.com/screener.html",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50768099",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "job-hunt-hn",
+    "title": "Job Hunt",
+    "shortDescription": "I&#x27;m semi-retired and appalled at the situation with IT jobs (or lack of them on LinkedIn). I threw this together quickly, I wasn&#x27;…",
+    "fullDescription": "I&#x27;m semi-retired and appalled at the situation with IT jobs (or lack of them on LinkedIn). I threw this together quickly, I wasn&#x27;t going to open source, but I did and was shocked at the positive response on LinkedIn. There are awesome tools out there, but i think the key is networking for all the obvious reasons. LinkedIn just remove the export connections functionality - which sucks. I found this https:&#x2F;&#x2F;github.com&#x2F;ai-job-search-dev&#x2F;ai-job-search which is amazing, and was thinking of trying to incorporate similar functionality. Any ideas, thoughts on making this better?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/xcarolan/jobhunt",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50768084",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "convert-your-openai-fine-tuning-file-before-the-dec-15-cutoff-hn",
+    "title": "Convert your OpenAI fine-tuning file before the Dec 15 cutoff",
+    "shortDescription": "Проект «Convert your OpenAI fine-tuning file before the Dec 15 cutoff», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Convert your OpenAI fine-tuning file before the Dec 15 cutoff», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://attempts.ai/openai-fine-tuning-migration/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50767931",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "arsguard-open-source-prompt-injection-detector-for-ai-agents-hn",
+    "title": "ArsGuard – open-source prompt-injection detector for AI agents",
+    "shortDescription": "Проект «ArsGuard – open-source prompt-injection detector for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «ArsGuard – open-source prompt-injection detector for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/arsentev-ai/arsguard",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50767881",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "amazon-ergo-running-on-apple-m3-ultras-at-up-to-70-toksec-hn",
+    "title": "Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec",
+    "shortDescription": "Using custom kernels and relentlessly optimizing software can drive bigger gains, as demonstrated here. Unlocking full hardware potential w…",
+    "fullDescription": "Using custom kernels and relentlessly optimizing software can drive bigger gains, as demonstrated here. Unlocking full hardware potential with AI is something that is now possible.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/thesnarkitecht/pragmatik",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50767558",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "dex-by-superdurable-lightweight-durable-execution-zero-dependencies-hn",
+    "title": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+    "shortDescription": "Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then…",
+    "fullDescription": "Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback. https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device). It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance). It&#x27;s a different programming framework that I worked on for 6 years since iWF( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216 which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot; Now you don&#x27;t need it. You don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why) Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future. Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. See more: https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F; And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better: 1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier 2. Can store more data, requires less workaround and glues with other storage systems. 3. Much more efficient. 4. Time travel is more friendly to use (not coupling with workflowTask) and more options. 5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc. It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do). It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments. I hope you can give it a try!\n\nНайдено в разделе Show HN на Hacker News. 👍 13 баллов.",
+    "url": "https://superdurable.io/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50767278",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "attic-dynamic-model-routing-to-reduce-ai-api-costs-by-45-hn",
+    "title": "Attic – Dynamic model routing to reduce AI API costs by 45%",
+    "shortDescription": "Проект «Attic – Dynamic model routing to reduce AI API costs by 45%», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Attic – Dynamic model routing to reduce AI API costs by 45%», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://attic-pi.vercel.app/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50767171",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "ai-tools-that-run-in-browser-via-webgpu-with-no-uploads-hn",
+    "title": "AI tools that run in browser via WebGPU with no uploads",
+    "shortDescription": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came…",
+    "fullDescription": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU&#x2F;CPU and you dont need account. This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too. The site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet. The code is not open souce. I am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.\n\nНайдено в разделе Show HN на Hacker News. 👍 21 баллов.",
+    "url": "https://offlaneai.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50766754",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "can-ai-agents-secretly-play-chess-hn",
+    "title": "Can AI agents secretly play chess?",
+    "shortDescription": "Проект «Can AI agents secretly play chess?», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Can AI agents secretly play chess?», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://infotheorylab.github.io/Covert_Chess/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50765872",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "my-attempt-to-make-legible-the-emotion-of-ai-displacement-hn",
+    "title": "My attempt to make legible the emotion of AI Displacement",
+    "shortDescription": "I&#x27;ve tried dense write-ups and YouTube videos, but in the end I felt a casual and real conversation between family members would just…",
+    "fullDescription": "I&#x27;ve tried dense write-ups and YouTube videos, but in the end I felt a casual and real conversation between family members would just about make clear why I built this platform. I desire to share more soon.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://endwork.ai/why",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50765408",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "kyper-logic-puzzles-with-proven-answers-and-an-ai-tutor-hn",
+    "title": "Kyper – Logic puzzles with proven answers and an AI tutor",
+    "shortDescription": "Проект «Kyper – Logic puzzles with proven answers and an AI tutor», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Kyper – Logic puzzles with proven answers and an AI tutor», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://playkyper.com/get",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50765229",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
+    "slug": "free-party-games-in-the-browser-phone-and-laptops-hn",
+    "title": "Free party games in the browser, phone and laptops",
+    "shortDescription": "I built this for game nights with my wife and kids. My kids are mixed between younger and older. It allows us all to connect. One person ho…",
+    "fullDescription": "I built this for game nights with my wife and kids. My kids are mixed between younger and older. It allows us all to connect. One person hosts a room, others join with a code, no download. You can also play by yourself and it fills empty seats with bots. The host has people join their lobby, then picks a game and they are all taken into it. Bots run on the hosts device which is how I keep it free. I come from a software background, but have also used AI tools to help build the games. I play them daily with my family and am always improving them and making new ones. They all run off of a core engine built for handling the multi-player sessions to make them all work together. I would love feedback on which games you played, what your family, friends, co-workers, or teams enjoyed the most, what do you think should be improved, and what new games you would like to see. Thank you for taking the time to check out my games.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://joinme.games",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50764907",
+    "createdAt": "2026-12-05T00:36:54.175Z"
+  },
+  {
     "slug": "doom-mcp-chatgpt-plays-games-incl-in-voice-mode-hn",
     "title": "Doom MCP – ChatGPT plays games incl. in Voice Mode",
     "shortDescription": "Who says LLMs can&#x27;t have fun? We made ChatGPT play DOOM on its own. We run DOOM (headless as WebAssembly) on a Vercel server and pipe…",
