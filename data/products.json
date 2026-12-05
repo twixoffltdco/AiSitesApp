@@ -1,5 +1,107 @@
 [
   {
+    "slug": "9routerx-vscode-github",
+    "title": "9routerx-vscode",
+    "shortDescription": "9RouterX VS Code extension - model picker, status bar, dashboard link",
+    "fullDescription": "9RouterX VS Code extension - model picker, status bar, dashboard link\n\nАвтор: yanstd888. Найдено в GitHub Trending (AI-тематика). ⭐ 28 звёзд.",
+    "url": "https://github.com/yanstd888/9routerx",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "developer-tools",
+      "llm",
+      "model-router",
+      "openai-compatible",
+      "vscode-extension",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1484249279",
+    "createdAt": "2026-12-05T17:44:03.416Z"
+  },
+  {
+    "slug": "open-academy-a-structured-way-to-learn-anything-with-ai-hn",
+    "title": "Open Academy, a structured way to learn anything with AI",
+    "shortDescription": "Проект «Open Academy, a structured way to learn anything with AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open Academy, a structured way to learn anything with AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://openacademy.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50775155",
+    "createdAt": "2026-12-05T17:44:03.374Z"
+  },
+  {
+    "slug": "gojent-a-small-typed-agent-runtime-for-go-hn",
+    "title": "Gojent – A small typed agent runtime for Go",
+    "shortDescription": "I love Go, there wasn&#x27;t a lightweight agent runtime or adk for it, so I built one. Most of the AI ecosystem exists in Python and TypeS…",
+    "fullDescription": "I love Go, there wasn&#x27;t a lightweight agent runtime or adk for it, so I built one. Most of the AI ecosystem exists in Python and TypeScript, but they are slow and pretty heavy for a hardware. On the other hand, Go runs on minimal resources. I built Codjent over it, a coding harness, to prove it works. It took me a lot of iterations, time and tokens to build this. Would love your feedback. Docs: gojent.com&#x2F;docs Code: github.com&#x2F;ijaidev&#x2F;gojent (Apache-2.0)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gojent.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50774869",
+    "createdAt": "2026-12-05T17:44:03.375Z"
+  },
+  {
+    "slug": "lookpose-ai-visual-pose-studio-and-chrome-side-panel-virtual-try-on-hn",
+    "title": "LookPose AI – Visual pose studio and Chrome side-panel virtual try-on",
+    "shortDescription": "Проект «LookPose AI – Visual pose studio and Chrome side-panel virtual try-on», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «LookPose AI – Visual pose studio and Chrome side-panel virtual try-on», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://lookposeai.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50773087",
+    "createdAt": "2026-12-05T17:44:03.375Z"
+  },
+  {
+    "slug": "roundtable-agent-claude-code-chairs-the-ai-apps-on-my-android-phone-hn",
+    "title": "Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
+    "shortDescription": "Проект «Roundtable-agent – Claude Code chairs the AI apps on my Android phone», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Roundtable-agent – Claude Code chairs the AI apps on my Android phone», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/bluelikeness/roundtable-agent",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50772204",
+    "createdAt": "2026-12-05T17:44:03.375Z"
+  },
+  {
+    "slug": "we-turned-our-marketing-site-into-a-flight-simulator-hn",
+    "title": "We turned our marketing site into a flight simulator",
+    "shortDescription": "We have been working on tools to help teams speed up delivery by landing changes, which gave us the idea to make a landing simulator instea…",
+    "fullDescription": "We have been working on tools to help teams speed up delivery by landing changes, which gave us the idea to make a landing simulator instead it runs in the browser and on mobile works with motion &#x2F; tilt controls. Any pilots here, see if you can beat my best score of 200!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://okae.ai/landing",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50771961",
+    "createdAt": "2026-12-05T17:44:03.375Z"
+  },
+  {
     "slug": "ai-crypto-signals-github",
     "title": "ai-crypto-signals",
     "shortDescription": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Tel…",
