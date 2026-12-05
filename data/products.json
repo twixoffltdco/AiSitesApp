@@ -1,5 +1,193 @@
 [
   {
+    "slug": "ai-crypto-signals-github",
+    "title": "ai-crypto-signals",
+    "shortDescription": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Tel…",
+    "fullDescription": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.\n\nАвтор: Oiltheexemplify. Найдено в GitHub Trending (AI-тематика). ⭐ 178 звёзд.",
+    "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "bitcoin",
+      "crypto",
+      "ethereum",
+      "machine-learning",
+      "telegram-bot",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1484351602",
+    "createdAt": "2026-12-05T08:45:57.394Z"
+  },
+  {
+    "slug": "ai-image-upscaler-github",
+    "title": "ai-image-upscaler",
+    "shortDescription": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+    "fullDescription": "Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.\n\nАвтор: Onyxoacolander. Найдено в GitHub Trending (AI-тематика). ⭐ 178 звёзд.",
+    "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "desktop",
+      "image-processing",
+      "image-upscaler",
+      "onnx",
+      "super-resolution",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1484351610",
+    "createdAt": "2026-12-05T08:45:57.394Z"
+  },
+  {
+    "slug": "ive-built-contextzip-a-tool-to-package-codebase-for-a-free-ai-chat-hn",
+    "title": "I've built contextzip, a tool to package codebase for a free AI chat",
+    "shortDescription": "Проект «I've built contextzip, a tool to package codebase for a free AI chat», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I've built contextzip, a tool to package codebase for a free AI chat», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/akadeepesh/contextzip",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50771415",
+    "createdAt": "2026-12-05T08:45:57.107Z"
+  },
+  {
+    "slug": "gitvolt-20-rewritten-using-gpui-performance-improvements-hn",
+    "title": "GitVolt 2.0, rewritten using GPUI performance improvements",
+    "shortDescription": "Release notes with performance numbers: https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;releases&#x2F;tag&#x2F;v2.0.0 For th…",
+    "fullDescription": "Release notes with performance numbers: https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;releases&#x2F;tag&#x2F;v2.0.0 For the past couple months, I&#x27;ve been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been using for a whole 10 years. I&#x27;ve always loved GitKraken, but I got to the point that it was a bottleneck in my day-to-day work, and I haven&#x27;t seen it improve the features I really care about. Yes, I made heavy use of AI to build it, almost entirely using Opus 5.5, but I&#x27;ve spent _a ton_ of time carefully designing and iterating on the UX, features, and feel. My initial version was built with tauri + CEF, and this was a great fit to get things built with great performance compared to GitKraken, but as I kept adding features it started to be obvious there was still some room for improvement. Recently, Discord announced they would be rewriting their desktop client to use GPUI. I saw that announcement like everyone else and it got me starting to think about what it could mean for GitVolt. Then the next day someone sent a PR contribution adding a GPUI version of the interface https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;pull&#x2F;25 . Damn. I wasn&#x27;t quite ready to integrate it. But this week, I hunkered down and worked on integrating it and using it as a base to replace tauri + CEF with GPUI. It was so impressive right out the gate. It was already feeling almost identical to the initial React version. But there is a lot of small interactivity bits that browser tech gives you implicitly that wasn&#x27;t quite right. It took a lot of manual testing to find these quirks. It also meant rebuilding the features from Monaco (i.e. the embeddable VSCode library for code diffs etc) necessary for a git GUI. About a month ago, all my coworkers switched over to using GitVolt and we cancelled our GitKraken team subscription. The costs had just gotten out of control for what we were using it for. We didn&#x27;t use any of the AI features, none of the team features, etc. All we wanted it for was to work with our on-prem Gitlab instance which meant we couldn&#x27;t use it for free. But also with poor worktree support and lack of basic features like image diffs, it was showing its age. Some Claude cost numbers: Since I started the project: 27.7 billion tokens, $8.9k at API rates, 8.0 weeks of 5x plan quota (using two 5x plans), meaning ~$185 of actual plan cost (at $100&#x2F;month). This week I used a lot of swarms of haiku subagents to do comparative checking between the old and new UIs to make sure all functionality was correctly ported, which was quite cheap but ballooned the token count quite a bit.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://gitvolt.com/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50771404",
+    "createdAt": "2026-12-05T08:45:57.107Z"
+  },
+  {
+    "slug": "uikitstech-84-open-source-ui-skill-packs-for-ai-coding-agents-hn",
+    "title": "Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+    "shortDescription": "Проект «Uikits.tech – 84 open-source UI Skill Packs for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Uikits.tech – 84 open-source UI Skill Packs for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://uikits.tech",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50770664",
+    "createdAt": "2026-12-05T08:45:57.107Z"
+  },
+  {
+    "slug": "pulse-give-your-ai-harnesses-subscription-usage-context-hn",
+    "title": "Pulse – Give your AI harnesses subscription usage context",
+    "shortDescription": "I&#x27;m a broke student with ~$50&#x2F;month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agen…",
+    "fullDescription": "I&#x27;m a broke student with ~$50&#x2F;month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/ashwnn/pulse",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50770648",
+    "createdAt": "2026-12-05T08:45:57.107Z"
+  },
+  {
+    "slug": "dani-a-team-of-ai-agents-that-works-on-your-own-computer-hn",
+    "title": "Dani, a team of AI agents that works on your own computer",
+    "shortDescription": "Проект «Dani, a team of AI agents that works on your own computer», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Dani, a team of AI agents that works on your own computer», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://dani.danlab.dev",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50770524",
+    "createdAt": "2026-12-05T08:45:57.107Z"
+  },
+  {
+    "slug": "weft-a-harness-for-creating-hn",
+    "title": "Weft – A Harness for Creating",
+    "shortDescription": "Hey fellow hackers. Weft is a kanban that draws a new GUI for each AI request. I made Weft because I was tired of using 6 CLIs at once, and…",
+    "fullDescription": "Hey fellow hackers. Weft is a kanban that draws a new GUI for each AI request. I made Weft because I was tired of using 6 CLIs at once, and also couldn&#x27;t keep track of everything going on in Claude&#x27;s GUI. Weft will draw a new GUI (or update the existing one) for each chat message - which makes it great for creating stuff - just tell it to give you an editor interface. Or draw up your plan - it will help you visualize just about anything you do. It runs on top of Claude an ChatGPT CLIs as well as many others, so it has all their features. It does use a few more tokens for the UI on demand - the fastest model - but it&#x27;s really worth it cause Haiku tokens are cheap anyway. In addition to UI on demand, it has a lot of useful features - It has a built in secret vault, it monitors the dev servers it has running. It has a bunch of workflows to refactor code (and runs them when a card moves to the Done swimlane. There&#x27;s a remote worker CLI app and a mobile app, and tight integration with xcode and android studio. It will streaming mobile apps over WebRTC from a strong worker to a laptop - here&#x27;s a lot here.... You can also bring your own key for anything. I know I&#x27;ll continue using it and making it perfect for me, but I&#x27;m not sure if it&#x27;s a waste of time to try and promote it and share it with others. What do you think? Its open source - so you can fork it or edit it here: https:&#x2F;&#x2F;github.com&#x2F;aimhuge&#x2F;weft\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://weft.zip",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50770406",
+    "createdAt": "2026-12-05T08:45:57.108Z"
+  },
+  {
+    "slug": "ferrow-a-local-first-markdown-vault-with-reversible-ai-agents-hn",
+    "title": "Ferrow – a local-first Markdown vault with reversible AI agents",
+    "shortDescription": "Проект «Ferrow – a local-first Markdown vault with reversible AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ferrow – a local-first Markdown vault with reversible AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ferrow.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50769593",
+    "createdAt": "2026-12-05T08:45:57.108Z"
+  },
+  {
+    "slug": "claude-wrapped-2026-hn",
+    "title": "Claude Wrapped 2026",
+    "shortDescription": "Проект «Claude Wrapped 2026», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Claude Wrapped 2026», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50769254",
+    "createdAt": "2026-12-05T08:45:57.108Z"
+  },
+  {
+    "slug": "i-built-the-worlds-strongest-classical-chess-engine-hn",
+    "title": "I built the world's strongest classical chess engine",
+    "shortDescription": "I used AI agents to look inside Stockfish 19&#x27;s neural net (weight decompositions, ablations, single-position traces), found structures…",
+    "fullDescription": "I used AI agents to look inside Stockfish 19&#x27;s neural net (weight decompositions, ablations, single-position traces), found structures the old hand-written evaluation lacks, and wrote them back into Stockfish 16&#x27;s classical engine as ~6,900 table values. No net at play time. +40 Elo vs Stockfish 16 classical over 4,000 games, independently replicated. Plain refitting of the old tables gives ~0, so the gain comes from the new structures. Code and every game: github.com&#x2F;JackYBT&#x2F;whitebox. Happy to answer questions.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://twitter.com/jackyuan35/status/2128994871952462199",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50769016",
+    "createdAt": "2026-12-05T08:45:57.108Z"
+  },
+  {
     "slug": "aireport-github",
     "title": "AI_report",
     "shortDescription": "Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russia…",
