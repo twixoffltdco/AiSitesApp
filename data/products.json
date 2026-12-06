@@ -1,5 +1,252 @@
 [
   {
+    "slug": "pawn-github",
+    "title": "pawn",
+    "shortDescription": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+    "fullDescription": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark\n\nАвтор: d3xvn. Найдено в GitHub Trending (AI-тематика). ⭐ 102 звёзд.",
+    "url": "https://github.com/d3xvn/pawn",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "chess",
+      "chess-engine",
+      "llm",
+      "transformers",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485651011",
+    "createdAt": "2026-12-06T22:26:24.113Z"
+  },
+  {
+    "slug": "claude-code-wrapped-github",
+    "title": "claude-code-wrapped",
+    "shortDescription": "Your year in Claude Code as Spotify Wrapped-style images: tokens burned, streak, model twin and top artist cards.",
+    "fullDescription": "Your year in Claude Code as Spotify Wrapped-style images: tokens burned, streak, model twin and top artist cards.\n\nАвтор: raoufb3n. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://github.com/raoufb3n/claude-code-wrapped",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-marketplace",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486109230",
+    "createdAt": "2026-12-06T22:26:24.114Z"
+  },
+  {
+    "slug": "colab-gpu-allocator-github",
+    "title": "colab-gpu-allocator",
+    "shortDescription": "Reliable priority-ordered GPU runtime allocator for Google Colab CLI (colab-cli) with backoff, entitlement pruning, and duplicate-session p…",
+    "fullDescription": "Reliable priority-ordered GPU runtime allocator for Google Colab CLI (colab-cli) with backoff, entitlement pruning, and duplicate-session protection\n\nАвтор: blaisewf. Найдено в GitHub Trending (AI-тематика). ⭐ 5 звёзд.",
+    "url": "https://github.com/blaisewf/colab-gpu-allocator",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "colab",
+      "colab-notebook",
+      "free",
+      "free-gpu",
+      "gpu",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485695815",
+    "createdAt": "2026-12-06T22:26:24.114Z"
+  },
+  {
+    "slug": "berkeos-webos-github",
+    "title": "BerkeOS-WebOS",
+    "shortDescription": "🇹🇷 Türk WebOS: browser-based desktop OS with BIOS, 80+ apps, 25+ games and built-in AI",
+    "fullDescription": "🇹🇷 Türk WebOS: browser-based desktop OS with BIOS, 80+ apps, 25+ games and built-in AI\n\nАвтор: BerkeOS. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://berkeos.github.io/BerkeOS-WebOS/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "browser-os",
+      "desktop-environment",
+      "javascript",
+      "pwa",
+      "turkish",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485051652",
+    "createdAt": "2026-12-06T22:26:24.114Z"
+  },
+  {
+    "slug": "verified-deal-terms-and-deadlines-for-120-startup-accelerators-hn",
+    "title": "Verified deal terms and deadlines for 120 startup accelerators",
+    "shortDescription": "Проект «Verified deal terms and deadlines for 120 startup accelerators», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Verified deal terms and deadlines for 120 startup accelerators», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://xraze.ai/accelerators",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50787542",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "a-dedicated-inbox-for-code-review-hn",
+    "title": "A dedicated inbox for code review",
+    "shortDescription": "Plannotator Inbox for Code Review is out &amp; stable. Built and integrated over the past couple of months: - Risk based signals - Bulk act…",
+    "fullDescription": "Plannotator Inbox for Code Review is out &amp; stable. Built and integrated over the past couple of months: - Risk based signals - Bulk actions (merge, Claude Ship for any agent) - Guided Reviews &#x2F; Pictures &#x2F; Discussion Thread - Semantic Diffs visualized via custom engine - Call Flow Diffs - Decision models for better structural understanding - Viewing all files - Viewing stacked diffs as one It&#x27;s completely integrated with your local agents - You can discuss or have threads with your connected agents, you can launch agents and it runs agents in the background to help you curate and better understand all the code they are pushing. One key innovation is the semantic diffs - you can see in any of the video visuals. There&#x27;s also a mode where you can dec decision models to enhance the structural understanding, which proves pretty well in evals: https:&#x2F;&#x2F;github.com&#x2F;plannotator&#x2F;sem-jiff Fully open source: https:&#x2F;&#x2F;github.com&#x2F;backnotprop&#x2F;plannotator If you feel kind enough to do so, please support the social announcement: https:&#x2F;&#x2F;x.com&#x2F;plannotator&#x2F;status&#x2F;2129673471328481536\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://plannotator.ai/inbox/review/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50787423",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "my-physical-media-collection-hn",
+    "title": "My Physical Media Collection",
+    "shortDescription": "I caught the vinyl bug a few years ago and have been slowly building a collection of records&#x2F;CDs that are important to me in some way.…",
+    "fullDescription": "I caught the vinyl bug a few years ago and have been slowly building a collection of records&#x2F;CDs that are important to me in some way. I then worked with Opus 5.5 this morning to spin up an interactive &quot;shelf.&quot; It&#x27;s all backed by my silliest idea as of late - a personal MCP that essentially just wraps a sqlite file but is accessible by desktop AI agents (Claude mobile app, Muse, Notion AI) as well as CLIs (claude code, etc).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://data.jordanscales.com/views/media-collection/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50787054",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "revere-early-warnings-from-silent-security-fixes-in-npm-packages-hn",
+    "title": "Revere – early warnings from silent security fixes in NPM packages",
+    "shortDescription": "Hi everyone, I want to show you all a new project that I&#x27;ve been working on since this past October&#x27;s security issues. It&#x27;s…",
+    "fullDescription": "Hi everyone, I want to show you all a new project that I&#x27;ve been working on since this past October&#x27;s security issues. It&#x27;s called Revere (think &quot;the exploits are coming!&quot;). Its end goal is to provide an early warning system for people&#x27;s tech stacks and find new and emerging threats before they become widely exploited. I&#x27;ve split it up into four different sources that all blend together to make a &quot;threat level&quot; score. Two of them are live and I&#x27;m still working on the other two; together they form Watchdog. Commitdog: Commitdog is the first part that is live and running today. It reads commits on popular npm packages to see if a new security fix was committed upstream, even if it wasn&#x27;t labeled as a security fix. If we find a package that just got a quiet security fix, then the older versions are likely vulnerable, and once the fixed version is released we can tell the customers who run that package that they need to update. What is interesting is that attackers have basically started doing the same thing, just with malicious intent. A recent Google Threat Intelligence blog post talked about attackers who are now using AI to reverse engineer patches and find vulnerable software that they can attack. ( https:&#x2F;&#x2F;cloud.google.com&#x2F;blog&#x2F;topics&#x2F;threat-intelligence&#x2F;age... ) Advisories: We also look at published advisories (OSV and CISA&#x27;s known-exploited list) to see if a certain software package has been a recent target of attackers, and we factor them into the overall threat level. This is live right now. Socialdog (in development): Socialdog will watch various social channels to find chatter about a new PoC or vulnerability in software. It will start with places like Reddit and Mastodon, and later forums, Telegram groups and paste sites. Because having agents ingest content from attacker-controlled surfaces could open the door to prompt injection, all the agents that patrol these sites use an open source tool I made to help stop prompt injection called Munix. ( https:&#x2F;&#x2F;github.com&#x2F;Dominic-Pi-Sunyer&#x2F;munix ) Proof Lab (in development): If talk about something new keeps coming up, then it gets sent to the Proof Lab, where an agent is given the known information on the possible vulnerability and asked to replicate it in an isolated VM to reach a target canary file. The Proof Lab can&#x27;t rule out an exploit as being possible, but it can confirm it. Its results will only go to vetted customers as evidence and detection rules and maintainers will be notified. Right now Commitdog and advisories are live. Advisories will always be free (for up to 2 repos), and right now Revere Pro with Commitdog is free in an open beta. Revere Platinum (Socialdog + Commitdog + advisories) and Enterprise Wire (all of it + Proof Lab) are still in development. If you sign on as a beta tester for Pro now, you&#x27;ll get a discount on it when it leaves beta and becomes paid. I would love some feedback on Revere while it&#x27;s still in beta, so if you have any, please write to me at dominic@revereintel.com. Also, if you&#x27;d like to be part of our beta program for Socialdog and the Proof Lab as their development continues, please feel free to write to me. Thanks, Dom\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://revereintel.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50786361",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "opsh-a-terminal-ai-assistant-for-linux-servers-over-ssh-hn",
+    "title": "Opsh – A terminal AI assistant for Linux servers over SSH",
+    "shortDescription": "Проект «Opsh – A terminal AI assistant for Linux servers over SSH», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Opsh – A terminal AI assistant for Linux servers over SSH», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 25 баллов.",
+    "url": "https://opsh.dev/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50785564",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "himitsuobfuscator-whitelist-llvm-c-obfuscator-against-aireversers-hn",
+    "title": "HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers",
+    "shortDescription": "Проект «HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/HimitsuShell/HimitsuObfuscator",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50785524",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "if-your-income-stopped-today-how-many-years-would-you-be-covered-hn",
+    "title": "If your income stopped today, how many years would you be covered?",
+    "shortDescription": "Hello everyone. I have spent more than 10 years working as an investment manager in funds, in insurance, and a bit in similar jobs in banks…",
+    "fullDescription": "Hello everyone. I have spent more than 10 years working as an investment manager in funds, in insurance, and a bit in similar jobs in banks. From my experience, although in underdeveloped or developing markets, I realized that the biggest potential for improving people&#x27;s financial literacy and understanding is in insurance. We usually think about how much we can earn, what the returns are, where we can save, is it better to close a loan with 7% interest or earn a 5% return, and so on. By their psychology, people usually don&#x27;t like to talk about extreme and dark scenarios, which unfortunately do happen. The product I made is here to give a person, in a simple way, a complete picture of what they are covered for and how, based on their own financial inputs. It also lets them plan that coverage over time and manage it. I got the inspiration while reading certain financial materials and books. Naming them probably wouldn&#x27;t be ethical, so I left that part out, although these are internationally recognized materials for financial analysts. Maybe some of you will recognize what I am talking about. I am not an IT expert. As you can see, I am an economist, a financial or investment manager. For a long time, reading those materials and the learning examples in them, I wanted to build this because I believed in the potential. In this AI era I managed to build it with AI tools, using those materials, my own knowledge and data that is publicly available on the internet, like costs, salaries and other statistics relevant for the calculations. To avoid any conflict of interest, this is a free model, a free app. Right now the user gets the full report, and on the home page there is a short calculator, just as a hook or lead generator. The idea is that one day, if this turns out to be a good concept for generating income, I would resolve the possible conflict of interest with my current employer and start working more on this. One possible plan is adding consultations, where the report would be gone through in a customized way for each person. At some point this could also be interesting for insurers and advisers. I know they have some similar tools, I didn&#x27;t research it in detail, but at least in my country there is nothing like it. If someone finds that interesting, that is also one possible direction for this site. Right now maybe the biggest advantage I want to point out is that there is no signup, the data stays in your browser and, like I said, the tool doesn&#x27;t sell anything. Maybe at some point it could stay a free tool for good, with some ads or paid advertising. But that is again a potential conflict of interest, so more about these directions later. At this moment the most important thing for me is to understand the feedback from the market, from other people in the field and from the public in financially developed countries. My country is underdeveloped, so I can&#x27;t tell if this is a calculator and an app for the whole world, or if it is actually an app for developing countries. If it is the second, that is also great feedback for me and I will be very thankful for it. Thanks to everyone who will comment and take a look at what this is about. Thanks also to those who won&#x27;t. I have no experience with this, and it was AI that told me to post here and that here I would get the best feedback. I dictated this text in my native language and used AI (Claude) only to translate it to English. The words are mine.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://coveredyears.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50785290",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "a-static-unix-like-website-that-runs-claude-code-codex-and-git-hn",
+    "title": "A static Unix-like website that runs Claude Code, Codex and Git",
+    "shortDescription": "I posted the last update on what I call &quot;the best terminal-style portfolio on the internet&quot; here about nine months ago [1], and I…",
+    "fullDescription": "I posted the last update on what I call &quot;the best terminal-style portfolio on the internet&quot; here about nine months ago [1], and I just pushed some updates that might help defend that title. I like to think of this website as a bit of a Ship of Theseus, evolving alongside both my taste in software and the capabilities of AI models. It&#x27;s now a Unix-like environment written in TypeScript, with a persistent filesystem, 200+ commands, TUI window management, tabs, Python, Node.js, Git, Claude Code, Codex (pinned to their typescript versions but adapting beautifully) and, of course, DOOM. The entire thing is still a static website (with the exception of a single Cloudflare Worker for authenticating Claude and Codex subscriptions), loads in under 1.5 seconds and works on mobile. I think what&#x27;s still cool to me is getting something like this ported would&#x27;ve been possible but so much more time consuming even 6 months ago, now it took 30 min to implement and a couple hours for polish and nitpicks. [1] https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47205127\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://kuber.studio/#/claude",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50784893",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "the-first-archive-for-ai-generated-math-with-anonymous-submissions-hn",
+    "title": "The first archive for AI-generated math with anonymous submissions",
+    "shortDescription": "Проект «The first archive for AI-generated math with anonymous submissions», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «The first archive for AI-generated math with anonymous submissions», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://anonymath.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50784876",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
+    "slug": "overload-mac-battery-manager-showing-ai-agent-usage-in-per-hour-hn",
+    "title": "Overload – Mac battery manager showing AI agent usage in % per hour",
+    "shortDescription": "Проект «Overload – Mac battery manager showing AI agent usage in % per hour», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Overload – Mac battery manager showing AI agent usage in % per hour», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://overloadmac.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50784763",
+    "createdAt": "2026-12-06T22:26:23.930Z"
+  },
+  {
     "slug": "awesome-ai-learning-tw-github",
     "title": "awesome-ai-learning-tw",
     "shortDescription": "臺灣 AI 學習資源地圖：匯集臺灣 AI 講師與創作者的免費教學資源，排成十站學習路線（繁中／简中／English／日本語，歡迎講師加入）",
