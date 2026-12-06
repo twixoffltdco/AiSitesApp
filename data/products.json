@@ -1,5 +1,209 @@
 [
   {
+    "slug": "awesome-ai-learning-tw-github",
+    "title": "awesome-ai-learning-tw",
+    "shortDescription": "臺灣 AI 學習資源地圖：匯集臺灣 AI 講師與創作者的免費教學資源，排成十站學習路線（繁中／简中／English／日本語，歡迎講師加入）",
+    "fullDescription": "臺灣 AI 學習資源地圖：匯集臺灣 AI 講師與創作者的免費教學資源，排成十站學習路線（繁中／简中／English／日本語，歡迎講師加入）\n\nАвтор: iamvista. Найдено в GitHub Trending (AI-тематика). ⭐ 5 звёзд.",
+    "url": "https://github.com/iamvista/awesome-ai-learning-tw",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-literacy",
+      "awesome",
+      "awesome-list",
+      "claude-code",
+      "generative-ai",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485273717",
+    "createdAt": "2026-12-06T15:12:37.614Z"
+  },
+  {
+    "slug": "real-time-wcbremover-github",
+    "title": "Real-Time-WC_bremover",
+    "shortDescription": "Zero-leak, pre-calibrated real-time AI webcam background studio (RVM ONNX DirectML GPU/CPU, 1-click BG/Face/Body calibration, hair de-spill…",
+    "fullDescription": "Zero-leak, pre-calibrated real-time AI webcam background studio (RVM ONNX DirectML GPU/CPU, 1-click BG/Face/Body calibration, hair de-spill, OLED Studio UI)\n\nАвтор: Srg719. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/Srg719/Real-Time-WC_bremover",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "background-removal",
+      "computer-vision",
+      "directml",
+      "onnxruntime",
+      "privacy",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485544578",
+    "createdAt": "2026-12-06T15:12:37.614Z"
+  },
+  {
+    "slug": "offline-chat-wrapped-for-chatgptwhatsapp-hn",
+    "title": "Offline Chat Wrapped for ChatGPT/WhatsApp",
+    "shortDescription": "Проект «Offline Chat Wrapped for ChatGPT/WhatsApp», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Offline Chat Wrapped for ChatGPT/WhatsApp», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.aichatwrapped.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50784021",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "refloow-air-quality-local-first-desktop-air-monitor-and-sensor-hub-hn",
+    "title": "Refloow Air Quality – local-first desktop air monitor and sensor hub",
+    "shortDescription": "Проект «Refloow Air Quality – local-first desktop air monitor and sensor hub», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Refloow Air Quality – local-first desktop air monitor and sensor hub», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Refloow/Refloow-Air-Quality",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783857",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "maurice-open-source-ai-assistant-that-works-from-your-own-notes-hn",
+    "title": "Maurice – open-source AI assistant that works from your own notes",
+    "shortDescription": "Проект «Maurice – open-source AI assistant that works from your own notes», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Maurice – open-source AI assistant that works from your own notes», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.chezmaurice.eu/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783739",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "i-built-my-wife-a-way-to-deploy-claude-code-sites-her-clients-can-edit-hn",
+    "title": "I built my wife a way to deploy Claude Code sites her clients can edit",
+    "shortDescription": "my wife is a designer and is building more and more pages with claude code rather framer, webflow, figma sites. The issue there: 1.) deploy…",
+    "fullDescription": "my wife is a designer and is building more and more pages with claude code rather framer, webflow, figma sites. The issue there: 1.) deployment, 2.) clients can&#x27;t edit. this is why i built heyweb for her. As i thought its a fun little side project, i released it to the world. the first site is on the house (no credit card needed), so really happy to hear back from you and see if it helps other people as well. I found it also pretty fun for smaller internal sites, etc. as it really gives claude some nice autonomy while still keeping a super simple chat based CMS for clients or non technical people. Really excited for feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://heyweb.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783722",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "draftchess-chess-variants-hn",
+    "title": "DraftChess Chess Variants",
+    "shortDescription": "I&#x27;ve created several chess variants around the premise of strategically drafting and placing pieces before gameplay begins. Gameplay i…",
+    "fullDescription": "I&#x27;ve created several chess variants around the premise of strategically drafting and placing pieces before gameplay begins. Gameplay is ultimately similar to Chess960 but more chaotic, as pieces (including pawns) can go anywhere in the first 3 rows. Black has an advantage in placing pieces, to balance out the first move advantage. - Automate: Draft, then watch AI vs. AI. Playable with other placement options. - Reverse!: Draft your opponents&#x27; pieces instead. Play from the worst positions imaginable. - All Random: Draft options are chosen randomly. Jump into playing. I have further plans for adding more platform features and gameplay options. Feedback, suggestions, and challenges are welcome.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.draftchess.net/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783483",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "injectguard-offline-prompt-injection-scanner-for-text-ai-agents-read-hn",
+    "title": "Injectguard – offline prompt-injection scanner for text AI agents read",
+    "shortDescription": "Проект «Injectguard – offline prompt-injection scanner for text AI agents read», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Injectguard – offline prompt-injection scanner for text AI agents read», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/engineer948/injectguard",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783296",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "mu-a-self-hosted-personal-workspace-hn",
+    "title": "Mu – A self hosted personal workspace",
+    "shortDescription": "Full disclosure: I&#x27;ve been working on something for a long while that started as a personal server which I hand wrote the code for pre…",
+    "fullDescription": "Full disclosure: I&#x27;ve been working on something for a long while that started as a personal server which I hand wrote the code for pre AI... And over the past couple of years it&#x27;s gone through various stages of evolution as I tried to figure out what it was but also my personal motivation. Going back to the original goal. I wanted to consolidate my personal internet usage into a server I controlled. One without ads, algorithms or addictive content. In that process I faced the dilemma most Devs face, if no one else is using it, I need to evolve it to meet the needs of the people. The problem is, it&#x27;s an endless pursuit of non fulfilling validation. Long story short, I realised I still want a personal server but the problem we&#x27;d all really love to solve is replacing Google workspace for our own personal use. Maybe it&#x27;s a pipe dream but I&#x27;m giving it a shot. Mu is a personal workspace that includes an inbox, agents and micro apps you can generate yourself or contribute separately https:&#x2F;&#x2F;github.com&#x2F;micro&#x2F;xyz . It&#x27;s backed by a full SMTP server and IMAP client, it&#x27;s got xmpp, and it&#x27;s got integration for news, blog, weather, YouTube videos and all sorts. There&#x27;s a multitude of services and ability to use agents across them as tools. But I&#x27;ve started going higher level to custom build micro apps that either utilise them or are more focused on use cases e.g learning apps, games, planners, etc. As always, looking for feedback. Really comments and discussion are far more useful than GitHub stars so if you see this please comment! Anything. Say anything. Even if it&#x27;s the first thought that comes to mind. Any feedback helps tweak the product. Oh but also, it&#x27;s self hosted, so what would anyone actually pay for? I don&#x27;t trust myself to host for other people but I&#x27;m running it for myself on this domain. One nice thing about the mail server, it rejects all inbound mail not from validated vendors we expect. If you want people to mail you either you have to mail them first or add them to a allowed sender list. https:&#x2F;&#x2F;github.com&#x2F;micro&#x2F;mu\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://micro.mu?v=2.23.0",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50783037",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "rili-practice-speaking-english-by-calling-an-ai-tutor-hn",
+    "title": "Rili – Practice speaking English by calling an AI tutor",
+    "shortDescription": "Проект «Rili – Practice speaking English by calling an AI tutor», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Rili – Practice speaking English by calling an AI tutor», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://yofluent.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50782857",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "picture-as-a-qr-code-visual-qr-code-generator-image-fills-the-code-hn",
+    "title": "Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+    "shortDescription": "Hi HN, normal QR code generators only put a small image in the center of the code. I built a QR Generator that adds any picture the size of…",
+    "fullDescription": "Hi HN, normal QR code generators only put a small image in the center of the code. I built a QR Generator that adds any picture the size of the whole code. About a year ago, I saw some halftone QR codes which people drew manually (Later I figured out that people did this already back in 2013). I thought, this could also be done automatically and started to build this QR code generator. I think the generated codes look awesome. But people pointed out that now the codes look stylish, but they do not look like QR codes anymore and so people wouldn&#x27;t know to scan them. This led me to the version I have today, a combination of a normal QR code together with the halftone QR code. I generate different layers, the base layer is a default QR code. Then comes the user&#x27;s picture full size. On top of these, I add a faded layer of a normal QR code (for the user to recognise it&#x27;s a QR code) and the small dots from the halftone QR code (for the scanner to read). Then I stitch all the layers together and that&#x27;s the final image. There are AI QR code generators, but this is something else. With AI, your logo or picture will get lost in AI shenanigans. While with my generator, your image stays there. And now for the legal part, the free version adds a small attribution in the lower right corner. And I upload your picture to my server, so I can optimise the QR code (for example removing the &quot;dots&quot; of the code where your face is in the image). The codes are static by default and so will never expire. What do you guys think? And if you are more curious about the technical details, or anything else, I&#x27;m happy to answer any questions!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://pictureqrcode.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50782768",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
+    "slug": "airmind-zig-and-metal-qwen4-35b-engine-and-local-agent-for-16gb-macs-hn",
+    "title": "AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
+    "shortDescription": "Проект «AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/fxsjy/AirMind",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50781561",
+    "createdAt": "2026-12-06T15:12:37.331Z"
+  },
+  {
     "slug": "dify-ai-webui-x64-github",
     "title": "Dify-Ai-Webui-x64",
     "shortDescription": "Dify Ai Webui offers a portable x64 Windows distribution with local profiles, startup component loading, and optional hotkeys.",
