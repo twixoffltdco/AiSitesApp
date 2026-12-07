@@ -1,5 +1,198 @@
 [
   {
+    "slug": "paperpuff-github",
+    "title": "paperpuff",
+    "shortDescription": "Free, local-first, open-source desktop app for macOS & Windows that tailors, previews, and exports your CV for every job, without ever inve…",
+    "fullDescription": "Free, local-first, open-source desktop app for macOS & Windows that tailors, previews, and exports your CV for every job, without ever inventing qualifications or experience.\n\nАвтор: vmiguellima. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://paperpuff.me",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "cv",
+      "desktop-app",
+      "job-application-tracker",
+      "job-search",
+      "local-first",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485226293",
+    "createdAt": "2026-12-07T03:43:17.371Z"
+  },
+  {
+    "slug": "noryxgui-github",
+    "title": "NoryxGUI",
+    "shortDescription": "A lightweight, beginner-friendly desktop client for OpenCode.",
+    "fullDescription": "A lightweight, beginner-friendly desktop client for OpenCode.\n\nАвтор: ameencfw. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://www.amtixdev.xyz/NoryxGUI",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "artificialintelligence",
+      "chat-app",
+      "chatbot",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486379169",
+    "createdAt": "2026-12-07T03:43:17.371Z"
+  },
+  {
+    "slug": "webuild-github",
+    "title": "webuild",
+    "shortDescription": "The TDD gate for AI-built software. Any AI agent, tests decide what ships. Multilingual (EN/PT/ES), AGPL-3.0, Rust desktop, local-first, Gi…",
+    "fullDescription": "The TDD gate for AI-built software. Any AI agent, tests decide what ships. Multilingual (EN/PT/ES), AGPL-3.0, Rust desktop, local-first, GitHub-native.\n\nАвтор: aloproducao2. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/aloproducao2/webuild",
+    "category": "productivity",
+    "tags": [
+      "agentic",
+      "ai",
+      "ai-agents",
+      "ai-native",
+      "app-builder",
+      "automation",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485048558",
+    "createdAt": "2026-12-07T03:43:17.371Z"
+  },
+  {
+    "slug": "a-simulated-company-with-5-months-of-history-to-test-ai-agents-hn",
+    "title": "a simulated company with 5 months of history to test AI agents",
+    "shortDescription": "Проект «a simulated company with 5 months of history to test AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «a simulated company with 5 months of history to test AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://elyro.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50790026",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "maac-text-music-language-and-ai-native-rust-daw-with-vst3clap-hn",
+    "title": "MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap",
+    "shortDescription": "Проект «MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «MaaC – Text Music Language and AI-Native Rust DAW with VST3/Clap», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/tksuns12/maac",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50789370",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "open-source-claude-managed-agents-built-on-cloudflare-workers-hn",
+    "title": "Open-Source Claude Managed Agents Built on Cloudflare Workers",
+    "shortDescription": "Проект «Open-Source Claude Managed Agents Built on Cloudflare Workers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open-Source Claude Managed Agents Built on Cloudflare Workers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/qaml-ai/run",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50789368",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "agum-a-good-user-messenger-hn",
+    "title": "Agum – A Good User Messenger",
+    "shortDescription": "Hi all, this is just a fun side project of something I wish existed this era. Sometimes I have files to send&#x2F;receive to friends and fa…",
+    "fullDescription": "Hi all, this is just a fun side project of something I wish existed this era. Sometimes I have files to send&#x2F;receive to friends and family that is either too large (many GBs) or maybe is private (family videos, or documents) that I don&#x27;t want to upload to a cloud. Almost all modern ways to send are some form of uploading (Gdrive, slack, etc). A couple years ago I discovered the Magic Wormhole protocol which is exactly what I needed. I used the Wormhole GUI (now called Rymdport) sometimes with a family member. But it&#x27;s a bit cumbersome, having to get a new wormhole code (three words) every time. My idea is to just exchange a wormhole code once, save a friend list, then can just open the program and send&#x2F;receive files. Then it occurred it to me it&#x27;s pretty much like how ICQ&#x2F;AIM worked back in the days. So I built this, and used an aesthetic&#x2F;visual heavy inspired by ICQ&#x2F;AIM (and I added MSN for good measure). Both in the app and down to the website as well. One thing I got feedback for and I thought about a lot is open source and do people trust it. The conclusion I got to is that, nowadays open source means very little (it&#x27;s difficult to verify if the binary you install is the same as the provided source anyway), so I might as well make it &quot;open spec&quot;. I call it the WHIM spec (WormHole Instant Messenger protocol). The protocol standard is published, so one can vibe code a client from scratch, so you can use that instead of trusting mine if you prefer. It is also possibly to inspect network to see that the agum server is only used for accounts, and that all messages&#x2F;files go over standard Magic Wormhole. By default the client even just uses a community Magic Wormhole server for relay. And it uses direct p2p connection when possible, not even through relay. If you completely don&#x27;t trust it and prefer, you can even vibe code your server, your client (or use my client with it), and host your own network. The spec is there for you to point your agent at.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://agum.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50789218",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "eu-ai-act-article-502-marking-checks-run-locally-in-the-browser-hn",
+    "title": "EU AI Act Article 50(2) marking checks, run locally in the browser",
+    "shortDescription": "Проект «EU AI Act Article 50(2) marking checks, run locally in the browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «EU AI Act Article 50(2) marking checks, run locally in the browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://derbaroser-eng.github.io/art50-marking/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50789060",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "summit-smash-a-turn-based-artillery-game-in-the-browser-hn",
+    "title": "Summit Smash a turn based artillery game in the browser",
+    "shortDescription": "Hello HN, I wanted to show my work to you. I&#x27;ve been working on a home made 2D (2.5D actually) game engine for the past ~6 years. Actu…",
+    "fullDescription": "Hello HN, I wanted to show my work to you. I&#x27;ve been working on a home made 2D (2.5D actually) game engine for the past ~6 years. Actually some parts of the project go already back +10 years (like the graphics library), but the engine and editor started properly around 2020. Some people say it&#x27;s madness to work on your own engine. You never have the time to actually work on any games. And I actually agree, typically if you want to make a game just make the game. But here I am. I find that with the AI assistance I can actually now move faster and get to the actual games too. So basically my workflow is that I work on the engine (most of the code is hand written and my AI work is very hands-on), and the games are pretty much vibe coded. Here&#x27;s my latest work using my engine, Summit Smash, a 2D tactical artillery game where two opponents (you and the CPU) go head to head at a mountain. The game browser but currently a desktop browser is needed. There&#x27;s no support for mobile game play and mechanics and the engine doesn&#x27;t support those yet. I do have plans to add them though. Anyway, have fun and let me know in the comments what you think.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://games123.net/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50788990",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "find-ideas-worth-building-with-ai-hn",
+    "title": "Find ideas worth building with AI",
+    "shortDescription": "- AI chat - Design md files - 990+ resources, Scraped everyday - $9 for scale access - MCP coming soon...",
+    "fullDescription": "- AI chat - Design md files - 990+ resources, Scraped everyday - $9 for scale access - MCP coming soon...\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://useland.space",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50788852",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
+    "slug": "paste-your-access-log-and-see-what-ai-crawlers-cost-you-hn",
+    "title": "Paste your access log and see what AI crawlers cost you",
+    "shortDescription": "Проект «Paste your access log and see what AI crawlers cost you», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Paste your access log and see what AI crawlers cost you», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://trybotzero.com/bot-bill-check",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50788719",
+    "createdAt": "2026-12-07T03:43:17.095Z"
+  },
+  {
     "slug": "pawn-github",
     "title": "pawn",
     "shortDescription": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
