@@ -1,5 +1,279 @@
 [
   {
+    "slug": "patchmind-free-api-for-blender-github",
+    "title": "patchmind-free-api-for-blender",
+    "shortDescription": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.…",
+    "fullDescription": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.\n\nАвтор: onuncapca1973. Найдено в GitHub Trending (AI-тематика). ⭐ 44 звёзд.",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "category": "image-video",
+    "tags": [
+      "3d-modeling",
+      "3d-sculpting",
+      "ai",
+      "ai-materials",
+      "ai-texturing",
+      "blender",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486936754",
+    "createdAt": "2026-12-07T14:39:47.657Z"
+  },
+  {
+    "slug": "cli-github-2",
+    "title": "cli",
+    "shortDescription": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Co…",
+    "fullDescription": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex.\n\nАвтор: imagine-art. Найдено в GitHub Trending (AI-тематика). ⭐ 9 звёзд.",
+    "url": "https://www.imagine.art/mcp?ref=github-cli",
+    "category": "image-video",
+    "tags": [
+      "ai",
+      "ai-art",
+      "ai-image-generator",
+      "ai-video-generator",
+      "claude-code",
+      "cli",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486987915",
+    "createdAt": "2026-12-07T14:39:47.657Z"
+  },
+  {
+    "slug": "awesome-ai-learning-tw-github-2",
+    "title": "awesome-ai-learning-tw",
+    "shortDescription": "臺灣 AI 學習資源地圖：匯集臺灣 AI 講師與創作者的免費教學資源，排成十站學習路線（繁中／简中／English／日本語，歡迎講師加入）",
+    "fullDescription": "臺灣 AI 學習資源地圖：匯集臺灣 AI 講師與創作者的免費教學資源，排成十站學習路線（繁中／简中／English／日本語，歡迎講師加入）\n\nАвтор: iamvista. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://www.vista.tw/maps",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-literacy",
+      "awesome",
+      "awesome-list",
+      "chatgpt",
+      "chinese",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485273717",
+    "createdAt": "2026-12-07T14:39:47.657Z"
+  },
+  {
+    "slug": "i-built-a-single-journey-planner-for-slovenias-trains-and-buses-hn",
+    "title": "I built a single journey planner for Slovenia's trains and buses",
+    "shortDescription": "Hey HN! I&#x27;m a solo developer from Slovenia. Public transport here as a whole is a pure nightmare, and trying to find or plan a trip me…",
+    "fullDescription": "Hey HN! I&#x27;m a solo developer from Slovenia. Public transport here as a whole is a pure nightmare, and trying to find or plan a trip means looking at 5 different websites from different providers and manually combining and calculating things yourself. A lot of the &quot;real-time&quot; things, such as rail replacement buses are still in PDFs straight from 2005. I built tilaa for my own personal needs, but it quickly became quite popular here. It&#x27;s built as iOS native app first, but the website has most of the same features. In one click it allows you to search multi modal transport, combining trains, city buses, intercity buses and other types of transportation such as carpooling into a single search. It also parses the replacement bus PDFs with AI, and inserts them directly into the journey planning, including the alternative bus stops that aren&#x27;t always next to the railway station. Also has quite a few fun features, such as monitoring traffic queues and estimating bus delays based on that. Live bus locations, train delays, cross-country trains which up to now have been another spreadsheet on the official Slovenian Railway site. Routing runs on MOTIS (open source) over the national GTFS feed, SIRI conversion to GTFS-RT for live bus locations because the Slovenian NeTeX profile isn&#x27;t compatible with any tools, and OpenStreetMap. Several other API integrations, and custom built GTFS feeds from providers that don&#x27;t have them. The website works without an account, in 17 languages. No Android yet. It doesn&#x27;t sell tickets (yet). Try Ljubljana to Bled: https:&#x2F;&#x2F;tilaa.app&#x2F;search&#x2F;ljubljana-slovenia&#x2F;bled-slovenia I&#x27;d like to hear what&#x27;s confusing or broken, especially from people who don&#x27;t know Slovenia.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tilaa.app",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50795585",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "practice-ai-engineer-interview-questions-get-written-feedback-hn",
+    "title": "Practice AI-engineer interview questions, get written feedback",
+    "shortDescription": "Проект «Practice AI-engineer interview questions, get written feedback», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Practice AI-engineer interview questions, get written feedback», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://upcairn.com/try",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50795551",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "qa-superteam-open-source-qa-skills-for-ai-coding-agents-hn",
+    "title": "QA Superteam – Open-source QA skills for AI coding agents",
+    "shortDescription": "Проект «QA Superteam – Open-source QA skills for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «QA Superteam – Open-source QA skills for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Yazeedx0/qa-superteam",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50795326",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "lk-47-a-3393-elo-nnue-chess-engine-written-from-scratch-in-rust-hn",
+    "title": "LK-47 – A ~3,393 Elo NNUE chess engine written from scratch in Rust",
+    "shortDescription": "Most &quot;AI chess&quot; demos either play without search (~2000 Elo) or show highlights against Stockfish&#x27;s UCI_Elo limiter. LK-47 i…",
+    "fullDescription": "Most &quot;AI chess&quot; demos either play without search (~2000 Elo) or show highlights against Stockfish&#x27;s UCI_Elo limiter. LK-47 is a full alpha-beta + bucketed NNUE chess engine written from scratch in Rust (no copied code from any other engine), trained on Kaggle free-tier T4 GPUs: 85.6% over 400 games vs Critter 1.6a (3+3, 1 thread) 7th of 14 (63.04%) in CEDR&#x27;s Oct 23 Examination, and 59.1% (+4 -2 =5) in CEDR Challenger Group E (Nov 11) 67.5% over 100 games vs Avalanche 2.1.0 (60+0.6) 2 wins and 15 draws in 100 8+0.08 blitz games vs full-strength Stockfish 19 (no UCI_Elo limit, using 8-ply generated openings) Full source, benchmarks, and a GIF of Round 42 against Stockfish 19 are in the repo (MIT): https:&#x2F;&#x2F;github.com&#x2F;LK-maker-007&#x2F;Underdog-src\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/LK-maker-007/Underdog-src",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50795219",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "minividcut-ai-turns-long-videos-into-shorts-runs-locally-hn",
+    "title": "MiniVidCut – AI turns long videos into shorts, runs locally",
+    "shortDescription": "Проект «MiniVidCut – AI turns long videos into shorts, runs locally», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «MiniVidCut – AI turns long videos into shorts, runs locally», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://minividcut.vercel.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50794464",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "cheyx-six-ai-models-answer-the-same-question-and-grade-each-other-hn",
+    "title": "CheyX – six AI models answer the same question and grade each other",
+    "shortDescription": "Проект «CheyX – six AI models answer the same question and grade each other», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CheyX – six AI models answer the same question and grade each other», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cheyx.net/?from=fable",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50794352",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "plumes-ai-text-detector-and-rewriter-hn",
+    "title": "Plumes – AI-text detector and rewriter",
+    "shortDescription": "Hi HN!",
+    "fullDescription": "Hi HN!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://plumes.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50793927",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "co2-incremental-computation-for-ai-agents-hn",
+    "title": "CO2 – Incremental computation for AI agents",
+    "shortDescription": "Incremental computation and context coherence for AI agents",
+    "fullDescription": "Incremental computation and context coherence for AI agents\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Bhanuj-AI/context-coherence",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50793841",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "nakedeye-a-19-mb-browser-for-ai-agents-that-only-reads-what-u-can-see-hn",
+    "title": "Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
+    "shortDescription": "Проект «Nakedeye a 1.9 MB browser for AI agents that only reads what u can see», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Nakedeye a 1.9 MB browser for AI agents that only reads what u can see», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/ixchio/nakedeye",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50793347",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "volang-a-language-for-back-end-services-written-by-ai-agents-hn",
+    "title": "Volang - a language for back end services written by AI agents",
+    "shortDescription": "Проект «Volang - a language for back end services written by AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Volang - a language for back end services written by AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/d4n-larsson/volang",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50793208",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "double-charge-bench-do-ai-agents-double-wire-25k-on-500s-hn",
+    "title": "Double-Charge Bench – Do AI agents double-wire $25K on 500s?",
+    "shortDescription": "Проект «Double-Charge Bench – Do AI agents double-wire $25K on 500s?», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Double-Charge Bench – Do AI agents double-wire $25K on 500s?», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/digbijoylabs/double-charge-bench",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50793038",
+    "createdAt": "2026-12-07T14:39:47.166Z"
+  },
+  {
+    "slug": "opami-protect-a-model-that-hides-private-data-before-an-ai-reads-it-hn",
+    "title": "Opami Protect, a model that hides private data before an AI reads it",
+    "shortDescription": "Проект «Opami Protect, a model that hides private data before an AI reads it», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Opami Protect, a model that hides private data before an AI reads it», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.opami.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50792822",
+    "createdAt": "2026-12-07T14:39:47.167Z"
+  },
+  {
+    "slug": "fylohost-static-site-hosting-with-ai-seo-and-speed-optimization-hn",
+    "title": "Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization",
+    "shortDescription": "Проект «Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://fylo.host/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50792244",
+    "createdAt": "2026-12-07T14:39:47.167Z"
+  },
+  {
     "slug": "paperpuff-github",
     "title": "paperpuff",
     "shortDescription": "Free, local-first, open-source desktop app for macOS & Windows that tailors, previews, and exports your CV for every job, without ever inve…",
