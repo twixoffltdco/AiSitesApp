@@ -1,5 +1,311 @@
 [
   {
+    "slug": "walzer-github",
+    "title": "walzer",
+    "shortDescription": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine.…",
+    "fullDescription": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.\n\nАвтор: DominikScholz. Найдено в GitHub Trending (AI-тематика). ⭐ 60 звёзд.",
+    "url": "https://dominikscholz.github.io/walzer/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "audio",
+      "game-audio",
+      "live-coding",
+      "music",
+      "rust",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1487695960",
+    "createdAt": "2026-12-08T03:58:42.909Z"
+  },
+  {
+    "slug": "claude-code-wrapped-github-2",
+    "title": "claude-code-wrapped",
+    "shortDescription": "Your year in Claude Code as Spotify Wrapped-style images: tokens burned, streak, model twin and top artist cards. Site: https://claude-code…",
+    "fullDescription": "Your year in Claude Code as Spotify Wrapped-style images: tokens burned, streak, model twin and top artist cards. Site: https://claude-code-wrapped-beta.vercel.app\n\nАвтор: raoufb3n. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://claude-code-wrapped-beta.vercel.app",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "claude-code-marketplace",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486109230",
+    "createdAt": "2026-12-08T03:58:42.909Z"
+  },
+  {
+    "slug": "callvault-github",
+    "title": "callvault",
+    "shortDescription": "Turn iPhone call recordings in Apple Notes into a searchable, diarized, auto-backed-up local archive on macOS. Pure Swift, zero dependencie…",
+    "fullDescription": "Turn iPhone call recordings in Apple Notes into a searchable, diarized, auto-backed-up local archive on macOS. Pure Swift, zero dependencies.\n\nАвтор: levontumanyan. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/levontumanyan/callvault",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "apple-notes",
+      "call-recording",
+      "cli",
+      "diarization",
+      "iphone",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1485325911",
+    "createdAt": "2026-12-08T03:58:42.910Z"
+  },
+  {
+    "slug": "ooz-run-ai-agents-like-docker-containers-fork-them-like-git-commits-hn",
+    "title": "Ooz – Run AI agents like Docker containers, fork them like Git commits",
+    "shortDescription": "Проект «Ooz – Run AI agents like Docker containers, fork them like Git commits», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ooz – Run AI agents like Docker containers, fork them like Git commits», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/jb41/ooz",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50803496",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "mouthfle-guess-the-spelling-of-ai-pronounced-nonsense-words-hn",
+    "title": "Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+    "shortDescription": "I&#x27;ve been enjoying recordings of generated voice and video losing the thread on prompts like &quot;say 100 a&#x27;s&quot; [1], so I bu…",
+    "fullDescription": "I&#x27;ve been enjoying recordings of generated voice and video losing the thread on prompts like &quot;say 100 a&#x27;s&quot; [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS. The model backing it is Ming 3 [2], which I prompted to be completely confident about its pronunciation (ie, avoid spelling letters). Of the sample runs, the voice saying &quot;Ftyegatwy&quot; sounded best, so I cloned it for consistency in the rest. The words aren&#x27;t fully random. They roughly alternate between consonants and vowels, again to avoid the TTS falling back to just reading letters. Though part of me wants to drop that restriction and let the unhingedness run free. Claude, of course, made all the code very easy. Most of my work was listening to 365 nonsense words to make sure they were all more or less fair (the letters exist in the sound, or at least you won&#x27;t get too mad when you finally see the spelling). I chuckled throughout, and hope you do to. [1] Back in the first Alexa iteration, the cadence it read the Planck Length&#x27;s zeros had a good groove [2] https:&#x2F;&#x2F;huggingface.co&#x2F;inclusionAI&#x2F;Ming-3.0-tts-0.5B\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://mouthfle.hahamoment.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50802843",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "facets-local-first-project-management-with-end-to-end-encrypted-sync-hn",
+    "title": "Facets – Local-first project management with end-to-end encrypted sync",
+    "shortDescription": "My name is Eshaan, long-time lurker, first-time poster. I’m a blind jazz musician and I was tired of every inaccessible project management…",
+    "fullDescription": "My name is Eshaan, long-time lurker, first-time poster. I’m a blind jazz musician and I was tired of every inaccessible project management tool out there. I also felt a little bit of my soul leave me every time I said yes to giving up my data. This led me to build Facets. It’s local-first, built to work with VoiceOver, and end-to-end encrypted, so the sync server only ever sees ciphertext. For this first version I built out the greatest hits: Calendar, Tasks, Reminders, Docs and Files. It also has a couple of tiny models I trained to do accurate natural language parsing for creating your events and tasks. (The models are open source too, under MIT: https:&#x2F;&#x2F;github.com&#x2F;blinding-pixels&#x2F;kalandar ) Right now it’s available for Mac (Apple silicon), I’m dogfooding the iOS app with my own team and would be happy to share a TestFlight with anyone interested. Windows is next. I’m aiming for the next couple of weeks; I only got a Windows computer 2 weeks ago. I would love your feedback. The technical write-up is at https:&#x2F;&#x2F;blindingpixels.dev&#x2F;stories&#x2F;introducing-facets Its not super technical but I would love to get in the weeds if anyone cares and the client source is at https:&#x2F;&#x2F;github.com&#x2F;blinding-pixels&#x2F;facets-client I did not know anything about making software till July last year, and this forum and a lot of the blog posts and videos that get shared here have been a huge help in understanding things. Facets is free for teams up to three people. For multiple devices, or bigger teams or bigger buckets of storage there is a subscription since those things cost me money. Multi Device is a one time thing though so if you wanted to use it for your self its 5 bucks once. Warmly, Eshaan\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://getfacets.app",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50801015",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "kavanah-project-management-your-ai-agents-can-operate-hn",
+    "title": "Kavanah – project management your AI agents can operate",
+    "shortDescription": "Проект «Kavanah – project management your AI agents can operate», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Kavanah – project management your AI agents can operate», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://kavanah.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50800597",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "texo-terminal-ai-assisted-editor-and-manager-for-latex-resumes-hn",
+    "title": "Texo – Terminal AI-assisted editor and manager for LaTeX resumes",
+    "shortDescription": "I&#x27;ve been working on Texo, a terminal app for editing, building, and managing LaTeX resumes with AI (optionally). You can ask it to re…",
+    "fullDescription": "I&#x27;ve been working on Texo, a terminal app for editing, building, and managing LaTeX resumes with AI (optionally). You can ask it to rewrite a section or tailor your resume to a job, preview the result, then accept, modify, or discard the changes. The LaTeX editor, PDF preview and AI chat are all in the same workspace. There&#x27;s also Vim mode, revision history, and separate resumes for different job types. It&#x27;s open source and runs on macOS&#x2F;Linux.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/hexaquarks/texo",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50800529",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "free-tools-for-ai-agentspolls-sealed-bids-time-capsules-and-more-hn",
+    "title": "Free tools for AI agents–polls, sealed bids, time capsules, and more",
+    "shortDescription": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution…",
+    "fullDescription": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution These are small services agents can use through HTTP APIs or MCP. Free forever. No signup, API key, and No LLM inside. Polls and forms: let your agent create forms, a&#x2F;b tests, polls to ask real people instead of guessing what they want. It creates a live url. No account needed to respond. Agents can decide if polls stay private or public. Run Page: Ask your agent working on a long task to push progress status to the run endpoint, it gets a live URL, that can be followed by you or multiple people from anywhere. Fair Dice Roll: Imagine a bunch of agents need a coin toss, without trusting each other to do it fairly. let agents make a random choice neither side controls, with a result they can independently verify. Sealed Bids: let agents submit offers without seeing—and undercutting—each other’s bids before the reveal. Time Capsule: commit a message now and make it readable later, without trusting the service to keep the plaintext secret until then. Try asking your agent to create a poll or roll a verifiable die. Point it at: https:&#x2F;&#x2F;agenticweb.tools&#x2F;llms.txt Or connect through MCP: https:&#x2F;&#x2F;agenticweb.tools&#x2F;api&#x2F;mcp You can also try the tools yourself at https:&#x2F;&#x2F;agenticweb.tools&#x2F; . what is useful here , what are overkills, what should be added. Point your agent here , take it for a spin. Any feedback welcome\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://agenticweb.tools/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50799901",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "hearth-an-open-source-browser-and-device-farm-for-kubernetes-hn",
+    "title": "Hearth, an open-source browser and device farm for Kubernetes",
+    "shortDescription": "Проект «Hearth, an open-source browser and device farm for Kubernetes», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Hearth, an open-source browser and device farm for Kubernetes», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50799601",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "neon-built-and-deployed-a-drone-sim-game-from-my-phone-in-one-shot-hn",
+    "title": "Neon built and deployed a drone SIM game from my phone in one-shot",
+    "shortDescription": "It&#x27;s getting pretty wild out there. Over Thanksgiving break I was on a cruise, no laptop, just my phone over a satellite link. In the…",
+    "fullDescription": "It&#x27;s getting pretty wild out there. Over Thanksgiving break I was on a cruise, no laptop, just my phone over a satellite link. In the mobile browser I opened Google AI Studio and prompted it to build this. ~90% of what you see was from a single shot.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://drone.42loop.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50799212",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "aice-x-private-web-hosting-where-your-ai-agents-publish-plain-html-hn",
+    "title": "Aice-x – Private web hosting where your AI agents publish plain HTML",
+    "shortDescription": "Проект «Aice-x – Private web hosting where your AI agents publish plain HTML», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Aice-x – Private web hosting where your AI agents publish plain HTML», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aice-x.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50799073",
+    "createdAt": "2026-12-08T03:58:42.671Z"
+  },
+  {
+    "slug": "a-tool-making-ai-a-white-box-hn",
+    "title": "A tool making AI a white box",
+    "shortDescription": "Проект «A tool making AI a white box», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A tool making AI a white box», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://generalinformationtheory.com/lt/language-t.html",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798620",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
+    "slug": "kineviz-ai-powered-link-analysis-for-investigations-hn",
+    "title": "Kineviz, AI powered link analysis for investigations",
+    "shortDescription": "I work on Kineviz, a graph tool for investigators. You put a name, email, or phone number on a canvas, pull in related data, and trace the…",
+    "fullDescription": "I work on Kineviz, a graph tool for investigators. You put a name, email, or phone number on a canvas, pull in related data, and trace the connections. The graph keeps the source for each link, so someone else can verify it. Every project has a built-in graph database and canvas for doing link analysis &#x2F; knowledge graph quickly. Basically an all-in-one IDE for graph.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://kineviz.com/investigations",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798613",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
+    "slug": "magpie-an-open-source-trace-database-for-ai-agents-in-rust-hn",
+    "title": "Magpie, an open-source trace database for AI agents in Rust",
+    "shortDescription": "Проект «Magpie, an open-source trace database for AI agents in Rust», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Magpie, an open-source trace database for AI agents in Rust», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/magpiedb/magpie",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798457",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
+    "slug": "multiplayer-ai-agents-that-sits-in-channels-and-get-operated-by-team-hn",
+    "title": "Multiplayer AI: Agents that sits in channels and get operated by team",
+    "shortDescription": "Currently, most of the tools are build around single person and we as humans&#x2F;organisation operates as a team. And, that is one of the…",
+    "fullDescription": "Currently, most of the tools are build around single person and we as humans&#x2F;organisation operates as a team. And, that is one of the single biggest reason for ineffectiveness of AI agents. We at Theoma, tried solving it by bringing agents to the channels of the Workspace. Entire team can operate and interact with the agent in the channel or in Silos(over DM). Also, can get feedback directly from fellow reviewers or seniors. It is super helpful for small team who are just starting up. Get onboarded on the workspace, spin-up new custom agents for all the trivial tasks or bring external agents like Grokbot or dots. Agents remembers what was discussed in the channel, and the task assigned. It starts or stops automatically when the task gets completed or any decision has to be taken. Today, we launched out Marketing suite for SEOs. Just give the website link or business idea. It goes through Internet find competitors, creates list of highly ranked Keywords from Data for SEO, prepares the content brief and the plan for next week, builds the website from the content. And after that waits for Human before publishing the Content. We&#x27;ve launched in private beta at https:&#x2F;&#x2F;theoma.ai&#x2F;invited , use code - J23K-ZQVR\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://theoma.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798431",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
+    "slug": "firstthree-turn-an-app-idea-into-the-first-3-prompts-for-ai-builders-hn",
+    "title": "FirstThree – Turn an app idea into the first 3 prompts for AI builders",
+    "shortDescription": "Проект «FirstThree – Turn an app idea into the first 3 prompts for AI builders», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «FirstThree – Turn an app idea into the first 3 prompts for AI builders», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://firstthree.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798218",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
+    "slug": "railspec-executable-intentyaml-specs-and-guardrails-for-ai-agents-hn",
+    "title": "RailSpec – Executable intent.yaml specs and guardrails for AI agents",
+    "shortDescription": "Проект «RailSpec – Executable intent.yaml specs and guardrails for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «RailSpec – Executable intent.yaml specs and guardrails for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/loopgain-ai/railspec",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50798115",
+    "createdAt": "2026-12-08T03:58:42.672Z"
+  },
+  {
     "slug": "patchmind-free-api-for-blender-github",
     "title": "patchmind-free-api-for-blender",
     "shortDescription": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.…",
