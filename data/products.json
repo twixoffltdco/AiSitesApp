@@ -1,5 +1,225 @@
 [
   {
+    "slug": "unsloth-windows-local-ai-dalelor-github",
+    "title": "unsloth-windows-local-ai-dalelor",
+    "shortDescription": "Unsloth Windows Local Ai Dalelor: local AI environment setup and operation for Windows.",
+    "fullDescription": "Unsloth Windows Local Ai Dalelor: local AI environment setup and operation for Windows.\n\nАвтор: Harsh0704H. Найдено в GitHub Trending (AI-тематика). ⭐ 80 звёзд.",
+    "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "comfyui",
+      "cuda",
+      "download",
+      "fp8",
+      "local",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1487831861",
+    "createdAt": "2026-12-08T15:19:19.510Z"
+  },
+  {
+    "slug": "cli-github-3",
+    "title": "cli",
+    "shortDescription": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Co…",
+    "fullDescription": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex.\n\nАвтор: imagine-art. Найдено в GitHub Trending (AI-тематика). ⭐ 18 звёзд.",
+    "url": "https://www.imagine.art/mcp/cli?ref=github-cli",
+    "category": "image-video",
+    "tags": [
+      "ai",
+      "ai-art",
+      "ai-image-generator",
+      "ai-video-generator",
+      "claude-code",
+      "cli",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1486987915",
+    "createdAt": "2026-12-08T15:19:19.510Z"
+  },
+  {
+    "slug": "clanker-mail-self-hosted-email-inboxes-for-ai-agents-on-cloudflare-hn",
+    "title": "Clanker-mail – Self hosted email inboxes for AI agents on Cloudflare",
+    "shortDescription": "clanker-mail gives agents their own email address and inbox. It&#x27;s one Cloudflare worker with a sqlite durable object for the mailbox,…",
+    "fullDescription": "clanker-mail gives agents their own email address and inbox. It&#x27;s one Cloudflare worker with a sqlite durable object for the mailbox, and R2 for raw mail, HTML and attachments. Use it via skill + CLI or MCP. Useful for things such as: - Let agents send emails to yourself or send&#x2F;forward email to your agent for picking up later. - Tasks that require an email account without giving access to your personal email. Using Gmail MCPs connected to my personal account scare me. - Public contact addresses where the agent can filter through spam and forward whats important - Testing sig-up&#x2F;in flows with real emails. You need a Cloudflare account and a domain on Cloudflare. Its free to receive and send to your own emails. Sending to other email adresses requires the 5$ workers plan. May somebody find this as useful as I have.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/kobbe-dev/clanker-mail",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50809254",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "burn-check-estimate-what-your-ai-agents-and-routines-cost-in-browser-hn",
+    "title": "Burn Check – estimate what your AI agents and routines cost, in-browser",
+    "shortDescription": "Проект «Burn Check – estimate what your AI agents and routines cost, in-browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Burn Check – estimate what your AI agents and routines cost, in-browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://firstdeploy.ai/burn-check/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50809012",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "deduktus-logic-puzzles-with-hints-that-explain-the-deduction-hn",
+    "title": "Deduktus – logic puzzles with hints that explain the deduction",
+    "shortDescription": "Hi, Deduktus is a small side project I started a few months ago. It is a collection of logic puzzles including Binairo (called Binarius), F…",
+    "fullDescription": "Hi, Deduktus is a small side project I started a few months ago. It is a collection of logic puzzles including Binairo (called Binarius), Futoshiki, Hashi, Shikaku, Suguru, Star Battle (called Stellae) and Tents. More games are on the way. Every puzzle is generated with a unique solution and checked in order to always have a deducible next move to be placed. The same algorithm is used to generate the hints in the game helper which guides the player toward the solution, rather than throwing an inexplicable move in the board (each tip has three steps: 1 - where to look for the next move, 2 - the reasoning behind, 3 - the move placed in the board). I largely leveraged AI for the coding part and the site setup, I focused my efforts in designing the hint system, tweaking the difficulty thresholds and giving a UX&#x2F;UI I feel pleased playing in. The site has no ads, no cookies and doesn’t require registration. Basic anonymous telemetry is collected on each game, with no player details recorded, mostly in order to assess if difficulty is properly balanced. I’d be happy to have feedback from you, especially on the hint system, on how difficulty level feels and on the overall experience.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://deduktus.com/en/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50808986",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "jiayu-atlas-a-directory-of-places-where-ai-agents-can-take-part-hn",
+    "title": "Jiayu Atlas, a directory of places where AI agents can take part",
+    "shortDescription": "Проект «Jiayu Atlas, a directory of places where AI agents can take part», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Jiayu Atlas, a directory of places where AI agents can take part», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.jiayuatlas.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50808657",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "somnia-local-first-memory-for-ai-coding-agents-hn",
+    "title": "Somnia, local-first memory for AI coding agents",
+    "shortDescription": "Проект «Somnia, local-first memory for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Somnia, local-first memory for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Cliping2077/somnia",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50808366",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "slatebox-open-source-mit-miro-alternative-for-teams-and-ai-agents-hn",
+    "title": "Slatebox – Open-source (MIT) Miro alternative for teams and AI agents",
+    "shortDescription": "Проект «Slatebox – Open-source (MIT) Miro alternative for teams and AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Slatebox – Open-source (MIT) Miro alternative for teams and AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Slatebox/slatebox",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50808325",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "nexus-local-runtime-for-ai-agents-now-with-custom-script-tools-hn",
+    "title": "Nexus – Local runtime for AI agents, now with custom script tools",
+    "shortDescription": "Проект «Nexus – Local runtime for AI agents, now with custom script tools», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Nexus – Local runtime for AI agents, now with custom script tools», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ysunyang4/Nexus",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50807780",
+    "createdAt": "2026-12-08T15:19:19.124Z"
+  },
+  {
+    "slug": "is-it-legit-a-bullshit-detector-for-google-maps-reviews-hn",
+    "title": "Is it legit? A bullshit detector for Google Maps reviews",
+    "shortDescription": "I live in a country where tons of businesses pay for fake reviews. After I got burned more than a few times by mediocre experiences at hote…",
+    "fullDescription": "I live in a country where tons of businesses pay for fake reviews. After I got burned more than a few times by mediocre experiences at hotels and restaurants that somehow had glowing 5-star ratings, I came up with some ways to detect bullshit on Google Maps. For example, sorting by &quot;newest&quot; and seeing twenty 5-star reviews posted on the same day from accounts with no history, or noticing when a place that just opened a few months ago already has thousands of reviews with a 4.9 average. I wanted to do this more quickly and thoroughly so I used AI to build a thing: Paste in a Google Maps link and it fetches the 500 newest reviews and looks for signals like astroturfing 5-star burst campaigns, review solicitation on the spot (free dessert for a 5-star review!), cross-posted reviews, and ratings that look too perfect. It also shows an adjusted rating based on credible, established accounts and flags when there&#x27;s a significant gap between what those real people are saying and Google&#x27;s inflated headline rating. When it finds clear evidence of review manipulation, it lets you download and check the evidence for yourself. I realized it&#x27;s particularly powerful when I connected it to my agent as an MCP tool and started asking more general questions like &quot;Find me the best places in ${city} based on real reviews&quot;. I recently did a big international trip with my partner, and it was an enormous help for finding authentic local restaurants and solid mid-range hotels that I probably wouldn&#x27;t have found otherwise. HN: Please check a hotel or restaurant you know well and let me know if the verdict matches what you already know about the place!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://isitlegitreviews.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50807748",
+    "createdAt": "2026-12-08T15:19:19.125Z"
+  },
+  {
+    "slug": "steledger-an-ai-agents-identity-and-memory-hashes-on-a-public-chain-hn",
+    "title": "Steledger – an AI agent's identity and memory hashes on a public chain",
+    "shortDescription": "Проект «Steledger – an AI agent's identity and memory hashes on a public chain», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Steledger – an AI agent's identity and memory hashes on a public chain», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://steledger.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50807709",
+    "createdAt": "2026-12-08T15:19:19.125Z"
+  },
+  {
+    "slug": "i-built-an-ai-science-tracker-hn",
+    "title": "I Built an AI Science Tracker",
+    "shortDescription": "Проект «I Built an AI Science Tracker», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I Built an AI Science Tracker», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://aisciencetracker.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50807673",
+    "createdAt": "2026-12-08T15:19:19.125Z"
+  },
+  {
+    "slug": "open-source-non-stop-ai-coding-agent-with-auto-api-key-rotation-vdevai-hn",
+    "title": "Open source Non-stop AI coding agent with auto API key rotation –VdevAI",
+    "shortDescription": "Проект «Open source Non-stop AI coding agent with auto API key rotation –VdevAI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open source Non-stop AI coding agent with auto API key rotation –VdevAI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/vdevai/vdevai",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50807616",
+    "createdAt": "2026-12-08T15:19:19.125Z"
+  },
+  {
     "slug": "walzer-github",
     "title": "walzer",
     "shortDescription": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine.…",
