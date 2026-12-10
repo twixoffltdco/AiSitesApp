@@ -1,5 +1,293 @@
 [
   {
+    "slug": "worldaakit-github",
+    "title": "WorldAAKit",
+    "shortDescription": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob…",
+    "fullDescription": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.\n\nАвтор: MassLab-SII. Найдено в GitHub Trending (AI-тематика). ⭐ 69 звёзд.",
+    "url": "https://worldaa.sii.sh.cn/",
+    "category": "image-video",
+    "tags": [
+      "ai",
+      "benchmark",
+      "embodied-ai",
+      "evaluation",
+      "evaluation-framework",
+      "robotics",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1488006110",
+    "createdAt": "2026-12-10T19:59:46.513Z"
+  },
+  {
+    "slug": "applied-ai-engineering-integrations-github",
+    "title": "Applied-AI-Engineering-Integrations",
+    "shortDescription": "✈ Applied 🛩 AI 🚀 Engineering 🛸 Integrations 🪂 explores 🚁 the 🚂 practical 🚃 engineering 🚋 of 🚞 artificial 🚜 intelligence 🛻 system…",
+    "fullDescription": "✈ Applied 🛩 AI 🚀 Engineering 🛸 Integrations 🪂 explores 🚁 the 🚂 practical 🚃 engineering 🚋 of 🚞 artificial 🚜 intelligence 🛻 systems 🚢 their 🚄 integration 🚊into 🧳real 🎪 world 🏦 software 🏨 applications 🏪 digital 🏬 platforms 🏯 enterprise 🛬 workflows ☂ intelligent ⛱ services 🏜\n\nАвтор: Hazrat-Ali9. Найдено в GitHub Trending (AI-тематика). ⭐ 54 звёзд.",
+    "url": "https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "aiengineering",
+      "applied-ai",
+      "engineering",
+      "integration-services",
+      "integration-testing",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1488391051",
+    "createdAt": "2026-12-10T19:59:46.513Z"
+  },
+  {
+    "slug": "agentic-engineering-github",
+    "title": "Agentic-Engineering",
+    "shortDescription": "🏯 Agentic 🏭 Engineering 🏫 is 🏦 an 🏤 AI 🧱 engineering 🏡 discipline 🏕 focused 🏠 on 🚞 designing 🚋 building 🚃 evaluating 🚒 deployi…",
+    "fullDescription": "🏯 Agentic 🏭 Engineering 🏫 is 🏦 an 🏤 AI 🧱 engineering 🏡 discipline 🏕 focused 🏠 on 🚞 designing 🚋 building 🚃 evaluating 🚒 deploying ✈ intelligent 🪂 systems 🛸capable 🚀 of 🚠 pursuing 🚟 goals 🚢 through ☂ reasoning ⛱ planning 🛼 tool 🚨 usage 🏜 memory 🎎 controlled 👔 execution 👠\n\nАвтор: Hazrat-Ali9. Найдено в GitHub Trending (AI-тематика). ⭐ 52 звёзд.",
+    "url": "https://github.com/Hazrat-Ali9/Agentic-Engineering",
+    "category": "ai-tool",
+    "tags": [
+      "agentic-ai",
+      "ai",
+      "engineer",
+      "engineering",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489380337",
+    "createdAt": "2026-12-10T19:59:46.513Z"
+  },
+  {
+    "slug": "simulate-gitlab-pipeline-creation-and-job-processing-hn",
+    "title": "Simulate GitLab pipeline creation and job processing",
+    "shortDescription": "I need a tool to simulate gitlab pipelines events and jobs process. It&#x27;s too slow and painful to edit and guess on their UI. Even codi…",
+    "fullDescription": "I need a tool to simulate gitlab pipelines events and jobs process. It&#x27;s too slow and painful to edit and guess on their UI. Even coding agent is not always getting the right. So I &quot;AI&quot; the tool and test them very much and it&#x27;s cool. I share here hope it&#x27;s helpful for someone. The tool can receive different kind of events (like the way you trigger&#x2F;start jobs on Gitlab), variables, changeset and tell you what would happen. It exports data in json format too, so it&#x27;s very helpful for your coding agent to understand larget pipeline definitions. I find AI comments are noise so I remove them all from the code:) PS: I would develop test suite later. For now, I use my own personal projects for testing so I can&#x27;t publish them.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/t2bhuyen/gitlab-ci-sim",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50843203",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "i-made-a-vhs-video-effect-app-that-simulates-real-tape-and-signal-wear-hn",
+    "title": "I made a VHS video effect app that simulates real tape and signal wear",
+    "shortDescription": "Hi everyone! I have often found myself wanting to apply a retro look to some footage, and wanted something with more control and a more aut…",
+    "fullDescription": "Hi everyone! I have often found myself wanting to apply a retro look to some footage, and wanted something with more control and a more authentic feel. So I created VHS Effect: 80s Retro Video [1] for iPhone (and coming soon to macOS as a universal app). While most apps tend to slap a filter on top of your footage and call it a day, VHS Effect actually simulates an NTSC signal and your videos being run through different styles of tapes and decks. The other thing is that you have a timeline where you can place glitches exactly where you want them. It&#x27;s a paid app with no-subscriptions, so you can buy once and own it forever. You can find it here: https:&#x2F;&#x2F;apps.apple.com&#x2F;us&#x2F;app&#x2F;vhs-effect-80s-retro-video&#x2F;id6... If you like it, would really appreciate if you could leave a rating &amp; review! And if you have ideas you&#x27;d like to see in future versions, please reply down below.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.apposite.ai/vhs/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50842679",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "merrai-a-general-interface-for-ai-with-interoperable-context-hn",
+    "title": "Merrai – A General Interface for AI with Interoperable Context",
+    "shortDescription": "Hi HN, We are Muneeb and Daniyaal, founders of Merrai. Merrai is intelligence that lives on your desktop and on the web. It is a voice-firs…",
+    "fullDescription": "Hi HN, We are Muneeb and Daniyaal, founders of Merrai. Merrai is intelligence that lives on your desktop and on the web. It is a voice-first system, where you can build personalised software, control all your agents from one interface, with an assistant that works across the system - on screen, on device and on the web. All with interoperable context that can be used across your tools. We wanted to reimagine how we interact with AI in our lives. This is our first step towards building that future, one where intelligence personalises around you across the surfaces you use today, and the ones we&#x27;ve yet to invent. So whether you start using a new assistant, add a new suite of tools at work, or juggle 50 different tools, Merrai powers them with interoperable context and lets you control them from one surface. We&#x27;re working on new models, operating systems, and design, to see this vision through, but you can start experiencing what we&#x27;ve built so far today. Download the Mac app: https:&#x2F;&#x2F;updates.merrai.app&#x2F;desktop&#x2F;Merrai%20Desktop.dmg Currently we support Apple Silicon and the web. Free to sign up and use, with paid tiers for extra usage and onboarding a team. Here&#x27;s a list of things you can do in Merrai today: - Shared Cloud memory: Context is stored in custom built hybrid graph memory system - Voice controlled desktop assistant: Talk to Merrai with your on screen context or delegate tasks - Agent command center: connect your agent harnesses and work across all of them through one interface - Build &amp; host custom apps: ask Merrai or one of your harnesses. Use them within your agents, share them with anyone or use them as standalone apps - Org workspaces: Create teams with shared workspaces, context and applications - Lobes: Segragate memory by projectss, topics, teams, personal or work. You can make them manually or via any of your agents. They&#x27;re shareable as context portfolios and can power personal or shared app. - MCP persmissions: Audit and revoke MCP access to your context - Merrai vault: secures any connected API keys, cards, etc Coming up on the roadmap: - Bring your own sub - Local memory - MCP Gateway (Add your MCP once, access it across all your apps) - Linux, Windows, Mobile and accessory apps Our Tech Stack:Typescript all the way, hosted on Cloudflare. The desktop app is in electrobun. (Considering a port to GPUI) Privacy: All data is encrypted, zero data retention for models, all your data is yours to own (we do not share, or sell it). Merrai We built this because we thought there must be a better way to work with AI as it becomes a part of our lives. We&#x27;d love your feedback, raw thoughts, questions and ideas on the features. Cheers, Muneeb &amp; Daniyaal\n\nНайдено в разделе Show HN на Hacker News. 👍 9 баллов.",
+    "url": "https://merrai.co/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50842487",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "lect-learn-your-writing-style-from-iphone-texts-without-exporting-them-hn",
+    "title": "Lect –Learn your writing style from iPhone texts without exporting them",
+    "shortDescription": "Проект «Lect –Learn your writing style from iPhone texts without exporting them», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Lect –Learn your writing style from iPhone texts without exporting them», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://unbubble.my/AI",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50842173",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "anypush-approve-ai-agent-actions-via-push-notifications-hn",
+    "title": "Anypush – Approve AI agent actions via push notifications",
+    "shortDescription": "Проект «Anypush – Approve AI agent actions via push notifications», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Anypush – Approve AI agent actions via push notifications», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://anypush.app/ai-agent-approvals",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50842069",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "an-open-database-of-1300-ai-benchmarks-for-llms-agents-and-robots-hn",
+    "title": "An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+    "shortDescription": "Проект «An open database of 1,300 AI benchmarks for LLMs, agents and robots», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «An open database of 1,300 AI benchmarks for LLMs, agents and robots», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50840872",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "needle-live-monitors-a-benchmark-for-real-time-tracking-of-web-topics-hn",
+    "title": "Needle Live Monitors, a benchmark for real-time tracking of web topics",
+    "shortDescription": "I work at Keenable (joined 3 weeks ago, before that applied AI at Revolut). We built Live Monitors: describe a topic, get new pages pushed…",
+    "fullDescription": "I work at Keenable (joined 3 weeks ago, before that applied AI at Revolut). We built Live Monitors: describe a topic, get new pages pushed as they&#x27;re published. To compare with Perplexity, Parallel and Exa, I built an open benchmark: 304 topics, 24 hours, LLM judge. Relevant news within an hour of publication: Keenable 19,078, Perplexity 1,808, Parallel 438, Exa 62. Details are in the repo. Roast it.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/keenableai/needle-live-monitors",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50840579",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "pgstack-temporary-postgres-access-for-ai-coding-agents-hn",
+    "title": "PgStack – Temporary Postgres access for AI coding agents",
+    "shortDescription": "Hey HN! I&#x27;m the founder of PgStack. Coding agents are getting increasingly good at debugging applications, but sometimes they need acc…",
+    "fullDescription": "Hey HN! I&#x27;m the founder of PgStack. Coding agents are getting increasingly good at debugging applications, but sometimes they need access to production data. I didn&#x27;t want to give them permanent database credentials, so I built a Postgres proxy that issues temporary, recorded database connections. You can start a session from the CLI, optionally enable read-only mode, and give the agent a standard Postgres URL. Queries are recorded, and active connections are terminated when the session expires or is revoked. The CLI is open source (MIT), the proxy is fully managed, and there&#x27;s a free tier. Here&#x27;s a 30-second demo with Codex: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=fbjBJ-E9Vm0 Curious how others are approaching production database access for coding agents. Are you using read replicas, database clones, or connecting directly?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://pgstack.io/?product=access",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50840113",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "easyshell-one-ai-chat-for-all-your-linux-servers-hn",
+    "title": "EasyShell – One AI chat for all your Linux servers",
+    "shortDescription": "Проект «EasyShell – One AI chat for all your Linux servers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «EasyShell – One AI chat for all your Linux servers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/easyshell-ai/easyshell",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50840058",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "halfdesk-an-app-for-each-of-your-ai-workflows-on-your-own-agents-hn",
+    "title": "Halfdesk – An app for each of your AI workflows, on your own agents",
+    "shortDescription": "Проект «Halfdesk – An app for each of your AI workflows, on your own agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Halfdesk – An app for each of your AI workflows, on your own agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ArtKeyAi/halfdesk",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50839679",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "ai-perks-map-hn",
+    "title": "AI Perks Map",
+    "shortDescription": "Проект «AI Perks Map», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Perks Map», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aiperksmap.vercel.app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50839570",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "elixicad-turn-a-2d-floor-plan-into-a-constructible-3d-building-hn",
+    "title": "ElixiCAD – Turn a 2D floor plan into a constructible 3D building",
+    "shortDescription": "Hi HN, I&#x27;m Brian, a solo developer based in Ireland. I&#x27;ve been exploring how CAD and AI can be combined to simplify the process o…",
+    "fullDescription": "Hi HN, I&#x27;m Brian, a solo developer based in Ireland. I&#x27;ve been exploring how CAD and AI can be combined to simplify the process of designing things that can actually be manufactured and assembled. ElixiCAD started as a personal project to help me design and build my own garden office despite me having a minimal construction background. I thought focusing on structural insulated panels (SIPs) might make this achievable and once I got some basic designs working, the project sprawled from there. ElixiCAD is a web-based CAD application that allows you to sketch a 2D floor plan (or have an AI agent generate one) and turn it into a detailed 3D building model, broken down into individual construction components. From there, you can generate build steps and bills of materials, add electrical and plumbing layouts, take a virtual walkthrough of the building or 3D print the components to assemble a scale model. The application is built in Elixir and uses FreeCAD headlessly through its Python API. A key feature is that all ElixiCAD projects can be exported and opened and enhanced in FreeCAD. You can explore the linked demo without signing up or create your own project with a free account. I&#x27;ve limited accounts to one project for now to keep inference costs under control, but I&#x27;m happy to increase this for anyone interested in experimenting and providing feedback. It&#x27;s still experimental and the designs are a long way from being validated fix for construction. The goal is to eventually give people the tools they need to design, plan and construct their own small buildings.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50839496",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "i-made-a-point-and-click-adventure-to-attract-engineers-hn",
+    "title": "I made a point-and-click adventure to attract engineers",
+    "shortDescription": "I grew up playing 80s and 90s graphic adventures and I&#x27;ve always loved them. At my company, we&#x27;re looking for several talented en…",
+    "fullDescription": "I grew up playing 80s and 90s graphic adventures and I&#x27;ve always loved them. At my company, we&#x27;re looking for several talented engineers. And I recently asked myself: what could a company do to grab my attention? And that&#x27;s when I thought that it would be fun to create a point-and-click graphic adventure. I went ahead and created Monkey AIsland: https:&#x2F;&#x2F;monkeyaisland.theagilemonkeys.com . Not only as a reference to Monkey Island, but also because the name plays with our company name and the fact that we&#x27;re based in the Canary Islands and work on AI engineering. A couple of years ago, creating such a game would&#x27;ve been way too much work. With the help of AI today, I was able to generate the code while I focused on the art direction. For example, I was able to ask for visual corrections in many places and add little touches (e.g. on the title screen, you can see Teide, the highest peak in Spain, in Tenerife). And I spent a lot of time with the dialogues, working on every dialogue tree. Something that I found I enjoyed just as much as I&#x27;ve loved coding! Don&#x27;t get me wrong: I got nowhere near the art or jokes of my favourites, such as Monkey Island, Sam &amp; Max, Maniac Mansion or the newer Thimbleweed Park. But I&#x27;m really happy with the result. And it&#x27;s fascinating that we&#x27;re now able to do this ourselves. Some technical notes: - It&#x27;s all TypeScript running in the browser. From scratch, with only one runtime dependency (js-yaml). - No install or sign up needed. Just open https:&#x2F;&#x2F;monkeyaisland.theagilemonkeys.com&#x2F;?utm_source=news-y... in your browser (desktop or phone) and you&#x27;ll be there. - There are pretty much no art files. Everything you see is drawn by code into a 320x200 framebuffer: procedural backgrounds, puppet-style characters and its own bitmap font. - Sound effects are synthesised in the browser. For the music I tried synthesised scores first, but they were too boring. I used an AI music service instead, and after some iterations I liked the result (still far from the greatness of the originals). - The code is about 50 KB gzipped. The music file is the heavy part, at 2.9 MB. Code (Apache-2.0): https:&#x2F;&#x2F;github.com&#x2F;theam&#x2F;monkey-aisland My colleagues wonder whether this only lands with people who grew up on these games. I&#x27;m not so sure. I still believe this kind of humor is peak humankind, or maybe that&#x27;s my nostalgia talking. I&#x27;d love your thoughts on it as a hiring funnel: would it make you more or less likely to talk to a company? And as a game: did you enjoy it, or did you get bored?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://monkeyaisland.theagilemonkeys.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50839232",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
+    "slug": "webrail-compile-websites-into-02s-http-calls-for-ai-agents-hn",
+    "title": "Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+    "shortDescription": "Hi, I’m Jaden Ahn. I built this tool called webrail, which makes you&#x2F;your AI agent browse a lot faster and a lot cheaper by skipping t…",
+    "fullDescription": "Hi, I’m Jaden Ahn. I built this tool called webrail, which makes you&#x2F;your AI agent browse a lot faster and a lot cheaper by skipping the browser when possible, getting things done using HTTP. I attached the link here: https:&#x2F;&#x2F;webrail.dev (MIT open-core repo: https:&#x2F;&#x2F;github.com&#x2F;webrail-dev&#x2F;webrail ) And here’s a demo: https:&#x2F;&#x2F;webrail.dev&#x2F;demo1 Here’s the command that you can run: CLI npx -y webrail init Claude Code claude mcp add webrail -- npx -y webrail mcp Integrating it into your existing Playwright script: accelerate(page) I built this because most of the AI browsing tools I tried were slow and super expensive if I used them a lot. I can’t do anything with browsing tools based on a Playwright + LLM agent combination, which opens the browser, closes the cookie banner, and spends thousands of tokens reading DOM trees and browser screenshots. How it works: It’s direct HTTP declarative JSON blueprints. The tool currently serves 1070 websites and 3363 actions. If you first encounter a public website, it doesn’t open the browser, but first checks JSON&#x2F;Shopify&#x2F;Next.js&#x2F;RSS, etc. It makes it already fast on the first-encountered websites. If it’s an SPA that requires JS or a login app, it runs a local Chrome with a fast compact AX-Tree for the first time, instead of screenshots. And it compiles it into an HTTP call. So from the second time on, it only takes 0.2 seconds to call. (demo: https:&#x2F;&#x2F;webrail.dev&#x2F;demo2 ) The time difference when making an AI agent buy something from 3 stores: Playwright takes 1min 25s, and using webrail takes 25 seconds. Excluding the AI Agent’s response time and cost, the tool call time itself is usually &lt;1 second, and tool call cost itself is nearly 1&#x2F;600 in my measurement (compiled HTTP run 0 LLM tokens, $0.0006, compared to Playwright + Claude Sonnet, ~114k tokens, $0.36) Being honest, I think there’s a limit to this tool currently: it doesn’t do the part of bypassing CAPTCHA. Instead, when the agents encounter CAPTCHA, it returns a command that the user can complete the CAPTCHA step in the local browser and the agent picks up from there. Also, it doesn’t do the part involving the card number or actually making a payment right now. + Website tokens&#x2F;API keys are kept only in a local AES-256-GCM Vault, login cookies stay in a local 0700 browser profile, and they’re never uploaded to our server or blueprints. Hosted &#x2F;mcp only runs public catalog direct HTTP for network isolation, and no remote JS execution, of course. I welcome any questions, please tell me which website or workflow webrail tool breaks, and I’ll check and revise it right away.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://webrail.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50838745",
+    "createdAt": "2026-12-10T19:59:46.268Z"
+  },
+  {
     "slug": "ollamadesktop-github",
     "title": "OllamaDesktop",
     "shortDescription": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
