@@ -1,5 +1,383 @@
 [
   {
+    "slug": "ollamadesktop-github",
+    "title": "OllamaDesktop",
+    "shortDescription": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+    "fullDescription": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.\n\nАвтор: fiendpelicanmarch. Найдено в GitHub Trending (AI-тематика). ⭐ 592 звёзд.",
+    "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "chatbot",
+      "desktop-app",
+      "llm",
+      "local-llm",
+      "ollama",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1490554910",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "ai-engineering-lab-github",
+    "title": "AI-Engineering-Lab",
+    "shortDescription": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+    "fullDescription": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.\n\nАвтор: QuarkLocksmithDetect. Найдено в GitHub Trending (AI-тематика). ⭐ 119 звёзд.",
+    "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+    "category": "ai-tool",
+    "tags": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "ai-engineering",
+      "artificial-intelligence",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489917210",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "tanstack-ai-toolkit-github",
+    "title": "TanStack-AI-Toolkit",
+    "shortDescription": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+    "fullDescription": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.\n\nАвтор: MayorBurst81. Найдено в GitHub Trending (AI-тематика). ⭐ 116 звёзд.",
+    "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "ai-agents",
+      "ai-sdk",
+      "anthropic",
+      "chatbot",
+      "function-calling",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489916291",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "tanstack-ai-sdk-github",
+    "title": "TanStack-AI-SDK",
+    "shortDescription": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+    "fullDescription": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.\n\nАвтор: Manevoappraise. Найдено в GitHub Trending (AI-тематика). ⭐ 116 звёзд.",
+    "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "ai-agents",
+      "ai-sdk",
+      "anthropic",
+      "chatbot",
+      "function-calling",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489916287",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "ai-engineering-workshop-github",
+    "title": "AI-Engineering-Workshop",
+    "shortDescription": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
+    "fullDescription": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.\n\nАвтор: raingracklegive. Найдено в GitHub Trending (AI-тематика). ⭐ 116 звёзд.",
+    "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+    "category": "ai-tool",
+    "tags": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "ai-engineering",
+      "artificial-intelligence",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489917311",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "gpt-crawler-site-knowledge-github",
+    "title": "GPT-Crawler-Site-Knowledge",
+    "shortDescription": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+    "fullDescription": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.\n\nАвтор: PolygonSwordsmanKink. Найдено в GitHub Trending (AI-тематика). ⭐ 116 звёзд.",
+    "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "chatgpt",
+      "custom-gpt",
+      "data-extraction",
+      "docker",
+      "documentation",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489917005",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "gpt-crawler-knowledge-github",
+    "title": "GPT-Crawler-Knowledge",
+    "shortDescription": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
+    "fullDescription": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.\n\nАвтор: PentagonHunterSpike. Найдено в GitHub Trending (AI-тематика). ⭐ 116 звёзд.",
+    "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "chatgpt",
+      "custom-gpt",
+      "data-extraction",
+      "docker",
+      "documentation",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1489916786",
+    "createdAt": "2026-12-10T04:24:51.667Z"
+  },
+  {
+    "slug": "benchmarking-six-java-ai-agent-libs-on-scripted-local-server-hn",
+    "title": "Benchmarking six Java AI agent libs on scripted local server",
+    "shortDescription": "Проект «Benchmarking six Java AI agent libs on scripted local server», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Benchmarking six Java AI agent libs on scripted local server», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/standardapplied/helios-benchmark",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50832927",
+    "createdAt": "2026-12-10T04:24:51.449Z"
+  },
+  {
+    "slug": "a-24m-lipsync-model-that-runs-in-the-browser-hn",
+    "title": "A 2.4M lipsync model that runs in the browser",
+    "shortDescription": "no idea why no such thing existed so i trained and then distilled it. try it with a mic or a custom file. seems pretty fucking SOTA to me f…",
+    "fullDescription": "no idea why no such thing existed so i trained and then distilled it. try it with a mic or a custom file. seems pretty fucking SOTA to me for it&#x27;s size out of everything open-source&#x2F;open-weight. the model takes in speech and outputs parameters for the face rig called FLAME2023-Open, then optionally calculates the matching ARKit values. Then you take those and render the face using whatever method you want - self-made webgl meshes with textures, ready player me character (RIP), vector blendshapes, raster blendshapes, anything you want idc there are 2 models - 2.4M and 17.1M, the larger one has better head rotations plus chest rotations&#x2F;sway and also can take in audio with variable lookahead lengths (good to start rendering early in the stream) feedbackkkkk!!!!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://research.callable.com.ai/lipsync/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50832616",
+    "createdAt": "2026-12-10T04:24:51.449Z"
+  },
+  {
+    "slug": "2880-live-verified-free-public-apis-and-0-token-ai-endpoints-hn",
+    "title": "2,880 live-verified free public APIs and $0-token AI endpoints",
+    "shortDescription": "Проект «2,880 live-verified free public APIs and $0-token AI endpoints», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «2,880 live-verified free public APIs and $0-token AI endpoints», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://nexaiz.com/free-apis",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50832555",
+    "createdAt": "2026-12-10T04:24:51.449Z"
+  },
+  {
+    "slug": "i-built-a-trading-terminal-style-fire-simulation-suite-hn",
+    "title": "I built a trading terminal style FIRE simulation suite",
+    "shortDescription": "Hey HN! This one is for all of you FIRE folks out there (and financial independence enthusiasts in general). If you&#x27;re like me and obs…",
+    "fullDescription": "Hey HN! This one is for all of you FIRE folks out there (and financial independence enthusiasts in general). If you&#x27;re like me and obsessed with FIRE calculators and running Monte Carlo simulations, you probably realized that the offerings out there are subpar. Most of them are not made for FIRE or don&#x27;t support Monte Carlo simulations. For the ones that do, something&#x27;s always missing. You have to jump between calculators. There are portions of the simulation, or input, or whatever that you can&#x27;t change. Many of them don&#x27;t let you save. And if you find one that&#x27;s half decent, there&#x27;s either no free plan or it&#x27;s very restrictive. And if you decide to pay it&#x27;s an arm and a leg. So, I created a tool which hopefully addresses all of those shortcomings. Nixie Terminal is a FIRE simulation dashboard in your browser, with the power-user feel and aesthetic of a real trading terminal with all the features necessary to run high fidelity Monte Carlo simulations. It lets you define your portfolio (even by ticker, so it updates automatically), cash flows, extra assets, essentially everything a FIRE terminal should have. And tweak any aspect of how the simulations run. Best of all, the simulations are optimized and run instantly as you change inputs. This allows you to see the full probability space of futures and how that cloud changes as you manipulate inputs. Most other tools don&#x27;t offer instant simulations and&#x2F;or hide this behind a pay gate. Some background on how this tool came to be. In 2022 (yes during the manual coding days), I started building TUIs for my own finances. Ticker dashboards that computed my net worth from my portfolio in real time, Monte Carlo simulations that constantly ran from it, and so forth. These ran on two always-on monitors connected to a Raspberry Pi. I had them both fully tiled with these (and still do). In 2025, I finally FIRE&#x27;d. Since then I&#x27;ve gone deep into my side projects, which included finally migrating these TUIs into a web based tool I can share with others. The backend and infra layer for this tool has been optimized to insanity over the years, which allows me to keep all of the core functionality of Nixie Terminal free (no sign-up needed), and charge a fraction of what most paid tools charge for the paid plan. Hopefully I can make a blog post at some point about how everything works under the hood. It&#x27;s also fully themeable (30 built-in themes) and on the paid plan you can connect your own AI agent (Claude or ChatGPT) to read and change your plan (in some countries for now). Anyways, I&#x27;ll end here to avoid rambling, happy to answer any other questions in the comments. We&#x27;re in beta, so I would love to hear your feedback on the tool. And of course, the obligatory, &quot;It&#x27;s a simulator, not financial advice&quot;. :)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://nixieterminal.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50831958",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "im-building-spacex-starbase-at-11-scale-in-the-browser-threejs-hn",
+    "title": "I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+    "shortDescription": "Hi HN — I&#x27;m building Earthskip, a browser-based 1:1 playable replica of real-world places in Three.js&#x2F;WebGL with zero app install…",
+    "fullDescription": "Hi HN — I&#x27;m building Earthskip, a browser-based 1:1 playable replica of real-world places in Three.js&#x2F;WebGL with zero app install (Santa Monica Promenade, Paris, Kyoto, SF, and for the last two days SpaceX Starbase in Boca Chica, TX). I&#x27;m linking directly to Starbase because it&#x27;s the most interactive place so far — built from satellite imagery, Google Street View, and walkaround video: - Walk Highway 4 (real-time Boca Chica local solar lighting) and look through the 600mm roadside telephoto scopes aimed at Pad A - Drive any of the Cybertrucks down to Boca Chica Beach (`E` to enter, `C` for first-person cockpit view with 4-wheel steering and a live touchscreen) - Walk inside the Starbase Village houses &amp; Airstreams - Walk or drive through the SPACEX Main Gate to Mechazilla Tower 1, ride the elevator up 105m to the Crew Access Arm, board Starship S34, and launch + watch the Mechazilla booster catch - Tap the phone icon (top-right) to jump to Santa Monica, Paris, Kyoto, or SF My North Star is treating every inaccuracy as a bug — an exact 1:1 copy of reality. Would love blunt feedback on frame rate, controls, physics, and any inaccuracies you spot!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://earthskip.com/?place=starbase&trace=hn",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50831767",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "pureqoin-post-quantum-cryptocurrency-hn",
+    "title": "PureQoin – Post Quantum Cryptocurrency",
+    "shortDescription": "An idea that I&#x27;ve had for a long time, 3 pillar system: 1) Cryptocurrency that evolves with cryptography. 2) Mining has a purpose 3) T…",
+    "fullDescription": "An idea that I&#x27;ve had for a long time, 3 pillar system: 1) Cryptocurrency that evolves with cryptography. 2) Mining has a purpose 3) Transactions are up to par with bank speeds Testnet prototype, eager to make it a community.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://60devminutes.substack.com/p/can-ai-build-a-post-quantum-cryptocurrency",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50830010",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "nearauth-your-phone-being-next-to-your-laptop-is-the-second-factor-hn",
+    "title": "NearAuth – Your phone being next to your laptop is the second factor",
+    "shortDescription": "Проект «NearAuth – Your phone being next to your laptop is the second factor», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «NearAuth – Your phone being next to your laptop is the second factor», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 35 баллов.",
+    "url": "https://nearauth.ai/continuous-authentication",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50829555",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "boxcop-open-source-local-guardrails-for-ai-coding-agents-on-macos-hn",
+    "title": "BoxCop – Open-source local guardrails for AI coding agents on macOS",
+    "shortDescription": "Проект «BoxCop – Open-source local guardrails for AI coding agents on macOS», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «BoxCop – Open-source local guardrails for AI coding agents on macOS», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/LIT-Protocol/boxcop",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50827829",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "wrapped-for-your-2026-in-ai-coding-hn",
+    "title": "Wrapped for your 2026 in AI coding",
+    "shortDescription": "Spotify styled &quot;wrapped&quot; for your coding in Claude, Codex, Cursor, Copilot and Antigravity. Shareable as PDF (for LinkedIn), GIF…",
+    "fullDescription": "Spotify styled &quot;wrapped&quot; for your coding in Claude, Codex, Cursor, Copilot and Antigravity. Shareable as PDF (for LinkedIn), GIF (X) and PNGs (Instagram).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://vibestreak.dev/wrapped",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50827737",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "shmem-open-source-memory-for-coding-agents-shareable-with-your-team-hn",
+    "title": "Shmem – open-source memory for coding agents, shareable with your team",
+    "shortDescription": "Проект «Shmem – open-source memory for coding agents, shareable with your team», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Shmem – open-source memory for coding agents, shareable with your team», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 8 баллов.",
+    "url": "https://github.com/second-moment-ai/shmem",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50826505",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "dstack-factory-the-open-ai-factory-stack-hn",
+    "title": "Dstack Factory – the open AI factory stack",
+    "shortDescription": "Проект «Dstack Factory – the open AI factory stack», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Dstack Factory – the open AI factory stack», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://dstack.ai/blog/dstack-factory/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50826240",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "extry-independent-newsletters-blogs-and-webcomics-sorted-by-topic-hn",
+    "title": "Extry, independent newsletters, blogs and webcomics sorted by topic",
+    "shortDescription": "1 point by shant_extry 0 minutes ago | edit | delete [–] Hi HN, I’m Shant and I’ve been building Extry for about the last year and a half.…",
+    "fullDescription": "1 point by shant_extry 0 minutes ago | edit | delete [–] Hi HN, I’m Shant and I’ve been building Extry for about the last year and a half. It’s a passion project built out of my personal frustration (to put it lightly) with the effects that social media and the “modern internet” have on people today. I feel that one antidote is long-form content: independent newsletters, blogs, and webcomics. You can read my full rant about it at https:&#x2F;&#x2F;extry.ai&#x2F;blog&#x2F;why-i-built-extry . The problem I set out to solve is that these types of publications are scattered across countless hosting sites. They also lack any kind of common classification system. Extry collects publications’ feeds and uses an ever-changing AI model to place them on a shelf, organizing them by topic, audience, and a few other dimensions, so that they can be found by the people looking for them. Its reader is called ExtryBot and it respects robots.txt and does not label any publication that opts out of AI. The classification system was a project in and of itself. Current legacy systems are quite shallow against the diversity and depth of topics out there, so I developed the Extry Classification System to address that. You can search and browse without an account and you can make a free account to see the full lists and the Observatory, a visual tool to explore the topics and publications within them. This is a beta and work in progress. If you write your own publication you can add it or look it up, as well as claim its listing for free and correct any wrong labels the system has made. Browsing and reading are free. Writers (Creators) have a free and paid account, and the Advertiser’s account is closed until the next release. Any suggestions or criticisms are more than welcome. You can email me directly at shant@extry.ai.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://extry.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50826157",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "crewtavo-an-open-source-self-hosted-alternative-to-jobber-hn",
+    "title": "Crewtavo – An open-source, self-hosted alternative to Jobber",
+    "shortDescription": "I own a lawn care company, but quickly learned how expensive (no more per-seat pricing!) the field service software can get, so I made my o…",
+    "fullDescription": "I own a lawn care company, but quickly learned how expensive (no more per-seat pricing!) the field service software can get, so I made my own and open-sourced it (AGPL-3.0) for anyone to use or build off of. I use it for my own company as well. It has a specific quoting flow for roofing, paving, and support for other trades as well. It has a built-in assistant (you’ll need to add an AI API key), automations, and more. Try the live demo or use the one-click deploy I made on the website (crewtavo.com). Thanks! -Joshua\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://crewtavo.com/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50825833",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
+    "slug": "mogmux-a-6-up-zellij-grid-for-ai-coding-agents-hn",
+    "title": "Mogmux, a 6-up Zellij grid for AI coding agents",
+    "shortDescription": "Проект «Mogmux, a 6-up Zellij grid for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Mogmux, a 6-up Zellij grid for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://mogmux.pdl.wtf/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50825758",
+    "createdAt": "2026-12-10T04:24:51.450Z"
+  },
+  {
     "slug": "ai-native-engineering-github",
     "title": "AI-Native-Engineering",
     "shortDescription": "🚞 Traditional 🏯 software 🚋 development 🚧 primarily 🛸 depends 🪂 on 💈manually 🕌 writing 🏤 designing 🏖 systems 🏯 debugging 🏝 testi…",
