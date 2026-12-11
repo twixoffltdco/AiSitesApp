@@ -1,5 +1,213 @@
 [
   {
+    "slug": "free-social-api-for-youtube-tiktok-and-reddit-hn",
+    "title": "Free social API for YouTube, TikTok and Reddit",
+    "shortDescription": "Проект «Free social API for YouTube, TikTok and Reddit», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Free social API for YouTube, TikTok and Reddit», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://monid.ai/lp/free-social-api",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50850732",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "closedns-webcrawl-hn",
+    "title": "ClosedNS Webcrawl",
+    "shortDescription": "A roguelike twin-stick shooter where you&#x27;re the AI agent working for the Frontier.",
+    "fullDescription": "A roguelike twin-stick shooter where you&#x27;re the AI agent working for the Frontier.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://blog.idorobots.org/WebCrawl/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50850638",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "goshcoder-bring-your-own-agent-and-get-it-supervised-hn",
+    "title": "GoshCoder bring your own agent and get it supervised",
+    "shortDescription": "So one of the things that’s been annoying me with being smaller AI models is sometimes they make silly mistakes and coping and pasting betw…",
+    "fullDescription": "So one of the things that’s been annoying me with being smaller AI models is sometimes they make silly mistakes and coping and pasting between coding agents manually is madness. Anyway I’ve been working on GoshCoder that lets you use your own existing coding agent and subscriptions without trying to bypass auths. One thing this does differently is I can have a cheaper model do the work and another model even different provider be advisor that ensures it all stays in check. If the two models keep fighting you can use an arbitrator to break the tie if you not around to. Started this a few months ago and been tweaking it and using it.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/goshitsarch-eng/GoshCoder",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50847711",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "versions-of-you-ai-versions-of-you-in-19-styles-from-one-photo-hn",
+    "title": "Versions of You – AI versions of you in 19 styles from one photo",
+    "shortDescription": "Проект «Versions of You – AI versions of you in 19 styles from one photo», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Versions of You – AI versions of you in 19 styles from one photo», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://versionsofyou.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50847636",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "take-your-headless-ai-server-on-the-road-hn",
+    "title": "Take your headless AI server on the road",
+    "shortDescription": "Проект «Take your headless AI server on the road», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Take your headless AI server on the road», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/victorqribeiro/headless-anywhere",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50847621",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "airap-turn-text-into-a-full-rap-track-hn",
+    "title": "Airap – Turn text into a full rap track",
+    "shortDescription": "Проект «Airap – Turn text into a full rap track», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Airap – Turn text into a full rap track», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://airap.io",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50847530",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "i-built-a-desktop-app-for-creating-and-exporting-color-systems-hn",
+    "title": "I built a desktop app for creating and exporting color systems",
+    "shortDescription": "Hey folks! I got tired of the &quot;5 color combo&quot; websites and wanted to build myself a tool that lets explore color options from eve…",
+    "fullDescription": "Hey folks! I got tired of the &quot;5 color combo&quot; websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc). After years of working on the app&#x27; looking at it more, and the advent of AI, I thought this products days were over. However, I saw just how big the need is to standardize color systems for agentic build outs, especially now that some of us might skip the design step and just build directly with code. What&#x27;s I&#x27;m finding really fun is once you set up a proper token system and configure it via MCP, you can just try on different colors in Color Schemer and see the change propagate through your entire product. It&#x27;s free now as a public beta - and very stable I&#x27;d say - would love for everyone to try it and let me know what you think!\n\nНайдено в разделе Show HN на Hacker News. 👍 9 баллов.",
+    "url": "https://colorschemer.com/app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50846278",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "i-built-a-search-engine-for-the-best-writing-on-any-subject-hn",
+    "title": "I built a search engine for the best writing on any subject",
+    "shortDescription": "Searching for anything these days is basically a dodgeball session of AI summaries and a whole lot of nonsense. Sometimes I just wanna read…",
+    "fullDescription": "Searching for anything these days is basically a dodgeball session of AI summaries and a whole lot of nonsense. Sometimes I just wanna read some interesting stuff about a singer, actor, book, film, TV show, or freaking claymaking without clicking through a hundred links or going back and forth with a chatbot. So I built this. You can search for any subject and get back good curated reading without the SEO content farms and all the other BS. Still a work in progress but I love it and maybe you&#x27;ll like it too. Got some limits on it now so don&#x27;t go too crazy. And make some recs to improve it. I&#x27;m all ears on making this a home for good reading. Longer write-up on my personal site if you&#x27;re curious: https:&#x2F;&#x2F;www.achyringer.com&#x2F;writing&#x2F;doing-the-utmost\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.utmostinterest.com/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50846234",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "nexis-4-a-100-ai-k-pop-group-built-on-custom-audiovector-engines-hn",
+    "title": "Nexis-4 – A 100% AI K-pop group built on custom audio/vector engines",
+    "shortDescription": "Проект «Nexis-4 – A 100% AI K-pop group built on custom audio/vector engines», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Nexis-4 – A 100% AI K-pop group built on custom audio/vector engines», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://nexis4.rmaa.pk",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50845799",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "gravitybot-persistent-ai-teammates-as-an-antigravity-20-plugin-hn",
+    "title": "GravityBot – Persistent AI teammates as an Antigravity 2.0 plugin",
+    "shortDescription": "Проект «GravityBot – Persistent AI teammates as an Antigravity 2.0 plugin», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «GravityBot – Persistent AI teammates as an Antigravity 2.0 plugin», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/sadlil/gravitybot",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50845524",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "bulx-sims-watch-up-to-1024-ai-agents-react-to-an-idea-in-the-browser-hn",
+    "title": "Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
+    "shortDescription": "Проект «Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://bulx.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50844706",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "drift-a-gps-for-your-attention-chrome-ext-and-android-local-first-hn",
+    "title": "Drift – a GPS for your attention (Chrome ext and Android, local-first)",
+    "shortDescription": "DRIFT shows you how far you drift from your original intent. Set a mission (&quot;write essay&quot;), then it tracks your activity sequence…",
+    "fullDescription": "DRIFT shows you how far you drift from your original intent. Set a mission (&quot;write essay&quot;), then it tracks your activity sequence, topic shifts, time lost, and distance from intent, and helps you return to focus. Chrome extension + Android app. Privacy-first: tracking is local-first, no passwords or sensitive content captured. $19 lifetime Founding Member: https:&#x2F;&#x2F;aifactory5.gumroad.com&#x2F;l&#x2F;drift-founding-member\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://joindrift.surge.sh/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50844554",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
+    "slug": "let-ai-intro-you-to-ppl-going-to-the-same-luma-events-hn",
+    "title": "Let AI intro you to ppl going to the same Luma events",
+    "shortDescription": "Проект «Let AI intro you to ppl going to the same Luma events», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Let AI intro you to ppl going to the same Luma events», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://meets.chat/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50844173",
+    "createdAt": "2026-12-11T10:06:13.199Z"
+  },
+  {
     "slug": "worldaakit-github",
     "title": "WorldAAKit",
     "shortDescription": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob…",
