@@ -1,5 +1,213 @@
 [
   {
+    "slug": "supacsv-the-fastest-csv-parser-for-javascriptpython-hn",
+    "title": "Supacsv, the fastest CSV parser for JavaScript/Python",
+    "shortDescription": "Hey HN! When I was 16 I posted CSV.js here ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684 ) and was floored with the positiv…",
+    "fullDescription": "Hey HN! When I was 16 I posted CSV.js here ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=7794684 ) and was floored with the positive feedback I got =) 12 years later, I decided to throw the latest AI models at auto-researching the fastest CSV parser&#x2F;encoder for TypeScript (and Python, at least, for row-oriented work). Hope this is useful to y&#x27;all!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/CyrusNuevoDia/supacsv",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50868292",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i2c-bus-hn",
+    "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+    "shortDescription": "Проект «Fixing IKEA's locked air monitor by writing to its sensor's I²C bus», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Fixing IKEA's locked air monitor by writing to its sensor's I²C bus», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50868134",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "airwriter-airprint-for-vintage-apple-printers-hn",
+    "title": "AirWriter – AirPrint for vintage Apple printers",
+    "shortDescription": "Проект «AirWriter – AirPrint for vintage Apple printers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AirWriter – AirPrint for vintage Apple printers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/wr/airwriter",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50868006",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "terminal-native-prediction-market-game-written-in-rust-with-ratatui-hn",
+    "title": "Terminal-native prediction-market game, written in Rust with ratatui",
+    "shortDescription": "Hey HN readers! I&#x27;m snipedbywifi ( https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi ), and the title may seem familiar to y&#x27;all HN…",
+    "fullDescription": "Hey HN readers! I&#x27;m snipedbywifi ( https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi ), and the title may seem familiar to y&#x27;all HN lurkers [0] (Second Show HN now!) DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore. Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your &quot;job&quot; is to earn enough money to survive. There&#x27;s 7 scenarios (read more in the README.md; no spoilers there), and certain plot points that switch between scenarios mid-game. After that, you bet on what could happen (or) get a job &#x2F; do courses, depending on what scenario you think you got. I think y&#x27;all would be the perfect audience for the game, and it could keep your mind off the flood of vulnerabilities by pseudo-gamifying them. Please lmk if anything is broken. Something y&#x27;all HN-ers will like: An in-game LLM that is an actual, bonsai 2 2B (or) 4B model that you can download by following the README.md instructions. Hope you enjoy this HN, consider this an early Christmas present! snipedbywifi [0] https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50497132\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://gitlab.com/snipedbywifi/trawminal",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50867797",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "personal-ai-acne-coach-you-can-talk-to-that-finds-possible-root-causes-hn",
+    "title": "Personal AI acne coach you can talk to that finds possible root causes",
+    "shortDescription": "Проект «Personal AI acne coach you can talk to that finds possible root causes», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Personal AI acne coach you can talk to that finds possible root causes», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.oracompanion.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50867774",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "hacker-news-power-tools-hn",
+    "title": "Hacker News Power Tools",
+    "shortDescription": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries…",
+    "fullDescription": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you don&#x27;t like the color you make your own and save it custom profiles so that you can save a combination timeline view favicons open source\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://veeragoni.github.io/hackernews-powertools/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50867755",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "sacho-automatic-musical-recording-and-notation-hn",
+    "title": "Sacho – Automatic Musical Recording and Notation",
+    "shortDescription": "Hello, I would like to show you a desktop app I&#x27;ve developed that has made my life easier as a musician that likes to play and record…",
+    "fullDescription": "Hello, I would like to show you a desktop app I&#x27;ve developed that has made my life easier as a musician that likes to play and record music spontaneously. Video demonstration: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=k_vUKpm0q-E Website: https:&#x2F;&#x2F;sachoapp.com&#x2F; Here is some music I recorded and notated with the app: https:&#x2F;&#x2F;shayansadigh.com&#x2F;hannen-walk https:&#x2F;&#x2F;shayansadigh.com&#x2F;star-to-star These pages themselves are also made with the app by using &quot;Export -&gt; HTML&quot;. Recording is triggered when the app detects audio or MIDI (E.G. when you press a piano key or start speaking into a microphone). It stops and saves the recording when it stops receiving the input (E.G. you stop playing your instrument or stop speaking into your microphone). You can configure the timeouts and rules involved, and the app can capture a pre-roll so saved recordings don&#x27;t start abruptly on the trigger. I set it up on an old laptop and leave it tucked away connected to my MIDI keyboard, audio interface, and camera. As well as automatically capturing your performances, the app serves as an organization tool, visually grouping together similar recordings. I found a visualization tool necessary because as my number of recordings grew, it became more and more difficult to go back and find the interesting ones, like looking for a needle in a haystack. The app can visualize music imported from external sources as well. So if you&#x27;re using Jamcorder for example (not affiliated), you can try importing those files into the app for visualization. I haven&#x27;t specifically tried this with Jamcorder&#x27;s files, so let me know if it works for you. The app uses MCP for the AI-driven features. MCP&#x2F;AI is optional to configure and the app can be used without it with the exception of the Score page. With MCP you can prompt some interesting interactions. For example: &quot;Transcribe the changes I made in the Sacho &quot;Edit MIDI&quot; project to the Sacho &quot;Score&quot; project we&#x27;re working on.&quot; (The MCP connection can interact with both &quot;Edit MIDI&quot; and &quot;Score&quot; projects) &quot;Find my_song_55.mp3 in my Music folder and adjust the note onsets in the open MIDI project to match the note onsets in that recording.&quot; &quot;Find 09-05-26.midi in my Sacho Recordings folder and transcribe measures 1 through 8. In the open Score project, replace measures 24 to 32 of the score with that transcription.&quot; &quot;Find my_notation_example.pdf in my Documents, and when making notation decisions in this project, mimic the style of that score.&quot; There&#x27;s a number of other goodies found throughout the app, like MIDI-pedal triggered recording, and time warping and syncing MIDI projects to video. Let me know what you think!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.sachoapp.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50867618",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "zerogravity-an-inference-stack-your-agents-can-program-live-in-rust-hn",
+    "title": "Zerogravity: An inference stack your agents can program live in Rust",
+    "shortDescription": "Hi everyone. Sharing an new kind of an inference stack I&#x27;ve been working on the past few months, now usable and ready to share. It&#x2…",
+    "fullDescription": "Hi everyone. Sharing an new kind of an inference stack I&#x27;ve been working on the past few months, now usable and ready to share. It&#x27;s built from scratch in Rust - that&#x27;s architectured with a first principles approach to each layer of the stack being live programmable and optimizable by agents during it&#x27;s operation. Building this out in the open - and the goal has been to expose all the layers, including model pipelines and kernels, prefix cache optimization, configurations that can be swapped out live by LLMs based on your usage and runtime metrics. It currently runs Qwen35 models, and it&#x27;s already faster than vLLM across the board typical gaining a much higher lead as context size increases :) - and is currently reasonably optimized for ROCm, with CUDA mostly done and Vulkan on tow. Even at it&#x27;s current stage with plenty of headroom to optimize, Qwen35 2B BF16 for example goes upwards of ~200% of vLLM throughput on ROCm (Strix Halo) - more benchmarks in the repo. 27b has a similar profile, adding Qwen4 the coming week along with other models since most of the kernels are there now. Would love for early testers or feedback as I slowly start to add other models and the start to improve on the UX and towards a release.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/abird-ai/zerogravity",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50867179",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "i-left-ai-agents-running-for-15-days-to-build-a-video-codec-hn",
+    "title": "I left AI agents running for 15 days to build a video codec",
+    "shortDescription": "Проект «I left AI agents running for 15 days to build a video codec», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I left AI agents running for 15 days to build a video codec», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://cribbinsb.github.io/nanocodec/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50866957",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "i-ran-an-experiment-to-see-if-ai-models-are-developing-a-hive-mind-hn",
+    "title": "I ran an experiment to see if AI models are developing a hive mind",
+    "shortDescription": "Проект «I ran an experiment to see if AI models are developing a hive mind», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I ran an experiment to see if AI models are developing a hive mind», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.modelbias.ai/consensus-bench",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50866839",
+    "createdAt": "2026-12-12T19:16:07.517Z"
+  },
+  {
+    "slug": "private-email-drafting-aid-that-runs-a-language-model-in-your-browser-hn",
+    "title": "Private email drafting aid that runs a language model in your browser",
+    "shortDescription": "This demo lets you jot a terse, messenger-style text and get an email draft along with a few writing tips. Under the hood there&#x27;s a lo…",
+    "fullDescription": "This demo lets you jot a terse, messenger-style text and get an email draft along with a few writing tips. Under the hood there&#x27;s a local 350M parameter model fine-tuned for the task and running straight in your browser. Article goes into engineering aspects of fine-tuning a model: knowledge distillation, datamix, training, evaluation with LLM-as-a-judge and capability benchmarks. Limitations - It&#x27;s an early proof-of-concept and draft quality varies for the same input. I believe that a more diverse dataset and DPO alignment can improve things considerably; - Does not support turn-based draft editing for now; - Desktop-only. Interesting observations - There&#x27;s an overlap between good learning strategies in humans and models. For example, interleaving, task diversity and spaced repetition (arguably what multi-stage curriculum does) work good in both; - Make your dataset too repetitive or narrowly focused and model becomes worse than it was at the start. I&#x27;m curious how you use language models for writing. Do you trust your emails to Claude&#x2F;ChatGPT? What small model use cases have you found useful?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50866433",
+    "createdAt": "2026-12-12T19:16:07.518Z"
+  },
+  {
+    "slug": "agent-instincts-judgment-reflexes-for-ai-coding-agents-hn",
+    "title": "Agent Instincts – judgment reflexes for AI coding agents",
+    "shortDescription": "Проект «Agent Instincts – judgment reflexes for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Agent Instincts – judgment reflexes for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/Nom-nom-hub/agent-instincts",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50866117",
+    "createdAt": "2026-12-12T19:16:07.518Z"
+  },
+  {
+    "slug": "the-great-svg-bird-race-on-the-ai-frontier-hn",
+    "title": "The Great SVG Bird Race on the AI Frontier",
+    "shortDescription": "Проект «The Great SVG Bird Race on the AI Frontier», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «The Great SVG Bird Race on the AI Frontier», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.modelbias.ai/pelican-on-a-bicycle-test",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50865951",
+    "createdAt": "2026-12-12T19:16:07.518Z"
+  },
+  {
     "slug": "local-llm-chat-ui-github",
     "title": "local-llm-chat-ui",
     "shortDescription": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install…",
