@@ -1,5 +1,267 @@
 [
   {
+    "slug": "nostrface-github",
+    "title": "nostrface",
+    "shortDescription": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+    "fullDescription": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2\n\nАвтор: nostrface. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://nostrface.co",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "bep-52",
+      "bittorrent",
+      "censorship-resistant",
+      "datasets",
+      "decentralized",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1493645193",
+    "createdAt": "2026-12-13T23:59:37.636Z"
+  },
+  {
+    "slug": "superglass-2d3d-agent-friendly-diagramming-for-software-factories-hn",
+    "title": "Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+    "shortDescription": "Hi HN. I created the diagramming tool I wish I had. I&#x27;m sure you&#x27;ve heard this before. So here&#x27;s what I think sets it apart:…",
+    "fullDescription": "Hi HN. I created the diagramming tool I wish I had. I&#x27;m sure you&#x27;ve heard this before. So here&#x27;s what I think sets it apart: - It&#x27;s designed for agents to use with a CLI, MCP, and a skill. - It runs locally on your machine as a website. - It supports 2D and 3D layers, so you can draw architecture in layers and move shapes between them (think Blender for architecture). - It supports nested &quot;exploding&quot; diagrams. Each shape can contain a diagram you can dive into, and that diagram can contain more nested diagrams. This works in 2D and 3D. - It supports a lot of the concepts we see in architecture and AI work out of the box, including loop engineering, Open Factory Spec shapes, and agentic shapes and boxes. Loops are first-class citizens. - You can extend it with your own shapes and icon packs from GitHub. - The agent tab connects to an agent running on your machine, such as Claude Code. You can ask it to build or change a diagram, or to describe the architecture of a project in a folder on your computer or on the web. - Everything is available through the CLI, so you can run it in a CI pipeline if you want. - In &quot;movie&quot; mode, you can make a short movie from your diagram to share or present. - It exports to common formats such as PDF and PPTX. - It saves diagrams as simple JSON files. - You can visualize data flow at different points in a diagram. In the future, I want to use this to detect bottlenecks and simulate load. - You can already send test data to a live diagram over a WebSocket. So you could try sending JSON from a live system to turn the diagram into a live dashboard. - Fable and I are working on more. - And of course, it&#x27;s fully open source (MIT). It&#x27;s called superglass. Landing page: https:&#x2F;&#x2F;superglass.dev&#x2F; GitHub: https:&#x2F;&#x2F;github.com&#x2F;royosherove&#x2F;superglass\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://superglass.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50882732",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "ponter-the-all-hands-ai-assistant-macos-should-have-shipped-with-hn",
+    "title": "Ponter – the all-hands AI assistant macOS should have shipped with",
+    "shortDescription": "Проект «Ponter – the all-hands AI assistant macOS should have shipped with», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ponter – the all-hands AI assistant macOS should have shipped with», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tryponter.com",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50882383",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "a-live-miniature-of-jfk-airport-with-real-planes-hn",
+    "title": "A live miniature of JFK airport with real planes",
+    "shortDescription": "Проект «A live miniature of JFK airport with real planes», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A live miniature of JFK airport with real planes», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://orbitnight.com/airport/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50882239",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "cadarn-a-modern-alternative-to-meetup-hn",
+    "title": "Cadarn – A Modern Alternative to Meetup",
+    "shortDescription": "Greetings HN. Over the past few months, my wife &amp; I have been building Cadarn, an alternative to Meetup that aims to make building and…",
+    "fullDescription": "Greetings HN. Over the past few months, my wife &amp; I have been building Cadarn, an alternative to Meetup that aims to make building and managing communities easier and more affordable. Cadarn is now in public beta. I&#x27;d appreciate feedback, particularly from anyone who has organized Meetup groups or other platforms. There&#x27;s still some more to build, but it&#x27;s time to get it into people&#x27;s hands. Beyond traditional group and event management, I&#x27;ve worked on integrating organizer tools, AI-assisted community management with a bring-your-own-key (BYOK) option, and social features that facilitate connections without relying on an endless algorithmic feed. From a business perspective, participation will always be free, with revenue coming from affordable subscriptions that provide useful tools to organizers. Thanks!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cadarn.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50881400",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "seedfarer-trace-the-humble-chilis-rise-from-hispaniola-to-sichuan-hn",
+    "title": "Seedfarer – Trace the humble chili’s rise from Hispaniola to Sichuan",
+    "shortDescription": "Проект «Seedfarer – Trace the humble chili’s rise from Hispaniola to Sichuan», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Seedfarer – Trace the humble chili’s rise from Hispaniola to Sichuan», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50881026",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "shipsite-agentic-headless-web-hosting-hn",
+    "title": "ShipSite – agentic, headless web hosting",
+    "shortDescription": "ShipSite is a static web host built for agents as the primary user interface. What sets us apart from other web hosts (even ones like us) i…",
+    "fullDescription": "ShipSite is a static web host built for agents as the primary user interface. What sets us apart from other web hosts (even ones like us) is that we are really focused on being a one-stop shop for businesses getting online for the first time. So our users can purchase domains, host their content, and even get email inboxes through us. The original genesis of this project was to explore different payment modalities geared towards agentic flows. Originally it was like &quot;host internal prototypes for your business&quot; with pay-as-you-go pricing that you could enable through your Claude chat without having to schlep around access tokens from dashboards. I built it in February of 2026 and a lot of the early users started asking to bring their own domains. Once I hooked up the DNS API, people wanted to buy domains. So I pivoted a bit and now I&#x27;m targeting the whole end-to-end flow of getting a business website online with email capabilities. It&#x27;s essentially a Cloudflare wrapper and email inbox reseller, but my target market is people who are inside their Claude or Codex chats for the first time and want a &quot;do it for me&quot; link without having to go and configure those accounts. They have their agent build the site, talk to the ShipSite API, and then all they have to do is fill out a Stripe order form and they&#x27;re good to go. It&#x27;s been a fun journey dealing with spam and bad actors, but also seeing some of the really cool stuff my users are building from the perfect business case (local bakeries, etc.) to student projects (I&#x27;ve seen people organizing board game nights for their groups), and then even little browser games. It feels fun to be a part of the creative output of all these people who are newly joining us in creating software. I know there are a lot of deleterious effects of the rise of capable AI tools, but helping people ship stuff they&#x27;re passionate about has me feeling at least modestly optimistic about an expansive future where more people can participate in the act of makin&#x27; software\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://shipsite.sh/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50880598",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "mythra-ai-production-studio-hn",
+    "title": "Mythra – AI Production Studio",
+    "shortDescription": "Проект «Mythra – AI Production Studio», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Mythra – AI Production Studio», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Subsidy2032/Mythra",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879890",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "ai-orchestrator-hn",
+    "title": "AI-Orchestrator",
+    "shortDescription": "Проект «AI-Orchestrator», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI-Orchestrator», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/cilesizemre/ai-orchestrator",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879822",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "autonomous-ai-artist-with-gpt-astra-63-hn",
+    "title": "Autonomous AI Artist with GPT Astra 6.3",
+    "shortDescription": "Проект «Autonomous AI Artist with GPT Astra 6.3», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Autonomous AI Artist with GPT Astra 6.3», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://suave-art.com/live",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879261",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "spot-runtime-predict-interruption-probabilities-for-spot-instances-hn",
+    "title": "Spot runtime – Predict interruption probabilities for spot instances",
+    "shortDescription": "Hello HN! For now, spot runtime only supports Vast.ai instances. (but the idea is to expand to all cloud providers) I would love to hear yo…",
+    "fullDescription": "Hello HN! For now, spot runtime only supports Vast.ai instances. (but the idea is to expand to all cloud providers) I would love to hear your feedback, particularly from people who regularly use spot instances. Is there anything missing that would make this more useful to you?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://spotruntime.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879140",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "provost-open-source-it-service-desk-built-for-ai-agents-hn",
+    "title": "Provost – Open-source IT service desk built for AI agents",
+    "shortDescription": "Проект «Provost – Open-source IT service desk built for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Provost – Open-source IT service desk built for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/vizentro-labs/provost",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879120",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "pointy-point-at-anything-on-your-mac-and-ask-your-gpt-or-claude-hn",
+    "title": "Pointy – Point at anything on your Mac and ask your GPT or Claude",
+    "shortDescription": "Pointy is a Mac app that let&#x27;s use your own AI right on your screen, without need to open chat application for it. Just point at ANYTH…",
+    "fullDescription": "Pointy is a Mac app that let&#x27;s use your own AI right on your screen, without need to open chat application for it. Just point at ANYTHING on your screen - ask what you want be it question or writing. I&#x27;ve noticed that in my every day workflow as a founder, whenever i have some kind of a question, most of the time i just copy information from my screen to GPT&#x2F;Claude&#x2F;Google&#x2F;Gemini (either via screenshot, or copy&#x2F;paste). Hundreds of times a day i have to do this and switch context and get slower. Because of this - most of the times i just ignore this category of questions. I got fed up with it, wanted a simpler workflow and thus built Pointy. It uses your own claude or GPT subscription. It never gets in the way, pointy appears only when holding the shortcut and you can use it for any kind of content: questions about texts&#x2F;images,videos, text summarize,s web search of some facts, writing of replies, etc. It&#x27;s paid and closed source. 7 day free trial(no card needed). It&#x27;s early and some things will break for sure, but my main goal is to listen to your honest feedback and questions. Happy to answer any questions&#x2F;comments.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://trypointy.online",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50879007",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "open-source-cad-for-ai-agents-generates-assembly-instruction-videos-hn",
+    "title": "Open-source CAD for AI agents, generates assembly instruction videos",
+    "shortDescription": "Hi HN, I&#x27;ve been working on open-source CAD for a few years (oh boy is this a rabbit hole), but what happened in the last two months i…",
+    "fullDescription": "Hi HN, I&#x27;ve been working on open-source CAD for a few years (oh boy is this a rabbit hole), but what happened in the last two months is absolutely insane. Workpiece is my latest attempt: a parametric CAD with its own kernel, mostly AI-driven with a hand-crafted core architecture, and part of a larger movement in the open-source community. It&#x27;s not perfect yet. Agents still struggle with drawings, and I haven&#x27;t actually built the assemblies. What I think is worth noting is this &quot;creative explosion&quot; of open-source software right now. In some areas it takes us weeks to catch up with commercial software that was built over decades. In a few I think we are even ahead, like generating assembly instructions and videos straight from the model. And it&#x27;s definitely enough to be useful. Three machines designed by agents in one evening: https:&#x2F;&#x2F;workpiece.dev&#x2F;blog&#x2F;three-machines-in-an-evening\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50878382",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "ai-character-swap-hn",
+    "title": "AI Character Swap",
+    "shortDescription": "Проект «AI Character Swap», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Character Swap», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://aicharacterswap.org",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50877887",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
+    "slug": "900-year-old-architecture-manual-turned-into-a-3d-parametric-builder-hn",
+    "title": "900-year-old Architecture manual turned into a 3D parametric builder",
+    "shortDescription": "https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=iw6Q0Ra13Q8 I&#x27;ve always been fascinated by traditional Chinese architecture. It looks i…",
+    "fullDescription": "https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=iw6Q0Ra13Q8 I&#x27;ve always been fascinated by traditional Chinese architecture. It looks incredibly intricate, but underneath all that complexity is something surprisingly similar to LEGO. Buildings are assembled from a collection of standardized parts, each with its own shape, proportions and rules for how it fits together with other parts. In 1103 AD, a Chinese architectural manual called Yingzao Fashi (營造法式), written by Li Jie, was published. It documented these building blocks, their specifications and how to assemble them into entire buildings. For years, I&#x27;ve wanted to digitize this book and eventually build a little parametric building game inspired by Townscaper and Tiny Glade, but for traditional Chinese architecture. The problem is that understanding a 900-year-old technical manual is quite a challenge. It&#x27;s written in Classical Chinese, many descriptions are difficult to visualize, and modern interpretations, diagrams and research are scattered all over the internet. Ever since AI started getting good at 3D, I&#x27;ve been dreaming about using it to finally tackle this project. I made my first attempt back in September with the first version of Astra. I didn&#x27;t get very far. The 3D models it generated were often geometrically incorrect, and explaining what was wrong with a complicated wooden joint using words alone was very difficult. At some point, I felt like I would have to draw all the diagrams myself. Last night, I decided to give it another shot with Astra 6.3. And honestly, I was blown away. It got my little traditional Chinese architecture playground. working in a few shots. You can: Design your own building by changing its footprint, floors, roof, columns, materials and more. Pull the entire building apart and see how the pieces fit together. Cut through the building to explore its internal structure. Inspect the complicated dougong (斗栱) bracket assemblies. Browse a bill of materials and inspect individual components and their dimensions. Watch the building come together step by step. You can also export a PDF assembly manual for your own building, as if it were an actual LEGO set. I also put together a Timber Atlas, an interactive encyclopedia of traditional Chinese architectural components, with 3D models, dimensions, OpenSCAD source code and references to the original text. There are almost certainly still historical inaccuracies and modeling mistakes and I would love to hear from anyone who knows more about the subject.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://shi-yan.github.io/yingzaofashi/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50877427",
+    "createdAt": "2026-12-13T23:59:37.597Z"
+  },
+  {
     "slug": "rip-gpt-63-astra-github",
     "title": "rip-gpt-6.3-astra",
     "shortDescription": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
