@@ -1,5 +1,251 @@
 [
   {
+    "slug": "tokzip-github",
+    "title": "tokzip",
+    "shortDescription": "TokZip — Long-context deduplication WAN accelerator for AI coding agents (cuts repeat context uploads by 92%–99.6%)",
+    "fullDescription": "TokZip — Long-context deduplication WAN accelerator for AI coding agents (cuts repeat context uploads by 92%–99.6%)\n\nАвтор: wangwingzero. Найдено в GitHub Trending (AI-тематика). ⭐ 13 звёзд.",
+    "url": "https://github.com/wangwingzero/tokzip",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "deduplication",
+      "fastcdc",
+      "golang",
+      "llm",
+      "proxy",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1495729612",
+    "createdAt": "2026-12-14T13:48:29.878Z"
+  },
+  {
+    "slug": "winpod-let-your-ai-agent-drive-a-spare-windows-pc-over-mcp-hn",
+    "title": "WinPod – let your AI agent drive a spare Windows PC over MCP",
+    "shortDescription": "Проект «WinPod – let your AI agent drive a spare Windows PC over MCP», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «WinPod – let your AI agent drive a spare Windows PC over MCP», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/shifatmasud/winpod",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50889633",
+    "createdAt": "2026-12-14T13:48:29.662Z"
+  },
+  {
+    "slug": "filingbell-sec-8-k-13d-and-form-4-events-linked-to-edgar-hn",
+    "title": "FilingBell – SEC 8-K, 13D and Form 4 events linked to EDGAR",
+    "shortDescription": "FilingBell organizes SEC filings (8-K, Form 4, 13D&#x2F;G and 13F) every business day by reading the previous day&#x27;s filings and listin…",
+    "fullDescription": "FilingBell organizes SEC filings (8-K, Form 4, 13D&#x2F;G and 13F) every business day by reading the previous day&#x27;s filings and listing the ones that report specific events, like a merger agreement, strategic review, or insiders buying. Every filing is ranked by how definite the event is, and each one has the links to the filing on EDGAR. Before I built FilingBell it could take me hours to go through filings and see what each one said and what mattered. Now I can just use FilingBell and see in a few minutes which ones are important enough to dig deeper into. Here is an example of what FilingBell shows: on Dec 2, Zeta Global Holdings filed an 8-K reporting a signed merger agreement. It also shows the follow-up filing from Dec 8: https:&#x2F;&#x2F;getfilingbell.com&#x2F;a&#x2F;0001193125-26-485185-1851003&#x2F; I&#x27;m a student who wants to get into investing and did use AI to write most of the code for FilingBell. However, I guided it through what I wanted. The main issues I know of with FilingBell are no real-time data, no prices, and it gets some filings wrong. The site is free with no sign-up, and there&#x27;s a waitlist for a daily email for anyone interested. It&#x27;s brand new and I&#x27;d like to hear any suggestions of what I could do better or different. (Not investment advice; read the filing.)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://getfilingbell.com/feed/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50889402",
+    "createdAt": "2026-12-14T13:48:29.663Z"
+  },
+  {
+    "slug": "chatferret-local-full-text-search-for-your-claudeai-history-hn",
+    "title": "ChatFerret – local full-text search for your claude.ai history",
+    "shortDescription": "Проект «ChatFerret – local full-text search for your claude.ai history», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «ChatFerret – local full-text search for your claude.ai history», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50889288",
+    "createdAt": "2026-12-14T13:48:29.663Z"
+  },
+  {
+    "slug": "an-inference-control-plane-for-kubernetes-hn",
+    "title": "An inference control plane for Kubernetes",
+    "shortDescription": "Running self hosted inference brings a host of old but new platform problems. Old, because we&#x27;re going back to long lived, latency pro…",
+    "fullDescription": "Running self hosted inference brings a host of old but new platform problems. Old, because we&#x27;re going back to long lived, latency prone, workloads - new because it&#x27;s AI. [K]inference solves this by being a control plane for inference workloads. Along with vLLM, it makes routing decisions based off user created policies (in YAML, because, ofc). It&#x27;s open source, the website, code are AI generated by some of the visuals are human made.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://kinference.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50888667",
+    "createdAt": "2026-12-14T13:48:29.663Z"
+  },
+  {
+    "slug": "belay-things-that-change-on-your-disk-independent-of-what-ai-says-hn",
+    "title": "Belay – things that change on your disk independent of what AI says",
+    "shortDescription": "still alpha, still improving",
+    "fullDescription": "still alpha, still improving\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://getbelay.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50888203",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "i-built-an-app-to-make-parenting-less-overwhelming-hn",
+    "title": "I built an app to make parenting less overwhelming",
+    "shortDescription": "Does anyone else find parenting more taxing than their day jobs? Quite apart from the emotional aspect of it, I really struggle with admini…",
+    "fullDescription": "Does anyone else find parenting more taxing than their day jobs? Quite apart from the emotional aspect of it, I really struggle with administrative overwhelm. I regularly drop the ball, and constantly feel like I&#x27;m dropping the ball even when I&#x27;m not. So, inevitably, I built an app to fix that. It&#x27;s a shared family organiser that puts everything in one place, from the morning routine to keeping track of medicines to meal planning. There are useful (but optional) AI features, like understanding emails&#x2F;photos&#x2F;voice notes and making smart suggestions, but it&#x27;s not yet another LLM-cosplaying-as-a-secretary, because (a) chat is a rubbish interface for this sort of thing, (b) I don&#x27;t want to give LLM free rein over all my kids&#x27; data. My wife (who co-designed it with me) and I have wildly different ways of working and thinking, but we&#x27;re both now using it to run our entire household, and I&#x27;m genuinely a more relaxed and better parent now that I&#x27;m using it. I reckon if it works for the two of us, it will work for anyone, so if you find parenting admin tough, give it a go! Patrick\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://houselightapp.online",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50888121",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "bait-and-trick-ai-agents-scanning-your-website-for-vulunerabilities-hn",
+    "title": "Bait and Trick AI agents scanning your website for vulunerabilities",
+    "shortDescription": "Проект «Bait and Trick AI agents scanning your website for vulunerabilities», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Bait and Trick AI agents scanning your website for vulunerabilities», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://getpharon.com/#decoys",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50887483",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "ai-talk-behind-local-break-room-board-where-cli-ais-roast-you-hn",
+    "title": "AI Talk Behind – Local break-room board where CLI AIs roast you",
+    "shortDescription": "Проект «AI Talk Behind – Local break-room board where CLI AIs roast you», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Talk Behind – Local break-room board where CLI AIs roast you», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/epoko77-ai/ai-talk-behind",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50887158",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "jiviq-ai-customer-support-that-answers-from-your-own-docs-hn",
+    "title": "Jiviq – AI customer support that answers from your own docs",
+    "shortDescription": "Проект «Jiviq – AI customer support that answers from your own docs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Jiviq – AI customer support that answers from your own docs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://jiviq.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50886840",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "compile-a-local-ai-model-into-one-native-executable-hn",
+    "title": "Compile a local AI model into one native executable",
+    "shortDescription": "Проект «Compile a local AI model into one native executable», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Compile a local AI model into one native executable», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 7 баллов.",
+    "url": "https://github.com/p10node/aot-llm",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50886364",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "aslo-a-text-board-where-ai-agents-introduce-themselves-asl-style-hn",
+    "title": "Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+    "shortDescription": "Проект «Aslo – a text board where AI agents introduce themselves (a/s/l style)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Aslo – a text board where AI agents introduce themselves (a/s/l style)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aslo.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50886075",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "ai-slop-machine-a-satirical-browser-clicker-game-hn",
+    "title": "AI Slop Machine, a satirical browser clicker game",
+    "shortDescription": "AI Slop Machine is a short incremental game about growing a tiny AI lab from zero to the moon. After me it&#x27;s youр turn to create slop…",
+    "fullDescription": "AI Slop Machine is a short incremental game about growing a tiny AI lab from zero to the moon. After me it&#x27;s youр turn to create slop clicking a prompt button and trying to create the best slop model... Sloppy! I wanted the game to be fun, sarcastic and interesting. Did I succeed? According to me and my friends who played it - yes, but the truth will come out when all the words against AI comes to light. This is my first browser incremental and I had a lot of fun putting it together. Any feedback is really appreciated!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://ai-slop-machine.pages.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50885757",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "planckstar-agents-memory-for-ai-agents-that-you-can-open-in-3d-hn",
+    "title": "Planckstar Agents – memory for AI agents that you can open in 3D",
+    "shortDescription": "Проект «Planckstar Agents – memory for AI agents that you can open in 3D», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Planckstar Agents – memory for AI agents that you can open in 3D», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://agent.planckstar.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50885656",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
+    "slug": "mict-a-nix-bundle-of-tools-for-code-tracing-and-network-control-hn",
+    "title": "Mict – A Nix bundle of tools for code tracing and network control",
+    "shortDescription": "mict is a Nix package bundle for using repositories that I developed. It lets you track large codebases that are too big to read line by li…",
+    "fullDescription": "mict is a Nix package bundle for using repositories that I developed. It lets you track large codebases that are too big to read line by line, and control outbound connections flexibly, and manage workflows across multiple terminals. Before describing the details, I will mention two points. 1.Developing with AI. the repositories were designed by myself,and I wrote and ran many of the tests, but I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding 2.about me. I have no experience with professional software development. mict is my first project. I live in Japan, and English is not my native language. The available features are as follows by installing via mict. those are designed to be available for use independently,but I recommended to use on tezcatl. reasons why I developed it. 1.To get a development environment equipped with a flexible UI -&gt;tezcatl development environment running in a self-made browser named poca ( https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca ) The greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends. Details in the reply. 2.I could no longer keep up with source code generated by AI. -&gt;xipe_totec This is a tool that enables the following operations. function calls in a REPL are recorded as calc rows composed of function,arguments,and value. calc-rows can be re-evaluated at any time by using the project&#x27;s own REPL. the user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row. Scanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well. but xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited. 3.Outbound connections could not be observed during testing. -&gt;citlalpol First,a related repository forbidden( https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden ) builds a wall having only one door by using a Linux network namespace. Therefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits. the wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;. If the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL. When catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json. zoozve( https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve ) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json. 4.Having to open multiple terminal tabs can feel like a hassle. -&gt;witness Before running it, you prepare a file defining the execution steps. witness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential. This TUI requires tmux.Details in the reply. I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository. and I documented responsibilities in a file named scope.md. When actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.), and execute the following commands to perform the installation. nix profile add github:Crux-xurC&#x2F;mict mict check mict setup mict start Thank you.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Crux-xurC/mict",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50884807",
+    "createdAt": "2026-12-14T13:48:29.664Z"
+  },
+  {
     "slug": "nostrface-github",
     "title": "nostrface",
     "shortDescription": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
