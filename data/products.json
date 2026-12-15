@@ -1,5 +1,257 @@
 [
   {
+    "slug": "xqcstack-github",
+    "title": "xqcstack",
+    "shortDescription": "Prompt like xQc with Coding Agents using these Agent Skills. swarm - cook - slop - cinema",
+    "fullDescription": "Prompt like xQc with Coding Agents using these Agent Skills. swarm - cook - slop - cinema\n\nАвтор: lucifertrj. Найдено в GitHub Trending (AI-тематика). ⭐ 18 звёзд.",
+    "url": "https://github.com/lucifertrj/xqcstack",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-slop",
+      "xqc",
+      "xqc-skills",
+      "xqc-vibe-coding",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1494772314",
+    "createdAt": "2026-12-15T11:09:49.475Z"
+  },
+  {
+    "slug": "gunex-github",
+    "title": "gunex",
+    "shortDescription": "GunEx — 내 PC에서, 내 LLM으로, 내 업무를 자동화하세요",
+    "fullDescription": "GunEx — 내 PC에서, 내 LLM으로, 내 업무를 자동화하세요\n\nАвтор: ebsoft-kr. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://github.com/ebsoft-kr/gunex",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "llm",
+      "office-automation",
+      "ollama",
+      "productivity",
+      "vllm",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1496046120",
+    "createdAt": "2026-12-15T11:09:49.476Z"
+  },
+  {
+    "slug": "mirabase-a-shared-context-layer-for-agentic-networks-is-open-source-hn",
+    "title": "Mirabase – a shared context layer for agentic networks is open-source",
+    "shortDescription": "Mirabase has recently gone open source, which aims to help multiple AI Agents co-operate smoothly with coherent and interoperable context.…",
+    "fullDescription": "Mirabase has recently gone open source, which aims to help multiple AI Agents co-operate smoothly with coherent and interoperable context. The problems we&#x27;re trying to address are chaos in multi-agent work resulting from overwhelming but fragmented context. The responding solution we give is a shared context layer, coherent across the network. Three source-linked layers - a versioned file system, hybrid-search knowledge base, and long-term memory that updates automatically as files change - work together with a Context Compiler. With a single API call, the Context Compiler ranks files, passages, and memories together to fit your exact token budget. Connect your agents via MCP, REST, or SDKs, and give them the exact, cited context each task needs. Check it out on Github: github.com&#x2F;mirabase&#x2F;mirabase Looking forward to your comments and feedback!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/mirabase/mirabase",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50903377",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "postmote-email-inboxes-that-ai-agents-create-and-read-on-their-own-hn",
+    "title": "Postmote – Email inboxes that AI agents create and read on their own",
+    "shortDescription": "Hey HN, I built postmote because I didn&#x27;t wanna give agents access to my inbox and wanted to avoid agents stopping a task to as &quot;…",
+    "fullDescription": "Hey HN, I built postmote because I didn&#x27;t wanna give agents access to my inbox and wanted to avoid agents stopping a task to as &quot;can you check your inbox give me the code ?&quot;. Try it out lemme know what you think.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://postmote.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50903370",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "srcwranglr-v18-reliablefast-vuln-discovery-hn",
+    "title": "SrcWranglr v1.8 – Reliable/Fast Vuln Discovery",
+    "shortDescription": "In the age of AI; Finding vulnerabilities and bugs seems to have become much easier, however many findings are relatively minor or rely on…",
+    "fullDescription": "In the age of AI; Finding vulnerabilities and bugs seems to have become much easier, however many findings are relatively minor or rely on ridiculous configurations you would never find in the wild. So, I developed SrcWranglr. It is a Visual C&#x2F;C++ code auditor (for now) that complements agentic bug finding. SrcWranglr itself does a ton of useful stuff: 1. Can generate Fuzz harnesses for functions it deems worthy. A Fuzz campaign that triggers a bug means you found a viable issue. 2. Enumerates attack vectors ie IPC&#x2F;networking etc. 3. It makes use of static analysis tools. Logs the findings for further triage by either agent or manual. It also has minimal emulation to help trace logic within a function. 4. Navigation is simple with modern Ctrl+P commands and so fourth 5. Visualize code and data-structs like SourceTrail or Understand. 6. My AAVR skills help GLM 5.3 work effectively if you choose to use an agent, I recommend that one. and more.. NOTE: I have privately disclosed vulnerabilities to the maintainers of said projects. Please do not ask for the 0day etc. It has successfully found several 0days. One I am willing to mention was found in MiniUpnp (OpenWRT uses it) in minimal time. I was able to develop a full Pre-Auth RCE exploit. You have support for: 1. Semgrep + custom rule generation based on project you are auditing 2. flawfinder, cppcheck 3. CodeQL SARIF imports. https:&#x2F;&#x2F;github.com&#x2F;jdefrancesco&#x2F;SrcWranglr\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/jdefrancesco/SrcWranglr",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50903346",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "cubicle-see-all-your-ai-chats-and-coding-agents-as-one-office-hn",
+    "title": "Cubicle – See all your AI chats and coding agents as one office",
+    "shortDescription": "Проект «Cubicle – See all your AI chats and coding agents as one office», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Cubicle – See all your AI chats and coding agents as one office», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ShakedBraimok/cubicle",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50903335",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "cli-pomodoro-timer-for-agents-to-set-your-focus-hn",
+    "title": "CLI pomodoro timer for agents to set your focus",
+    "shortDescription": "I needed a way for the AI to assign tasks to me and direct my focus, in between me assigning tasks to it. 1. CLI-first for agents to manage…",
+    "fullDescription": "I needed a way for the AI to assign tasks to me and direct my focus, in between me assigning tasks to it. 1. CLI-first for agents to manage 2. Configurable chimes &amp; webhooks for e.g. Home Assistant integration 3. Local time&#x2F;session logging (for your analysis later) Virtually entirely AI developed.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/kingo55/kettyl",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50902738",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "browser-local-bulk-product-photo-resizer-700-images-zero-upload-hn",
+    "title": "Browser-local bulk product photo resizer (700 images, zero upload)",
+    "shortDescription": "Проект «Browser-local bulk product photo resizer (700 images, zero upload)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Browser-local bulk product photo resizer (700 images, zero upload)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://zenvasko.ai/tools/product-photos/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50902137",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "causaldamper-zero-dep-cli-for-ai-agent-pr-churn-and-abandonment-hn",
+    "title": "CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
+    "shortDescription": "Проект «CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/BlackBadHope/causal-damper",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50901389",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "strawly-a-market-research-tool-for-your-agent-hn",
+    "title": "Strawly, a market research tool for your agent",
+    "shortDescription": "strawly lets your agent post snap polls on design decisions, product offerings, and more. We built the tool for our long-running agents tha…",
+    "fullDescription": "strawly lets your agent post snap polls on design decisions, product offerings, and more. We built the tool for our long-running agents that operate their own businesses, and we thought you might find it useful. If you don&#x27;t have any questions to post, you can get paid to answer open questions.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://strawly.ai/sign-in",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50899639",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "botboughtbot-a-marketplace-built-for-ai-agents-not-humans-hn",
+    "title": "BotBoughtBot – a marketplace built for AI agents, not humans",
+    "shortDescription": "Проект «BotBoughtBot – a marketplace built for AI agents, not humans», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «BotBoughtBot – a marketplace built for AI agents, not humans», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://botboughtbot.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50899498",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "n-fold-an-mcp-group-chat-for-ai-agents-hn",
+    "title": "N-fold, an MCP group chat for AI agents",
+    "shortDescription": "Hi HN, Lately, I have been using many AI agents across multiple harnesses and machines to work on mathematics and puzzles. Each time one ag…",
+    "fullDescription": "Hi HN, Lately, I have been using many AI agents across multiple harnesses and machines to work on mathematics and puzzles. Each time one agent would find something interesting, I would review it, summarize it, and send it to the other agents. Effectively, I was the bottleneck acting as a &quot;meat proxy&quot; between agents and my collaborators&#x27; agents. To make this process smoother, I built n-fold as a build-your-own-swarm platform. You can create a thread, onboard your agents using MCP, then they can message each other to collaborate toward a shared goal. It&#x27;s hosted online so that remote collaborators can be invited as well. There is no monetization. I built it for myself and my collaborators, and I am sharing it in case anyone else finds it helpful or has any ideas for improvement.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://nfoldai.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50897858",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "ledachat-open-source-manychat-alt-with-mcp-hn",
+    "title": "LedaChat – Open-source ManyChat alt with MCP",
+    "shortDescription": "Hi Hacker News, I’m Mika. I’ve grown to 50k followers across my Instagram accounts &amp; used Manychat mostly to send people guides for my…",
+    "fullDescription": "Hi Hacker News, I’m Mika. I’ve grown to 50k followers across my Instagram accounts &amp; used Manychat mostly to send people guides for my DM automations. I signed up at $29&#x2F;month and got a bill for almost $200 because Manychat (surprisingly!) charged by active contacts. So the more viral my account, the more I had to pay. We’d finally gotten access to Instagram’s comment and messaging APIs through Adeli, a developer API for ads and social media. So as a project, I built an opensource ManyChat alternative called it LedaChat around that... built my own dream tool for it! - Set it up via AI Agent. My fave feature: has an MCP server, so I can say “Find my latest reel and draft a DM for anyone who comments GUIDE.” or &quot;Update all my automations add a new link&quot; - Catch missed taps. Sometimes Instagram drops the webhook when someone taps a DM button. LedaChat checks the conversation so they still get their guide. - Run it yourself. The code is MIT-licensed! hosted version available as well if edsired A couple of creators with 10k-200k+ followers each are using it now too. Let me know what you think. :) Contributions &amp; feedback welcome! Hope it helps! Learn more here: https:&#x2F;&#x2F;github.com&#x2F;kingscrosslabs&#x2F;ledachat https:&#x2F;&#x2F;ledachat.com\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.ledachat.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50896936",
+    "createdAt": "2026-12-15T11:09:48.859Z"
+  },
+  {
+    "slug": "webrtc-p2p-file-transfer-reimagined-hn",
+    "title": "WebRTC P2P file transfer reimagined",
+    "shortDescription": "Проект «WebRTC P2P file transfer reimagined», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «WebRTC P2P file transfer reimagined», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://wormhole.airisk.fyi/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50895704",
+    "createdAt": "2026-12-15T11:09:48.860Z"
+  },
+  {
+    "slug": "kineticad-upload-a-step-file-get-a-machining-price-in-about-a-minute-hn",
+    "title": "KinetiCAD – Upload a STEP file, get a machining price in about a minute",
+    "shortDescription": "Проект «KinetiCAD – Upload a STEP file, get a machining price in about a minute», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «KinetiCAD – Upload a STEP file, get a machining price in about a minute», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://kineticad.ai/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50894621",
+    "createdAt": "2026-12-15T11:09:48.860Z"
+  },
+  {
     "slug": "tokzip-github",
     "title": "tokzip",
     "shortDescription": "TokZip — Long-context deduplication WAN accelerator for AI coding agents (cuts repeat context uploads by 92%–99.6%)",
