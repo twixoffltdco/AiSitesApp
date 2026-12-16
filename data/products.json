@@ -1,5 +1,251 @@
 [
   {
+    "slug": "gemini-canvas-proxy-github",
+    "title": "Gemini-Canvas-Proxy",
+    "shortDescription": "Free unlimited Gemini API for any OpenAI-compatible app",
+    "fullDescription": "Free unlimited Gemini API for any OpenAI-compatible app\n\nАвтор: caralhoa5de5-blip. Найдено в GitHub Trending (AI-тематика). ⭐ 13 звёзд.",
+    "url": "https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "api-proxy",
+      "chrome-extension",
+      "docker",
+      "free-ai",
+      "gemini",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1497797499",
+    "createdAt": "2026-12-16T05:08:48.410Z"
+  },
+  {
+    "slug": "i-vibesweighted-an-ai-with-gpt-63-astra-hn",
+    "title": "I vibesweighted an AI with GPT-6.3 Astra",
+    "shortDescription": "Rather than train an AI in the conventional way, I had Astra manually modify the model&#x27;s weights, run the model, and then use the scor…",
+    "fullDescription": "Rather than train an AI in the conventional way, I had Astra manually modify the model&#x27;s weights, run the model, and then use the score of the model to readjust the weights. Basically, training via mechanistic interpretability instead of gradient descent. At the high reasoning level, Astra actually outperformed a model with the exact same architecture that was trained with Deep-Q Learning, despite only running the model a few times. Has anybody else tried vibesweighting before?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/MatteoRaso/Vibesweighting/tree/master",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50914565",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "voxima-offline-proximity-voice-chat-with-ai-agents-ios-hn",
+    "title": "Voxima- offline proximity voice chat, with AI agents (iOS)",
+    "shortDescription": "I built IRL proximity chat, that makes connections happen for you while you&#x27;re hanging out! Works entirely offline, for free, using ul…",
+    "fullDescription": "I built IRL proximity chat, that makes connections happen for you while you&#x27;re hanging out! Works entirely offline, for free, using ultra-wideband and BLE. Enter some details in your profile, and the local model will find your matches. Use your own agent API if you&#x27;d like as well (online of course).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://apps.apple.com/us/app/voxima/id6831063666",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50910989",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "momentum-a-training-app-run-by-a-team-of-five-ai-coaches-mit-hn",
+    "title": "Momentum – a training app run by a team of five AI coaches (MIT)",
+    "shortDescription": "Проект «Momentum – a training app run by a team of five AI coaches (MIT)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Momentum – a training app run by a team of five AI coaches (MIT)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/health_and_fitness/momentum",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50910607",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "terno-a-local-email-client-for-mac-windows-and-linux-hn",
+    "title": "Terno – a local email client for Mac, Windows and Linux",
+    "shortDescription": "I have 15 email accounts 14 Gmail and 1 IMAP, I&#x27;ve been just using whatever, lately apple mail because it was just simple, I usually g…",
+    "fullDescription": "I have 15 email accounts 14 Gmail and 1 IMAP, I&#x27;ve been just using whatever, lately apple mail because it was just simple, I usually get around 90 emails each day, and each day I have to go thru them to find out that only one actually requires my attention at all, so in October I started building my own, and I&#x27;ve used it for all my mail since about 1 month ago. Terno is a (free)desktop email client for macOS, Windows and Linux. It works with Gmail and Google Workspace, it has the CASA security assesment required by Google, Outlook and Microsoft 365, icloud and any IMAP server. There&#x27;s no Terno server in between holding your mail or your logins, all mail and the search index live in SQLite on your machine. The free version has no AI in it, and is a full email client you can replace your existing one with right away at no cost. Search was the first thing I wanted to get right. It searches every account and every folder, archive and trash included, and it works offline, fast as fuck. I have perf tests at 50k that I run before shipping, so it doesn&#x27;t slowly get worse. It&#x27;s Electron, I know it&#x27;s not &quot;ideal&quot; but I wanted a web version and this was the most direct path there, I could always rewrite to rust later. There&#x27;s a local MCP server, so Claude Code, Codex or Cursor can read your mail. It&#x27;s read only unless you allow more. I use the gpt Dot, and i tell it to use this mcp for checking email always, because by default you can only plug one email account to your chatgpt account thru the gmail connector. You can access really rad AI features thru our subscription. The main feature is a view called What matters, and this is what I use daily, I almost don&#x27;t even look at the inbox anymore, It reads new mail and keeps a list of only the things that need you, one line each, with a date, from the 90 emails I had to check up before, now I just look at the 3 that actually need me, and you can customize what goes in here as well. If you write &quot;I&#x27;ll send it Tuesday&quot; in a reply, that becomes an item for Tuesday. It costs $11.99 a month because it runs on Claude and OpenAI models. Other AI features: - Draft with your style, you can tell it things like &#x27;respond with what we say last week to Thomas but add a better justification&#x27; and it will do it really good, it uses opus&#x2F;sonnet for drafting. - Ask your mail, this one saves me a lot of time as well, i can just tell things like &#x27;find X person and draft a message with Y&#x27;, or &#x27;look all tracking numbers for last week purchases and give them to me&#x27; - AI summaries - Ready replies on personal email - Tracking of follow-ups You can also use your own API key or a local model and not pay. I tried Apple&#x27;s on-device model(Apple Intelligence) first because I wanted this to be free and local, in my tests about half of its summaries had something wrong in them, and What matters didn&#x27;t fit in its 4k context, so I dropped it, in summary, it&#x27;s a terrible model. I built it using a lot of Claude+Astra, and later Neon, I spent a lot of time making sure the look and feel are very good, I also added 22 palettes to it because I like to change them around every day. You can check all of it in the github repo(below) The code is on GitHub under the BSL, so it&#x27;s source available, not open source: https:&#x2F;&#x2F;github.com&#x2F;luisiacc&#x2F;terno . Every connection the app makes is listed at https:&#x2F;&#x2F;terno.app&#x2F;privacy&#x2F;#connections . You can download it at terno.app, no account needed. There&#x27;s no phone app yet but there will be an iPhone app soon in the coming weeks, I&#x27;m using it in TestFlight, if you want to try it out you can email me at luis@terno.app, or dm me in twitter @luisiacctrue I&#x27;d like feedback on how it looks and if you find it good for daily use. If anything feels slow, tell me where and I&#x27;ll treat it as a bug. This is what I use every day now, so it won&#x27;t go anywhere.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://terno.app/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50910180",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "hubnx-video-free-open-source-editor-for-talking-videos-with-local-ai-hn",
+    "title": "Hubnx Video – Free, open-source editor for talking videos with local AI",
+    "shortDescription": "Проект «Hubnx Video – Free, open-source editor for talking videos with local AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Hubnx Video – Free, open-source editor for talking videos with local AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/hubnx/video",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50909662",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "isolyn-a-policy-driven-execution-engine-for-wasmtime-and-gvisor-hn",
+    "title": "Isolyn a policy-driven execution engine for Wasmtime and gVisor",
+    "shortDescription": "Isolyn is an open-source execution engine, that provides single platform for executing WebAssembly and isolated linux workloads. The projec…",
+    "fullDescription": "Isolyn is an open-source execution engine, that provides single platform for executing WebAssembly and isolated linux workloads. The project focuses on a core architectural challenge: abstracting various execution runtimes while preserving their distinct security boundaries and isolation capabilities. Isolyn currently supports Wasmtime and gVisor, featuring policy-driven runtime selection, resource limits, cancellation, output constraints, and execution lifecycle management. Rather than silently reverting to weaker isolation, Isolyn rejects any execution that fails to meet the requested requirements. Potential applications include AI agent infrastructure, plugin systems, workflow automation, and ephemeral backend workloads. The project offers a Rust library, a CLI tool, and a local HTTP API, complemented by reproducible performance benchmarks and comparisons to direct runtime execution. Isolyn is currently in version 0.1.0 and is licensed under Apache 2.0. It was developed under my technical direction with significant AI assistance. Please note that the project is experimental and has not yet undergone an independent security audit. I am particularly interested in receiving technical feedback regarding the architecture, runtime abstraction, isolation model, and potential use cases. Website: https:&#x2F;&#x2F;isolyn.dev GitHub: https:&#x2F;&#x2F;github.com&#x2F;aamirabid-org&#x2F;isolyn\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/aamirabid-org/isolyn",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50909334",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "still-human-a-one-minute-game-about-judging-what-ai-agents-ship-hn",
+    "title": "Still Human? A one-minute game about judging what AI agents ship",
+    "shortDescription": "Проект «Still Human? A one-minute game about judging what AI agents ship», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Still Human? A one-minute game about judging what AI agents ship», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://lazybuild.xyz/human",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50908827",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "purr-review-tool-for-ai-generated-code-hn",
+    "title": "Purr – review tool for AI generated code",
+    "shortDescription": "Проект «Purr – review tool for AI generated code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Purr – review tool for AI generated code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/tautvilas/purr",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50908330",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "entrpy-social-memory-for-ai-hn",
+    "title": "Entrpy – Social Memory for AI",
+    "shortDescription": "Hey HN, I&#x27;ve been building Entrpy, a platform for storing, sharing and discovering AI memories. You can connect ChatGPT and Claude via…",
+    "fullDescription": "Hey HN, I&#x27;ve been building Entrpy, a platform for storing, sharing and discovering AI memories. You can connect ChatGPT and Claude via MCP and access the same memories across both. I&#x27;m exploring how people can share their knowledge and memories with others and make them accessible to AI assistants. It&#x27;s a very early alpha, and I&#x27;m developing it solo. Please don&#x27;t store sensitive data or secrets. [ https:&#x2F;&#x2F;entrpy.dev ]( https:&#x2F;&#x2F;entrpy.dev ) I&#x27;d love to hear your feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://entrpy.dev/explore",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50907851",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "open-ai-video-pricing-index-3974-live-rates-across-100-platforms-hn",
+    "title": "Open AI video pricing index – 3,974 live rates across 100 platforms",
+    "shortDescription": "Проект «Open AI video pricing index – 3,974 live rates across 100 platforms», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open AI video pricing index – 3,974 live rates across 100 platforms», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://aivideowatch.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50907811",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "pond-a-local-first-library-for-everything-you-save-online-hn",
+    "title": "Pond, A local-first library for everything you save online",
+    "shortDescription": "Hi HN, I&#x27;m Raphael, the creator of Pond. To keep a long story short, Pond keeps what you find on the web in a folder on your own compu…",
+    "fullDescription": "Hi HN, I&#x27;m Raphael, the creator of Pond. To keep a long story short, Pond keeps what you find on the web in a folder on your own computer. You might be wondering how it&#x27;s different from apps like mymind or Raindrop. With those, I was still doing the saving which was just another step in a line of already cumbersome steps to save what I need. As well as this, I use a lot of apps, so I just wanted one place where everything could stay. Pond does all this for me. You connect your accounts once, and when you bookmark or save something in those apps, it ends up in Pond. It&#x27;s a free, open source (MIT) desktop app for macOS, Windows and Linux, with no account and no telemetry. It supports 20+ sites so far, including X, Instagram, Reddit, YouTube, Pinterest, Are.na, GitHub and Substack. You can also watch other people&#x27;s accounts. I use it to follow curators on sites like Are.na, Cosmos and Instagram that I save a lot of things from. Whenever they add something, it shows up in my library too. Your library is a normal folder, everything is local. Each save gets its own folder with all its data inside. It keeps any file type, so you can use it like any other digital asset manager. You can also import from Eagle and mymind if you&#x27;re coming from those apps too. Once something is saved, Pond can fill in the details for you. It reads the text in screenshots, transcribes video and audio, captions images, and suggests tags from the ones you already use. All of this runs on your computer, with no cost. The models download once, and you can turn each part on or off. Because of this, the search is rather powerful, I&#x27;ve used it to find bookmarks I thought were long lost. There&#x27;s also an optional AI part called Fish. They&#x27;re chat characters that can search, tag and sort your library, using your own API key or a local model. On the horizon currently is building a mobile app, this is in progress and I&#x27;m hoping to get this out by early next year. I&#x27;ve been working on this since April, and a lot of people have contributed code, to help make this app into something special. I&#x27;d love to know what you all think about it, and what would stop you from using it in favour of other apps. Github: https:&#x2F;&#x2F;github.com&#x2F;raphaelsalaja&#x2F;pond\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://pond.raphaelsalaja.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50907488",
+    "createdAt": "2026-12-16T05:08:48.206Z"
+  },
+  {
+    "slug": "python-numpy-cwasm-simd-gpu-in-one-editable-browser-benchmark-hn",
+    "title": "Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+    "shortDescription": "Hi HN, I&#x27;m Pascal, the author. Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python,…",
+    "fullDescription": "Hi HN, I&#x27;m Pascal, the author. Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader. It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction. If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches. For those interested, I wrote a short article about what I discovered along the way: https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp... And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://codeballads.studio/mandelbench/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50907484",
+    "createdAt": "2026-12-16T05:08:48.207Z"
+  },
+  {
+    "slug": "airbear-a-raspberry-pi-sdr-receiver-stack-with-an-iphone-and-mac-app-hn",
+    "title": "AirBear – a Raspberry Pi SDR receiver stack with an iPhone and Mac app",
+    "shortDescription": "Проект «AirBear – a Raspberry Pi SDR receiver stack with an iPhone and Mac app», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AirBear – a Raspberry Pi SDR receiver stack with an iPhone and Mac app», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://airbear.acgao.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50907411",
+    "createdAt": "2026-12-16T05:08:48.207Z"
+  },
+  {
+    "slug": "learn-how-to-run-local-ai-from-scratch-hn",
+    "title": "Learn how to run local AI from scratch",
+    "shortDescription": "Проект «Learn how to run local AI from scratch», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Learn how to run local AI from scratch», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://topiki.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50906712",
+    "createdAt": "2026-12-16T05:08:48.207Z"
+  },
+  {
     "slug": "xqcstack-github",
     "title": "xqcstack",
     "shortDescription": "Prompt like xQc with Coding Agents using these Agent Skills. swarm - cook - slop - cinema",
