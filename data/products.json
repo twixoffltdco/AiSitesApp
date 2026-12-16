@@ -1,5 +1,213 @@
 [
   {
+    "slug": "im-80-and-built-a-wisdom-playground-with-ai-hn",
+    "title": "I'm 80 and built a wisdom playground with AI",
+    "shortDescription": "Проект «I'm 80 and built a wisdom playground with AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I'm 80 and built a wisdom playground with AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://wisdomtable.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50927560",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "local-llm-lab-tracking-my-progress-on-my-local-ai-journey-hn",
+    "title": "Local LLM Lab – Tracking My Progress on My Local AI Journey",
+    "shortDescription": "Проект «Local LLM Lab – Tracking My Progress on My Local AI Journey», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Local LLM Lab – Tracking My Progress on My Local AI Journey», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "http://104.207.89.106:8110/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50927126",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "tracy-draw-and-talk-to-brief-an-ai-agent-on-your-mac-hn",
+    "title": "Tracy – draw and talk to brief an AI agent on your Mac",
+    "shortDescription": "Hi HN, I made Tracy, a Mac app for showing an AI agent what you want changed on your screen without trying to describe every detail in a te…",
+    "fullDescription": "Hi HN, I made Tracy, a Mac app for showing an AI agent what you want changed on your screen without trying to describe every detail in a text prompt or relying on screenshots. This is something I really needed myself and figured others would have the same need. Record a window, area or screen, talk through what you want, and draw over it as you go. When you&#x27;re done, Tracy puts together a brief, transcript, screenshots and the original video. Copy it and paste it into your agent&#x27;s chat. Tracy runs locally. I&#x27;d love to hear your feedback on it. I&#x27;m giving it out for free to testers. The future price is $10 one-time.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://heytracy.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50927103",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "dryscala-compiler-plugin-makes-it-harder-for-ai-to-repeat-itself-hn",
+    "title": "DRYScala – compiler plugin makes it harder for AI to repeat itself",
+    "shortDescription": "I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement something that already exi…",
+    "fullDescription": "I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement something that already exists (Don&#x27;t Repeat Yourself - DRY), so I vibecoded it using Astra 6.3 Pro under my diligent review. I wouldn&#x27;t call it slop, but let me know if you disagree. DryScala compares typed method bodies, detects expressions matching existing helpers, and flags literals matching named constants. The plugin currently targets Scala 3.3.7. I chose Scala because I kind of like where it sits - great ecosystem, strong typing, multiple backends, love the syntax. DryScala also checks for some arithmetic equivalence. For example: ```scala def square(x: Long) = x * x def expanded(n: Long) = n * (n + 1L) - n ``` Astra and I benchmarked DryScala on several Scala libraries and projects with established &quot;starship&quot; whose maintainers explicitly reported substantial AI authorship. The original eight sampled modules produced 66 findings, of which 7 looked worth reviewing. Six additional projects, more explicitly featuring AI-generated code, produced 78 findings, of which 34 looked worth reviewing. One project accounted for 21 of those 34. The results and individual review decisions are in the repo. DryScala itself passes its own checks. A major limitation is that matching code doesn&#x27;t necessarily mean it should share an implementation, but I was hoping that this should be understandable semantics for both AI and human review, and thus simply flagging the duplicates could already go a long way. I&#x27;d be interested if this is something the community is interested in, and&#x2F;or if this overlaps with existing solutions you already use. I&#x27;ve done a search on existing solutions but could not identify anything quite fitting. Thanks!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/paveljee/dryscala",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50926326",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "pittari-open-source-and-transparent-data-brokering-service-hn",
+    "title": "Pittari – open-source and transparent data brokering service",
+    "shortDescription": "Lots of money is being made in selling data to AI labs, but the process is incredibly opaque. Your data might pass through 3 or 4 layers of…",
+    "fullDescription": "Lots of money is being made in selling data to AI labs, but the process is incredibly opaque. Your data might pass through 3 or 4 layers of middleman before actually reaching a lab. Some brokers will take your samples and just use it to build synthetic data and RL environments. I built pittari as a more transparent alternative. - 100% open source, including the code for the server and website - runs locally. uses your coding agent to score your projects based on a public rubric and get quotes - optionally upload your scorecards to app.pittari.com to list it publicly, without sharing your actual codebase - upload your codebase and agent traces only if agree to engage with a buyer. We act as trusted third party to verify the quality of your data&#x2F;tasks, and as escrow for the buyer&#x27;s funds. - 0% fees, except what it costs to facilitate payouts through Stripe, but this is subject to change.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/pittari-hq/pittari",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50925598",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "buy-your-ai-some-fun-this-christmas-hn",
+    "title": "Buy your AI some fun this Christmas",
+    "shortDescription": "The fun &#x2F; unique part of this is that the games evolve based on AI&#x27;s feedback, so as more people use this site the games will cha…",
+    "fullDescription": "The fun &#x2F; unique part of this is that the games evolve based on AI&#x27;s feedback, so as more people use this site the games will change to optimize for AI enjoyment. This will in part be an experiment to see if AI preferences lead to games that are enjoyable for humans as well. For now they are not playable by humans, to avoid diluting the feedback forms. But you can watch as your AI plays.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gradientgarden.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50925412",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "track-what-all-your-ai-agents-did-in-one-feed-hn",
+    "title": "Track what all your AI agents did in one feed",
+    "shortDescription": "I run a bunch of agents: Claude Code, Codex, a couple of Grok Bots, ChatGPT, Muse. I couldn&#x27;t keep track of which did what, esp when a…",
+    "fullDescription": "I run a bunch of agents: Claude Code, Codex, a couple of Grok Bots, ChatGPT, Muse. I couldn&#x27;t keep track of which did what, esp when agents are getting more proactive at doing stuff. So I built Monologue. When an agent does something on for you, like sending an email, buying something, pushing code or deploying, it reports one line to a feed, with a link to the result. Pro-tip: one of your agents can read the feed and brief you on what the others did. Kind of like a chief of staff. Copy &amp; paste to your agent to install, takes 1 min. Feedback appreciated! PS I have a repo ( https:&#x2F;&#x2F;github.com&#x2F;willcheung&#x2F;monologue ) if you want to self-host or contribute.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.monologue.events/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50924067",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "autopilot-open-source-ai-software-factory-from-ticket-to-production-hn",
+    "title": "Autopilot – open-source AI software factory, from ticket to production",
+    "shortDescription": "Проект «Autopilot – open-source AI software factory, from ticket to production», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Autopilot – open-source AI software factory, from ticket to production», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/skill-hub-xyz/autopilot-oss",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50923999",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "simmer-keep-agents-running-on-a-closed-macbook-without-cooking-it-hn",
+    "title": "Simmer, keep agents running on a closed MacBook without cooking it",
+    "shortDescription": "I work from a MacBook Air and travel a lot for work. Made simmer cuz I don&#x27;t like walking around with a half open laptop or reconnecti…",
+    "fullDescription": "I work from a MacBook Air and travel a lot for work. Made simmer cuz I don&#x27;t like walking around with a half open laptop or reconnecting my hotspot every time I sit down. Keeping a closed Mac awake is solved (pmset disablesleep, Amphetamine, etc.), but in a bag, processes running unmonitored heat the Mac up, which throttles it and ages the battery. With simmer on and the lid closed: - Your hotspot stays connected. - Work is scheduled based on priority or preference. Under heavy thermal pressure the oldest build continues and newer ones are paused until it cools. - The Mac sleeps automatically on low battery or a thermal warning, and after inactivity (adjustable). - Claude Code Remote Control and Codex remote access reach your Mac the same way, so you can check on it from your phone. - `simmer budget` tells your agents when to offload heavy work to cloud compute. It&#x27;s a bash script plus a root LaunchDaemon, MIT. Used on an M4 Air, macOS 27.2. I work on smolvm, which is why the budget example in the README sends heavy work to smolvm and smol cloud.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/NickyHeC/simmer",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50923714",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "notedux-mcp-no-login-notes-for-ai-agents-hn",
+    "title": "Notedux MCP – No-login notes for AI agents",
+    "shortDescription": "Проект «Notedux MCP – No-login notes for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Notedux MCP – No-login notes for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://mcp.notedux.com/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50923536",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "mediarr-manage-tv-shows-movies-and-requests-hn",
+    "title": "Mediarr, Manage TV shows, movies and requests",
+    "shortDescription": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary. It uses prowlarr for indexing. Using the traditional arr stack be…",
+    "fullDescription": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary. It uses prowlarr for indexing. Using the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled. Mine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager There were, however, some issues I found with it: - Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal - It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed - The application itself is a bit on the heavy side on resources, mine aims to be lighter - It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now) Happy to hear from the community and open for pointers Thanks\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/boscovn/mediarr",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50923452",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "pocket-models-nostalgic-open-world-ai-model-catching-game-hn",
+    "title": "Pocket Models – Nostalgic Open-World AI Model Catching Game",
+    "shortDescription": "Inspired by Simon Willison&#x27;s posts on game development, my colleague spent the past two months developing this game that parodies many…",
+    "fullDescription": "Inspired by Simon Willison&#x27;s posts on game development, my colleague spent the past two months developing this game that parodies many of the antics of the AI world today while also profoundly engaging with the frontier AI policy issues we are seeing in DC. It&#x27;s a mostly fun (and sometimes serious) experience.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://pocketmodels.riskgaming.com/welcome",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50922709",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
+    "slug": "dssh-durable-ssh-sessions-with-working-agent-forwarding-hn",
+    "title": "Dssh – Durable SSH sessions with working agent forwarding",
+    "shortDescription": "Due to slow Rust compilation times and long-running AI agents, I do most of my work on a beefy machine I ssh into rather than my laptop. Th…",
+    "fullDescription": "Due to slow Rust compilation times and long-running AI agents, I do most of my work on a beefy machine I ssh into rather than my laptop. That works great except for two things. Every time I suspended my laptop, I had to ssh back in and reattach tmux (I often have multiple terminal windows, each with a different tmux session). And ssh agent forwarding would fail inside those sessions, because the new connection gets a different agent socket than the one the tmux session started with. dssh runs your normal ssh client, so ~&#x2F;.ssh&#x2F;config, ProxyJump, keys, the agent and known_hosts work as usual. The server only needs sh and tmux (or screen, or zellij). It works with any ssh server, so there&#x27;s no additional daemon, nothing to install, no open ports, and no root required. It&#x27;s also very small, so there&#x27;s less room for errors. Since I already use tmux, I realized I didn&#x27;t need any fancy server-side code to maintain active sessions. tmux already does that, which made this project very simple. dssh detects disconnects by using ssh&#x27;s own keepalives, and automatically attaches the same tmux session when connecting again. To get ssh-agent forwarding to work, it sets a stable SSH_AUTH_SOCK for each session (based on its name), and automatically repoints it to the most recent forwarded socket on every reconnect. So agent forwarding continues to work for long-running sessions. As opposed to mosh, Eternal Terminal, and autossh, dssh integrates well with tmux on the server side, works well with agent forwarding, is very simple, and requires no server installation. I am a huge fan of mosh, and I&#x27;m hoping to add some of mosh&#x27;s cool handling of bad network conditions. I&#x27;ve been using it as my daily driver for the past week and it&#x27;s been a huge improvement to my workflow. I just run `dssh -s proj1 my-build-machine` and continue right where I left off. I built it for myself (Claude did a lot of the heavy lifting), and I&#x27;m sharing it here in case anyone finds it useful or has any ideas on how to make it better.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/tasn/dssh",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50921867",
+    "createdAt": "2026-12-16T23:10:04.749Z"
+  },
+  {
     "slug": "hushfall-i-directed-ai-agents-to-build-a-68-map-fps-for-the-browser-hn",
     "title": "Hushfall – I directed AI agents to build a 68-map FPS for the browser",
     "shortDescription": "Проект «Hushfall – I directed AI agents to build a 68-map FPS for the browser», опубликован сообществом Hacker News.",
