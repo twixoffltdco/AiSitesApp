@@ -1,5 +1,229 @@
 [
   {
+    "slug": "hushfall-i-directed-ai-agents-to-build-a-68-map-fps-for-the-browser-hn",
+    "title": "Hushfall – I directed AI agents to build a 68-map FPS for the browser",
+    "shortDescription": "Проект «Hushfall – I directed AI agents to build a 68-map FPS for the browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Hushfall – I directed AI agents to build a 68-map FPS for the browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://sumosizedginger.github.io/Hushfall/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50921522",
+    "createdAt": "2026-12-16T16:13:19.734Z"
+  },
+  {
+    "slug": "relay-open-source-postmanbruno-alternative-for-mac-written-in-swift-hn",
+    "title": "Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+    "shortDescription": "Hi everyone, While I don&#x27;t need HTTP client apps as much as I used to, pre-AI, I do still find it nice to have a visual interface for…",
+    "fullDescription": "Hi everyone, While I don&#x27;t need HTTP client apps as much as I used to, pre-AI, I do still find it nice to have a visual interface for API requests that I hit frequently. I built Relay because I felt most of the options out there today were too bloated for what I needed and I wanted something that fit in better with the macOS ecosystem. Relay is written in Swift and SwiftUI&#x2F;AppKit and comes in at under 40mb total. It&#x27;s definitely not as feature-packed as some of the major clients out there but it has everything that I felt was essential to my workflow: variables, environments, auth helpers, scripting, etc. While Claude was used for the vast majority of the coding, the app icon and non-system ui icons were hand drawn by me in Sketch. I hope people find it useful and would greatly appreciate any feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://relayhttp.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50921514",
+    "createdAt": "2026-12-16T16:13:19.734Z"
+  },
+  {
+    "slug": "megareviewer-code-review-harness-hn",
+    "title": "Megareviewer – Code Review Harness",
+    "shortDescription": "Hey folks, I’ve struggled a lot at my job with everyday reviews of 1k+ LOC PRs. Yeah we all have AI reviews integrated in CI nowadays but s…",
+    "fullDescription": "Hey folks, I’ve struggled a lot at my job with everyday reviews of 1k+ LOC PRs. Yeah we all have AI reviews integrated in CI nowadays but still I have to understand what was changed and existing Github&#x2F;Bitbucket diff UIs don’t help with this by throwing me right into the lists of files with unknown dependencies and directions between them. So I built megareviewer: it runs fully locally and opens GitHub or Bitbucket PR, puts AI findings under the changed lines, and guides you through changes most important first with explanation. Runs on your own Claude Code, Codex or opencode, no API key needed. npx megareviewer &lt;PR link&gt;\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/markdorofeev/megareviewer",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920936",
+    "createdAt": "2026-12-16T16:13:19.734Z"
+  },
+  {
+    "slug": "opennotes-open-source-handwritten-notes-and-pdf-markup-for-ipad-hn",
+    "title": "OpenNotes: Open-source handwritten notes and PDF markup for iPad",
+    "shortDescription": "Hello everyone, over the last year or so I&#x27;ve spent a lot of time building and incorporating user feedback into two Apache-2.0 repos:…",
+    "fullDescription": "Hello everyone, over the last year or so I&#x27;ve spent a lot of time building and incorporating user feedback into two Apache-2.0 repos: - OpenNotes ( https:&#x2F;&#x2F;github.com&#x2F;mathnotes-app&#x2F;OpenNotes | https:&#x2F;&#x2F;apps.apple.com&#x2F;app&#x2F;id6771224004 ): a free, local-first, no-account handwritten notes and PDF annotation app for iPad&#x2F;iPhone - mobile-ink ( https:&#x2F;&#x2F;github.com&#x2F;mathnotes-app&#x2F;mobile-ink ): the native C++ Skia + Metal continuous notebook drawing engine underneath it for React Native The mission with OpenNotes is that most iPad note apps require subscriptions, accounts, and significant bloat that almost no one uses, so it seems clear there should be a free, simple, open-source version. It is actually incredibly hard to build a good notebook engine (had to try so many ways), and there just wasn&#x27;t a good open-source option. With basically zero marketing, OpenNotes has hit 15.4K downloads since May (~8.4K in the last 90 days — it had one spike in late August from an institutional purchase and then somehow settled into ~90–100 organic downloads a day) and 4.5 stars across 201 ratings worldwide. Some early bugs brought the rating down, but recent reviews have been super positive. e.g. &quot;no AI malarkey&quot;, &quot;practical and free of purchase pressure&quot;, and a 5-star review from a student in India saying &quot;no in app purchase cause i am poor&quot;. The user feedback loop has honestly been super cool as well. Early versions had crashes and bugs that were really bad tbh. Having real people use it daily exposed way more edge cases than I would have ever thought to fix by myself just testing. For example, multi-page annotated PDFs blowing memory on export, subtle cursive lag, and blurry zoomed PDFs on dense documents (which someone who marks up architectural house plans for work told me about, which led to sharper zoom, vector PDF export, and Files&#x2F;iCloud Drive sync). I have really learned how getting your software out there forces you to harden that last 10% of engineering work. iOS&#x2F;iPadOS is the main polished target right now (there&#x27;s also V1 Android support in both repos that still needs love, and I really need to get to putting it on android stores). Still actively working on it, so if anyone wants to try it out, give technical advice, general feedback, or contribute, I&#x27;d really appreciate it!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/mathnotes-app/OpenNotes",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920818",
+    "createdAt": "2026-12-16T16:13:19.734Z"
+  },
+  {
+    "slug": "phone-coding-build-a-project-directly-in-the-ai-apps-on-your-phone-hn",
+    "title": "Phone Coding – build a project directly in the AI apps on your phone",
+    "shortDescription": "Проект «Phone Coding – build a project directly in the AI apps on your phone», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Phone Coding – build a project directly in the AI apps on your phone», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://polyhelper.ai/phone-coding/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920812",
+    "createdAt": "2026-12-16T16:13:19.734Z"
+  },
+  {
+    "slug": "tokenkitty-self-hosted-dashboard-for-ai-coding-agent-spend-hn",
+    "title": "Tokenkitty – self-hosted dashboard for AI coding agent spend",
+    "shortDescription": "Проект «Tokenkitty – self-hosted dashboard for AI coding agent spend», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Tokenkitty – self-hosted dashboard for AI coding agent spend», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/tokenkitty/tokenkitty",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920502",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "pair-with-me-a-cross-ide-pair-programming-plugin-hn",
+    "title": "Pair With Me, a cross-IDE pair programming plugin",
+    "shortDescription": "With JetBrains Code With Me shutting down, I built an alternative that we’ve been using at work. We think that pair programming helps prote…",
+    "fullDescription": "With JetBrains Code With Me shutting down, I built an alternative that we’ve been using at work. We think that pair programming helps protect against AI slop creation. The plugin works in JetBrains IDEs and VSCode. Happy to answer any questions!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://pairwithme.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920399",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "volvoxcode-rust-terminal-ai-sidekick-for-ast-diffs-and-subagents-hn",
+    "title": "Volvoxcode – rust terminal AI sidekick for AST diffs and subagents",
+    "shortDescription": "Проект «Volvoxcode – rust terminal AI sidekick for AST diffs and subagents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Volvoxcode – rust terminal AI sidekick for AST diffs and subagents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ivere27/volvoxcode",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920378",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "stealthbox-a-local-browser-for-ai-agents-that-gets-past-bot-checks-hn",
+    "title": "Stealthbox – A local browser for AI agents that gets past bot checks",
+    "shortDescription": "Проект «Stealthbox – A local browser for AI agents that gets past bot checks», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Stealthbox – A local browser for AI agents that gets past bot checks», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://wooten-labs.com/stealthbox/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50920259",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "design-wave-a-synthesizing-anorthoscope-hn",
+    "title": "Design Wave – A Synthesizing Anorthoscope",
+    "shortDescription": "A few years ago, I had an idea to turn my phone into a sign board. My inspiration was those LED wands that spin or wave very fast and use p…",
+    "fullDescription": "A few years ago, I had an idea to turn my phone into a sign board. My inspiration was those LED wands that spin or wave very fast and use persistence of vision to make a ghostly image appear to hang in the air. I wanted to use Kalman filters to fuse the phone sensors so I could track the phone position accurately enough. That didn&#x27;t work, but not because Kalman was a bad idea. Persistence of vision requires you to repaint an image every 16ms or faster, and no one can wave their arm that fast. I thought there was something there, though, so I kept at it. And it turns out there is: anorthoscopic perception, or &quot;slit viewing&quot;. It was discovered back in 1829 by Joseph Plateau. You take a (distorted) image, hide it behind a screen with a small slit, and move the slit back and forth. Viewers will effortlessly perceive the whole image, showing the brain&#x27;s visual system does some sort of reconstruction. Design Wave turns your phone into a synthesizing anorthoscope. Instead of a real, printed image and a moving slit, your phone becomes the slit, synthesizing a virtual image in the real world. Kalman filters are required to enable the effect - the motion tracking has to be precise to make the image &quot;stick&quot; in the air.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://reiterate.app/design-wave",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50919394",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "shardc-distributed-rust-builds-shared-cache-90-mb-local-target-hn",
+    "title": "Shardc – Distributed Rust builds, shared cache, ~90 MB local ./target",
+    "shortDescription": "Проект «Shardc – Distributed Rust builds, shared cache, ~90 MB local ./target», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Shardc – Distributed Rust builds, shared cache, ~90 MB local ./target», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/cetra-ai/shardc",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50919025",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "an-ai-agent-for-ios-developers-who-struggle-with-app-marketing-hn",
+    "title": "An AI agent for iOS developers who struggle with app marketing",
+    "shortDescription": "Building iOS apps has never been easier. Growing them organically is still hard. So I built an AI agent for iOS developers and marketers th…",
+    "fullDescription": "Building iOS apps has never been easier. Growing them organically is still hard. So I built an AI agent for iOS developers and marketers that uses real App Store data for keyword research, competitor analysis, ASO, and organic growth strategies. It&#x27;s live today. I&#x27;d love to hear your feedback!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50919011",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "snowman-local-ai-running-on-wllama-spreading-through-webtorrent-hn",
+    "title": "Snowman- Local AI, running on wllama spreading through WebTorrent",
+    "shortDescription": "While waiting at New Delhi railway station for the train to stop, I thought about the amazing architecture thePirateBay had which made it s…",
+    "fullDescription": "While waiting at New Delhi railway station for the train to stop, I thought about the amazing architecture thePirateBay had which made it so resilient. I wondered what if an AI model got that architecture instead of a static website, holding magnet links. So I made Snowman. Just click the link and wllama loads SmollM2 360M to your browser&#x27;s OPFS. Currently I have Vercel as its fallback website as there are no seeders yet, but you can share it through Magnet Links and create instant mirrors by downloading the Snowman files. The 360M model is not smart enough, the architecture though, is interesting.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://adoptasnowman.vercel.app",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50918732",
+    "createdAt": "2026-12-16T16:13:19.735Z"
+  },
+  {
+    "slug": "general-purpose-ai-agent-coding-bash-web-search-in-69-lines-of-bash-hn",
+    "title": "General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+    "shortDescription": "In response to the 75MB of bloat post, I decided to try one in 75 lines :) Behold! https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50…",
+    "fullDescription": "In response to the 75MB of bloat post, I decided to try one in 75 lines :) Behold! https:&#x2F;&#x2F;gist.github.com&#x2F;a-n-d-a-i&#x2F;50b420f46549f83b943156840f... It was 94 lines but I realized the search tool is bloat. Bash can search web too! Also removing tools and just giving them bash actually improves performance of agents: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50882234 Bash is all you need :) -- My actual daily driver is basically identical (also &lt;100 lines) but in Python, see comment below.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50918700",
+    "createdAt": "2026-12-16T16:13:19.736Z"
+  },
+  {
     "slug": "gemini-canvas-proxy-github",
     "title": "Gemini-Canvas-Proxy",
     "shortDescription": "Free unlimited Gemini API for any OpenAI-compatible app",
