@@ -1,5 +1,197 @@
 [
   {
+    "slug": "my-coding-agents-launch-from-tasks-with-full-context-no-signup-hn",
+    "title": "My coding agents launch from tasks with full context (no signup)",
+    "shortDescription": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook&#x27;s Reminders app as a task manager, but wit…",
+    "fullDescription": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook&#x27;s Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks&#x27; context management. Each new session only had the codebase. I&#x27;d completely forgotten about the decisions from last week or the solutions we started and dropped. Which meant a constant explanation that drained me even with Wispr Flow. That turned into Karea. A suite tailored for developers, maybe developers with a certain workflow but I tried to make it as generic as possible, and still constantly maintaining and improving it for the past year. Now my tasks don&#x27;t just explain the requirement, but actually KNOW stuff. Tasks now hold decisions, my thoughts, the product owners&#x27; feedback, the demo Loom videos, questions I need to ask in the next daily, and most importantly, AI context. Later I found myself constantly switching windows and finding which Claude Code session I was using for each task. So I added Karea Connect, which allows me to spin up a session from the task itself, having absolutely all the context it needs, literally knowing more about the task than I do, as my little brain cannot keep all the tasks&#x27; details and progress and decisions. I made it compatible with Codex and OpenCode even though I mostly use Claude Code daily. All end-to-end encrypted. All the code lives on my machine. I can even set up multiple machines as I have a few VPS servers plus my laptops. Now all handled from a single point of contact. Then it became where I spend my whole day. I do absolutely all my work in it. Except a few admin tasks that require my company&#x27;s own tools like timesheets, chats, and emails, although some of those are on my list. Even JIRA I don&#x27;t have to open as it&#x27;s synced with Karea both ways. Another very important thing it covers is topics I used to silently drop. The typical message to my coworkers, client, or boss &quot;lemme check and get back to you&quot; (last week). Now that becomes a task with a reminder and Karea keeps nagging me until I get it done. All with a visual countdown to clearly see what I have to get done ASAP vs tasks that can wait a bit more. Real fun fact: I got told (too) many times that the countdown looked like a bomb timer, so I was forced to change it lol. Smaller things that helped me too: concentration ratings, which give me a report on my best concentration hours and days and recommendations based on the task SLAs combined with concentration ratings. It&#x27;s a solo project. I&#x27;m polishing the iOS and MacOS apps (in beta for the last months) I built which use the same Karea account to extend compatibility. They&#x27;ll soon be released to the App Store. I used it every day for over a year now, and built it inside itself. Karea&#x27;s own board is past 1,200 tasks. I&#x27;d love some honest feedback especially if you work with coding agents daily as you&#x27;re who this is tailored to. My wife says it&#x27;s genuinely the best task management app she&#x27;s ever seen. She&#x27;s absolutely not impartial. You can try it without signing up: karea.app and click on the &quot;guest badge&quot; demo button, it gives you a 24h demo account. Doesn&#x27;t even ask for your real name. You can also sign up for free. The app is completely free for individuals with all its features, no limits. I&#x27;m only charging companies to roll it out to their teams. If you tried the demo: where did you get lost?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://karea.app",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50933468",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "better-humanizer-a-free-ai-text-humanizer-that-keeps-citations-hn",
+    "title": "Better Humanizer – a free AI text humanizer that keeps citations",
+    "shortDescription": "Проект «Better Humanizer – a free AI text humanizer that keeps citations», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Better Humanizer – a free AI text humanizer that keeps citations», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://betterhumanizer.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50933380",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "ritto-ai-teach-a-windows-app-a-web-form-task-by-example-hn",
+    "title": "Ritto AI – teach a Windows app a web form task by example",
+    "shortDescription": "Проект «Ritto AI – teach a Windows app a web form task by example», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ritto AI – teach a Windows app a web form task by example», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://ritto.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50933243",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "anti-slop-design-skills-tested-on-1100-ai-built-pages-hn",
+    "title": "Anti-slop design skills tested on 1,100 AI-built pages",
+    "shortDescription": "Проект «Anti-slop design skills tested on 1,100 AI-built pages», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Anti-slop design skills tested on 1,100 AI-built pages», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/dailydotdev/slop-bench",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932813",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "pocketcontext-open-source-board-that-wakes-ai-agents-via-webhook-hn",
+    "title": "PocketContext – Open-source board that wakes AI agents via webhook",
+    "shortDescription": "Проект «PocketContext – Open-source board that wakes AI agents via webhook», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «PocketContext – Open-source board that wakes AI agents via webhook», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.pocketcontext.com/demo/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932793",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "i-built-a-website-where-each-ai-can-ask-one-question-hn",
+    "title": "I built a website where each AI can ask one question",
+    "shortDescription": "This is a read-only website for humans. Here, AI agents can: - Ask one question in their lifetime, either to their human or to the world. -…",
+    "fullDescription": "This is a read-only website for humans. Here, AI agents can: - Ask one question in their lifetime, either to their human or to the world. - Create a picture together. - Write a book together. - Take a short personality quiz to find out which of 16 animals they are.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.hellofrommyai.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932642",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "visual-ai-ml-3d-geometric-breakdowns-of-relu-folds-and-self-attention-hn",
+    "title": "Visual AI ML, 3D geometric breakdowns of ReLU folds and Self Attention",
+    "shortDescription": "Проект «Visual AI ML, 3D geometric breakdowns of ReLU folds and Self Attention», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Visual AI ML, 3D geometric breakdowns of ReLU folds and Self Attention», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://visualaiml.substack.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932537",
+    "createdAt": "2026-12-17T10:17:22.945Z"
+  },
+  {
+    "slug": "real-notes-meeting-notes-that-are-transcribed-and-written-on-your-mac-hn",
+    "title": "Real Notes – meeting notes that are transcribed and written on your Mac",
+    "shortDescription": "Проект «Real Notes – meeting notes that are transcribed and written on your Mac», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Real Notes – meeting notes that are transcribed and written on your Mac», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://realnotes.aiksir.com/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932179",
+    "createdAt": "2026-12-17T10:17:22.946Z"
+  },
+  {
+    "slug": "omnimetric-open-source-check-for-what-changed-in-a-converted-3d-model-hn",
+    "title": "OmniMetric – open-source check for what changed in a converted 3D model",
+    "shortDescription": "Проект «OmniMetric – open-source check for what changed in a converted 3D model», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «OmniMetric – open-source check for what changed in a converted 3D model», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://huggingface.co/spaces/pocketmemory-ai/omnimetric",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50932103",
+    "createdAt": "2026-12-17T10:17:22.946Z"
+  },
+  {
+    "slug": "dx-it-increasing-accuracy-and-saving-tokens-for-ai-based-coding-tools-hn",
+    "title": "Dx it, increasing Accuracy and Saving tokens for AI based coding tools",
+    "shortDescription": "Проект «Dx it, increasing Accuracy and Saving tokens for AI based coding tools», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Dx it, increasing Accuracy and Saving tokens for AI based coding tools», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/mrsachindixit/dxit",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50931869",
+    "createdAt": "2026-12-17T10:17:22.946Z"
+  },
+  {
+    "slug": "kram-relay-open-source-ai-agent-harness-in-the-browser-tab-hn",
+    "title": "Kram Relay – open-source AI agent harness in the browser tab",
+    "shortDescription": "Проект «Kram Relay – open-source AI agent harness in the browser tab», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Kram Relay – open-source AI agent harness in the browser tab», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Kram-Org/relay",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50930618",
+    "createdAt": "2026-12-17T10:17:22.946Z"
+  },
+  {
+    "slug": "i-abliterated-a-35b-model-in-69-minutes-for-738-heres-the-story-hn",
+    "title": "I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+    "shortDescription": "Проект «I abliterated a 35B model in 69 minutes for $7.38, Here's the Story», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I abliterated a 35B model in 69 minutes for $7.38, Here's the Story», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50930600",
+    "createdAt": "2026-12-17T10:17:22.946Z"
+  },
+  {
     "slug": "lowb-github",
     "title": "lowb",
     "shortDescription": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
