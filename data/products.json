@@ -1,5 +1,229 @@
 [
   {
+    "slug": "prison-ai-assisted-coding-in-isolated-per-project-micro-vms-hn",
+    "title": "Prison – AI-assisted coding in isolated per-project micro-VMs",
+    "shortDescription": "Проект «Prison – AI-assisted coding in isolated per-project micro-VMs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Prison – AI-assisted coding in isolated per-project micro-VMs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/gjazali/prison",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50938491",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "monaa-guard-rust-mcp-proxy-that-cuts-ai-input-token-bloat-by-783-hn",
+    "title": "Monaa-Guard – Rust MCP proxy that cuts AI input token bloat by 78.3%",
+    "shortDescription": "Проект «Monaa-Guard – Rust MCP proxy that cuts AI input token bloat by 78.3%», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Monaa-Guard – Rust MCP proxy that cuts AI input token bloat by 78.3%», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/monaa-research/monaa-guard",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50938179",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "omnimodal-harness-to-increase-the-bandwidth-of-human-agent-interaction-hn",
+    "title": "Omnimodal harness to increase the bandwidth of human-agent interaction",
+    "shortDescription": "Hi HN, Bicycle is a Mac app where you talk to your coding agents (Claude Code, Codex, OpenCode, Pi) and they answer back in whatever form e…",
+    "fullDescription": "Hi HN, Bicycle is a Mac app where you talk to your coding agents (Claude Code, Codex, OpenCode, Pi) and they answer back in whatever form explains the work best: a short spoken summary, diagram, diff, chart, video, or even a plain html game to help you understand what it&#x27;s trying to communicate most effectively. Why we built it: As our agents got faster and we started shipping more, we started realizing that we didn&#x27;t understand the codebase of what we were shipping and reliability was a definite concern. And we realized that more and more we did not have a shared understanding with our agents code they were shipping became less reliable. Comprehension debt was real! So, we built bicycle to help us build shared understanding with our agents at the speed of AI. The way WisprFlow solves the bandwidth problem of human-to-computer interaction, we are solving the bandwidth problem of computer-to-human interaction. Looking forward to your feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://github.com/Bicycle-HQ/bicycle-app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937887",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "mailspring-20-sandboxed-email-plugins-with-local-ai-hn",
+    "title": "Mailspring 2.0 – Sandboxed email plugins with local AI",
+    "shortDescription": "Hi HN! I&#x27;m the maintainer of Mailspring - a cross-platform, open-source mail client originally forked from Nylas Mail back in 2017 ( h…",
+    "fullDescription": "Hi HN! I&#x27;m the maintainer of Mailspring - a cross-platform, open-source mail client originally forked from Nylas Mail back in 2017 ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=15413753 ). In Mailspring 2.0 we&#x27;re shipping Views: a new plugin system with granular permissions built on Chromium sandboxing, paired with a built-in authoring agent and local AI models for data extraction. I&#x27;ve always wanted to build a plugin ecosystem around the app (ala VSCode), but the risk of malicious code exfiltrating mail data made it a show-stopper. Installing plugins you didn&#x27;t write or read yourself (into an app with all of your data) was frankly a bad idea. Views leverage Chromium&#x27;s webview security primitives (finally a great reason to use Electron?). They render with network and process isolation, and talk to the app over a permissioned IPC interface. By default, they can&#x27;t reach the internet at all. A set of React + CSS primitives allow them to seamlessly match the app&#x27;s themes, and access to Apple Intelligence or Qwen 3.5 0.8B let them extract things like confirmation numbers and receipt totals from your mail. The app ships with a cloud agent that can whip together a custom sidebar or workflow in a few minutes. (This part does require creating an account, it runs on Sonnet + Claude Managed Agents) People have been asking about AI features in Mailspring for almost two years, and I&#x27;ve always pushed back. I think Views strike the right balance: they&#x27;re entirely opt-in, user-driven and run locally on your machine once they&#x27;re built. If you just want your email, Mailspring isn&#x27;t going to force &quot;AI Summaries&quot; or &quot;AI Inbox&quot; features on you. But if you want to see your Lyft spending graphed over time, or the status of all your Christmas deliveries, it can show you in minutes. What would you build from your email?\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937849",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "foldpage-turn-htmlcssjs-into-3d-web-pages-hn",
+    "title": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
+    "shortDescription": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and fai…",
+    "fullDescription": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: https:&#x2F;&#x2F;fold.page This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it. Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future. If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension. Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts. Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://fold.page/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937787",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "write-pure-python-ai-agents-b-trees-and-tcp-windows-in-the-browser-hn",
+    "title": "Write pure-Python AI agents, B+ trees, and TCP windows in the browser",
+    "shortDescription": "Проект «Write pure-Python AI agents, B+ trees, and TCP windows in the browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Write pure-Python AI agents, B+ trees, and TCP windows in the browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://wovi.world/courses",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937774",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "permanent-ai-memory-make-your-ai-recall-every-conversation-verbatim-hn",
+    "title": "Permanent AI Memory: make your AI recall every conversation verbatim",
+    "shortDescription": "Portable, complete, verbatim memory of all of your AI chats available at all times, and fully owned by you. Vibe coded with ChatGPT, but ba…",
+    "fullDescription": "Portable, complete, verbatim memory of all of your AI chats available at all times, and fully owned by you. Vibe coded with ChatGPT, but based on my concepts, thoughts, decisions. Explained on the page.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gafbrain.gaf.nyc",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937495",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "i-matched-sec-filings-for-174-spvs-selling-stakes-in-private-ai-labs-hn",
+    "title": "I matched SEC filings for 174 SPVs selling stakes in private AI labs",
+    "shortDescription": "Проект «I matched SEC filings for 174 SPVs selling stakes in private AI labs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I matched SEC filings for 174 SPVs selling stakes in private AI labs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.boorix.com/research/spv-check/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50937438",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "we-built-an-ml-engineer-agent-that-topped-openais-mle-bench-hn",
+    "title": "We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "shortDescription": "Hi HN, I&#x27;m Eshan, founder &amp; CEO of Impulse AI. We&#x27;ve built an ML agent that does the entire ML lifecycle autonomously. It pre…",
+    "fullDescription": "Hi HN, I&#x27;m Eshan, founder &amp; CEO of Impulse AI. We&#x27;ve built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But we found that if you don&#x27;t have ML experience it&#x27;s not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there&#x27;s no data leakage, and validation is happening correctly among other things. We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run. Please try it and offer feedback! You can get started for free without having to put a credit card. Github link if you want to reproduce: https:&#x2F;&#x2F;github.com&#x2F;impulse-ai&#x2F;mlebench-medals MLE-bench interactive demo: https:&#x2F;&#x2F;mlebench.impulselabs.ai&#x2F;#open&#x2F;1 - Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we&#x27;re not on the official leaderboard - Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn&#x27;t improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro. - Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn&#x27;t support it yet. Deep learning is coming soon :)\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://www.impulselabs.ai/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936869",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "dockazor-a-mac-app-to-run-coding-agents-in-parallel-hn",
+    "title": "Dockazor – a Mac app to run coding agents in parallel",
+    "shortDescription": "Hello HN, I haven&#x27;t been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquir…",
+    "fullDescription": "Hello HN, I haven&#x27;t been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018. Today I want to ask you to try and give feedback on a new project that I have been working on with my co-founder Stefan (same founding team as on Froala). These days we&#x27;ve been working exclusively with coding agents and our entire working flow has changed. For this we created Dockazor, a Mac app where you can run multiple coding agents in parallel, see and manage them all and organise projects. Here are the features that matter most to us and that we use daily: - each session runs an agent&#x27;s own CLI shown as a chat or as its terminal. It works with multiple agents with your own sign-in and subscription and never calls a model API: Claude Code, Codex, OpenCode, Grok Build, or Antigravity - you can run agents in devcontainers and on your own servers over SSH - if two worktrees changed the same line, both get marked before either is merged - merge conflicts can be solved by agents - you can have another agent review the code before you do. You can comment on the agent review, read and comment on the diff, in files and on the preview just like in a code review, and then send the comments back to the building agent - you get notified if an agent is waiting for you - you can use multiple accounts and switch between them - when work becomes complex, a lead agent plans and multiple agents build their part as part of the orchestration feature. They talk on a board that you can read and write to. You can also have different AI models working together - you set up your flows (plan, build, agents review, your check) once and then you can run them on any task - it works with plain git, but you can also start agent sessions directly from GitHub issues and open pull requests from a worktree. Dockazor is built in Dockazor. We made version 1, then used it to build the basics of version 2. Since then we&#x27;ve done all our work inside it for more than two months, Dockazor included. The most amazing thing is that it never crashed and we haven&#x27;t lost a single line of code. We&#x27;ve been using mainly Claude Code to build it and lately we added Astra 6.3 and Neon as part of the review flow. Currently Dockazor is an Electron app built only for Mac, for Apple silicon, macOS 14.4 or later. You can download directly from the website or use: brew install --cask dockazor&#x2F;tap&#x2F;dockazor Dockazor is free unless you make real money with it. That covers personal use, study, side projects and startups before they get any money. Some features for complex projects are free for 14 days, then available only under the Pro license. The app is closed source because we believe that a product should carry the vision of the people who make it. We personally want to continue to use Dockazor and keep the bar high. Windows and Linux versions are coming very soon. Worktrees and branches are plain git, agents are their own CLIs, so your work never depends on us. The only request that gets sent to us is the check for a new app version, no telemetry. I know it&#x27;s not perfect and that it has its limitations, but this app changed the way we work. We are curious to have you take it for a spin and hear your thoughts.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.dockazor.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936654",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "dec-vt220-terminal-emulator-hn",
+    "title": "Dec VT220 Terminal Emulator",
+    "shortDescription": "This has been in development for a long time now; it implements an almost complete DEC VT220 terminal emulator for Linux and Windows includ…",
+    "fullDescription": "This has been in development for a long time now; it implements an almost complete DEC VT220 terminal emulator for Linux and Windows including a dedicated Raspberry Pi 4 &quot;appliance&quot; version. It also includes a man-page version of the complete original manuals. No part of the code was written with AI.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/unknown-technologies/vt220",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936390",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "openspans-open-source-router-for-ai-agent-traces-in-rust-hn",
+    "title": "OpenSpans – Open-source router for AI agent traces, in Rust",
+    "shortDescription": "Hey HN, we&#x27;re Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans (…",
+    "fullDescription": "Hey HN, we&#x27;re Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans ( https:&#x2F;&#x2F;github.com&#x2F;openspans&#x2F;openspans ), an open-source router for agent traces. It&#x27;ll send spans with PII redaction, per-destination sampling&#x2F;filtering, and payload&#x2F;schema mapping to 40+ backends (Langfuse, Braintrust, Datadog, LangSmith, Arize Phoenix, ClickHouse, S3, Kafka, Slack, etc.). Why? We&#x2F;most teams we talked to instrumenting agents bumped into some combination of these issues: • Schema differences: Even when spans arrive as OTLP, every observability&#x2F;eval tool expects different attributes, batch shapes, or auth conventions. • Cost vs. signal: Sending 100% of noisy&#x2F;happy-path traces to expensive per-event or per-GB tools gets pricey fast, while dropping failed tool calls or high-cost runs is even less optimal. • PII &#x2F; prompt leakage: Raw prompts, completions, API keys, emails, or tokens shouldn&#x27;t go to every destination in the same form, but should be hashed&#x2F;stripped. How it&#x27;s put together: • Config &amp; validation: YAML config with ${env:...}, ${file:...}, and ${secret:...} references, plus openspans check (with --probe) and openspans test &lt;span.json&gt; to preview per-destination output before running traffic. • Testing: Real containerized smoke tests against a set of destinations running on the CI. • Written in Rust as a stateless single binary &#x2F; small container image (~28 MB distroless), with bounded in-memory queues, graceful drain on SIGTERM, per-destination queues&#x2F;retries&#x2F;circuit breakers, and Prometheus metrics. What we&#x27;re looking for feedback on: 1. What sampling or filtering rules do you actually wish existed when debugging agent runs? For example: &quot;keeping whole traces if any child span errors or exceeds cost&#x2F;latency&quot; 2. Which LLM&#x2F;APM&#x2F;data sink quirks are the most painful? We personally only used a couple of these, though happy to invest time &amp; energy into making sure that all of them are working well. Repo &amp; quickstart: https:&#x2F;&#x2F;github.com&#x2F;openspans&#x2F;openspans\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://github.com/openspans/openspans",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936318",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "watchdogio-byob-analytics-because-i-got-tired-of-paying-per-event-hn",
+    "title": "watchdog.io ~ BYOB analytics because I got tired of paying per event",
+    "shortDescription": "Hi HN, i&#x27;m Chad. I registered watchdog.io on 2012-10-03 (yes, it&#x27;s been a while). The idea has evolved over the years, and thanks…",
+    "fullDescription": "Hi HN, i&#x27;m Chad. I registered watchdog.io on 2012-10-03 (yes, it&#x27;s been a while). The idea has evolved over the years, and thanks to today&#x27;s tools I can finally share it with the world. With AI making it trivial to spin up dozens of sites, I wanted affordable analytics across all of them. You bring an S3 bucket. We write Parquet files you own. Ingestion still costs money, so I charge by concurrent visitors rather than monthly events. I also built a Mac menu bar app and a CLI with MCP so my coding agents can set up and verify tracking themselves. I plan on expanding to support session replay as well, if you have any ideas or complaints please let me know. BTW: you can install the desktop app via the watchdog cli app\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://watchdog.io/blog/watchdog",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936258",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
+    "slug": "pocketcms-self-hosted-cms-where-ai-fills-the-editor-but-never-saves-hn",
+    "title": "PocketCMS – self-hosted CMS where AI fills the editor but never saves",
+    "shortDescription": "Проект «PocketCMS – self-hosted CMS where AI fills the editor but never saves», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «PocketCMS – self-hosted CMS where AI fills the editor but never saves», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/knz75/PocketCMS",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50936009",
+    "createdAt": "2026-12-17T16:47:17.916Z"
+  },
+  {
     "slug": "my-coding-agents-launch-from-tasks-with-full-context-no-signup-hn",
     "title": "My coding agents launch from tasks with full context (no signup)",
     "shortDescription": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook&#x27;s Reminders app as a task manager, but wit…",
