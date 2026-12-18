@@ -1,5 +1,219 @@
 [
   {
+    "slug": "ai-motion-studio-github",
+    "title": "ai-motion-studio",
+    "shortDescription": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+    "fullDescription": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.\n\nАвтор: gmidave. Найдено в GitHub Trending (AI-тематика). ⭐ 20 звёзд.",
+    "url": "https://x.com/GMIDave",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "coding-agents",
+      "manim",
+      "motion-graphics",
+      "remotion",
+      "threejs",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1501245021",
+    "createdAt": "2026-12-18T11:57:44.686Z"
+  },
+  {
+    "slug": "sutradbembedded-rust-hybrid-vecbm25-dbmcp-server-for-ai-agent-memory-hn",
+    "title": "SutraDB–Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory",
+    "shortDescription": "Проект «SutraDB–Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «SutraDB–Embedded Rust hybrid vec/BM25 DB+MCP server for AI agent memory», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Sam-CodesAI/SutraDB",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50950205",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "extracting-the-library-of-congress-newspapers-hn",
+    "title": "Extracting the Library of Congress' Newspapers",
+    "shortDescription": "Hello HN, This is a followup to my post from 7 months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47984614 I&#x27;ve still bee…",
+    "fullDescription": "Hello HN, This is a followup to my post from 7 months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47984614 I&#x27;ve still been cracking away at extracting old newspapers. I learned a lot from the first attempt, and the feedback from this community was invaluable. The major update and reason for this post is that SNEWPapers has moved away from search box land and is now a fully fledged LLM integration. You can find us now in the official Claude &amp; ChatGPT plugin directories, which turn your AI into a historical researcher. It&#x27;s free to try and play around and see if you like it. I&#x27;ve tried my best to reduce the friction, you just sign up and get free tokens to play around immediately. Other updates: I&#x27;ve improved the taxonomy and I believe the segmentation is now possibly the most accurate in the world. I&#x27;ve done some analysis about that, comparing example issues across decades with some open source code if anyone wants to dive that deep: https:&#x2F;&#x2F;snewpapers.com&#x2F;blog&#x2F;snewpapers-vs-american-stories . Also some info about the taxonomy and overall process here: https:&#x2F;&#x2F;snewpapers.com&#x2F;snewpapers-difference I&#x27;m at a steady state now, adding on average 3,000 pages a day into the index, and you can track the live progress: https:&#x2F;&#x2F;snewpapers.com&#x2F;ca-progress Someone asked last time if I could use clustering to find the most interesting stories through time, so I built that: https:&#x2F;&#x2F;snewpapers.com&#x2F;blog&#x2F;decade-by-decade There&#x27;s another example of research that would be impossible without these tools: https:&#x2F;&#x2F;snewpapers.com&#x2F;blog&#x2F;people-who-died Looking forward to any feedback, and I&#x27;ll be around all day to answer any questions\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://snewpapers.com/connect",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50949810",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "zero-dep-clibrowser-audit-for-ai-agent-retry-and-failed-trace-spend-hn",
+    "title": "Zero-dep CLI/browser audit for AI agent retry and failed-trace spend",
+    "shortDescription": "Проект «Zero-dep CLI/browser audit for AI agent retry and failed-trace spend», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Zero-dep CLI/browser audit for AI agent retry and failed-trace spend», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://norynta.github.io/agent-cost-audit/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50949741",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "xteam-a-task-board-where-the-devs-are-ai-agents-hn",
+    "title": "XTeam – A task board where the devs are AI agents",
+    "shortDescription": "Проект «XTeam – A task board where the devs are AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «XTeam – A task board where the devs are AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/odosui/xteam/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50949621",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "long-term-memory-for-ai-agents-in-70-mb-of-ram-go-port-of-hindsight-hn",
+    "title": "Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+    "shortDescription": "Проект «Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/nkopylov/hindsight-go-port/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50949571",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "interactive-map-of-whos-funding-whom-in-ai-boom-rabbit-hole-goes-deep-hn",
+    "title": "Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "shortDescription": "Проект «Interactive map of who's funding whom in AI boom. Rabbit hole goes deep», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Interactive map of who's funding whom in AI boom. Rabbit hole goes deep», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 12 баллов.",
+    "url": "https://valuationvertigo.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50949528",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "wisetom-a-personal-tutor-that-helps-you-learn-and-remember-anything-hn",
+    "title": "WiseTom, a personal tutor that helps you learn and remember anything",
+    "shortDescription": "Hi HN, I&#x27;m Tim, and I&#x27;ve been building WiseTom over this year. While the world races to make machines smarter, I&#x27;ve been thi…",
+    "fullDescription": "Hi HN, I&#x27;m Tim, and I&#x27;ve been building WiseTom over this year. While the world races to make machines smarter, I&#x27;ve been thinking a lot about how we can make people more capable. Ask anything today and something will give you an answer in seconds. But an answer you read isn&#x27;t something you know, and something you know isn&#x27;t yet something you can do; also, personally, it is never a good way to learn for me in apps like ChatGPT. You read a book, you get the idea, and then never do anything about it. A week later, you couldn&#x27;t explain what you read to a friend. (Happens to me all the time...) I&#x27;m building WiseTom to fill that gap. The idea is simple, but hard to execute and I hope to get feedback on how to do better here. Basically, everyone should have access to a great personal tutor. Someone who knows where you stand, notices what you miss, explains things differently when you struggle, and brings you back to earlier ideas before you forget them. Tell WiseTom what you want to learn. It could be game theory, negotiating a higher salary, becoming a better manager, or understanding why the Moon changes shape (a curiosity) so you can explain it to your daughter. It builds a course around your goal, teaches you through interactive lessons, checks your understanding and helps you practise what you&#x27;ve learned. One of the things I&#x27;ve spent a lot of time thinking about is when a tutor should give you an answer and when it should let you struggle a little first. So I have been making it more proactive to help as much as possible in a personalised way. Even when machines can do almost anything for us, there will be things we want to do ourselves, and people we want to become. That&#x27;s why I&#x27;m building this. (for your first brain!) It&#x27;s free to start, and you can try it without creating an account. Available on both iPhone and Android. I&#x27;d love to hear from anyone who&#x27;s tried learning something with an AI tutor. Where did it fall short for you? We&#x27;ll move quickly to make improvements based on your feedback. Happy to answer questions about how it&#x27;s built, too.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://wisetom.com/practice/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50948957",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "ai-tank-arena-free-online-tank-game-vs-ai-bots-hn",
+    "title": "AI Tank Arena – Free Online Tank Game vs. AI Bots",
+    "shortDescription": "Проект «AI Tank Arena – Free Online Tank Game vs. AI Bots», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Tank Arena – Free Online Tank Game vs. AI Bots», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aitankarena.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50948772",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "codesculpt-3d-modelling-for-ai-agents-in-46-mb-instead-of-blender-hn",
+    "title": "CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender",
+    "shortDescription": "Проект «CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CodeSculpt – 3D modelling for AI agents in 4.6 MB instead of Blender», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/AmChuri/codesculpt",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50948762",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "local-ai-assistant-blueprint-build-one-on-your-own-pc-hn",
+    "title": "Local AI assistant blueprint – build one on your own PC",
+    "shortDescription": "Проект «Local AI assistant blueprint – build one on your own PC», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Local AI assistant blueprint – build one on your own PC», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50948491",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "magic-of-spell-word-meta-information-natural-abstraction-hn",
+    "title": "Magic of Spell-Word \"Meta-Information\" (Natural Abstraction)",
+    "shortDescription": "I found a spell-word and I&#x27;m sure that it&#x27;s one of the most foundational Natural Abstractions. my claim: we all, all around the w…",
+    "fullDescription": "I found a spell-word and I&#x27;m sure that it&#x27;s one of the most foundational Natural Abstractions. my claim: we all, all around the world, still don&#x27;t understand full meaning of the words we use. What do you think, guys, those of you who read this article? How can we use it in the AI Industry?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://real-egor.wtf/meta-information.html",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50947856",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
+    "slug": "i-created-an-automated-ai-builder-that-updates-itself-hn",
+    "title": "I created an automated AI builder that updates itself",
+    "shortDescription": "Please share feedback you&#x27;d like to see. Happy to share code with you in exchange for advice and best practices. Thank you for checkin…",
+    "fullDescription": "Please share feedback you&#x27;d like to see. Happy to share code with you in exchange for advice and best practices. Thank you for checking it out.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://forge-independent.netly.workers.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50947774",
+    "createdAt": "2026-12-18T11:57:44.347Z"
+  },
+  {
     "slug": "github-wiki-generator-github",
     "title": "github-wiki-generator",
     "shortDescription": "GitHub Wiki Generator is a documentation tool that parses repository code, comments, commits, or markdown files to build structured, interl…",
