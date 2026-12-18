@@ -1,5 +1,85 @@
 [
   {
+    "slug": "aitopsy-verify-coding-agent-claims-against-tool-results-hn",
+    "title": "Aitopsy, verify coding-agent claims against tool results",
+    "shortDescription": "Проект «Aitopsy, verify coding-agent claims against tool results», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Aitopsy, verify coding-agent claims against tool results», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/jfmaes/aitopsy",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50957081",
+    "createdAt": "2026-12-18T21:17:07.054Z"
+  },
+  {
+    "slug": "peeky-real-time-ai-assistant-for-meetings-no-bot-joins-the-call-hn",
+    "title": "Peeky – Real-time AI assistant for meetings, no bot joins the call",
+    "shortDescription": "Проект «Peeky – Real-time AI assistant for meetings, no bot joins the call», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Peeky – Real-time AI assistant for meetings, no bot joins the call», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://thepeeky.com/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50956665",
+    "createdAt": "2026-12-18T21:17:07.054Z"
+  },
+  {
+    "slug": "ocr-arena-the-fastest-way-to-benchmark-ocr-hn",
+    "title": "OCR Arena, the fastest way to benchmark OCR",
+    "shortDescription": "Проект «OCR Arena, the fastest way to benchmark OCR», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «OCR Arena, the fastest way to benchmark OCR», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://www.ocrarena.ai",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50955089",
+    "createdAt": "2026-12-18T21:17:07.054Z"
+  },
+  {
+    "slug": "i-spent-1000-h-making-an-ai-that-doesnt-suck-up-to-you-meet-sana-hn",
+    "title": "I spent 1000 h making an AI that doesn't suck up to you. Meet SANA",
+    "shortDescription": "Проект «I spent 1000 h making an AI that doesn't suck up to you. Meet SANA», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I spent 1000 h making an AI that doesn't suck up to you. Meet SANA», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://knowthyself.page/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50954859",
+    "createdAt": "2026-12-18T21:17:07.054Z"
+  },
+  {
+    "slug": "pixel-router-one-api-for-image-and-video-models-across-8-providers-hn",
+    "title": "Pixel Router, one API for image and video models across 8 providers",
+    "shortDescription": "Проект «Pixel Router, one API for image and video models across 8 providers», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Pixel Router, one API for image and video models across 8 providers», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://pixelrouter.ai",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50954853",
+    "createdAt": "2026-12-18T21:17:07.054Z"
+  },
+  {
     "slug": "fcode-github",
     "title": "fcode",
     "shortDescription": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
