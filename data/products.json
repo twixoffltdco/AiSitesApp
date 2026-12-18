@@ -1,5 +1,165 @@
 [
   {
+    "slug": "perplexity-github",
+    "title": "perplexity",
+    "shortDescription": "Perplexity CLI: Computer in your terminal",
+    "fullDescription": "Perplexity CLI: Computer in your terminal\n\nАвтор: perplexityai. Найдено в GitHub Trending (AI-тематика). ⭐ 11 звёзд.",
+    "url": "https://www.perplexity.ai",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "cli",
+      "developer-tools",
+      "perplexity",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1499789072",
+    "createdAt": "2026-12-18T00:12:25.384Z"
+  },
+  {
+    "slug": "engram-mind-github",
+    "title": "engram-mind",
+    "shortDescription": "Brain-like memory for AI coding agents via mcp. Uses about 1/12 of the tokens reading full md files would use. ",
+    "fullDescription": "Brain-like memory for AI coding agents via mcp. Uses about 1/12 of the tokens reading full md files would use. \n\nАвтор: beelito. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://beelito.github.io/engram-mind/",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "ai-memory",
+      "ai-memory-bank",
+      "ai-memory-layer",
+      "ai-memory-management",
+      "ai-memory-system",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1499781244",
+    "createdAt": "2026-12-18T00:12:25.384Z"
+  },
+  {
+    "slug": "awesome-cad-agent-github",
+    "title": "awesome-cad-agent",
+    "shortDescription": "Curated AI agents, tools, file formats, and research for automating hardware design (MCAD, ECAD, PCB)",
+    "fullDescription": "Curated AI agents, tools, file formats, and research for automating hardware design (MCAD, ECAD, PCB)\n\nАвтор: pando-ai-labs. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/pando-ai-labs/awesome-cad-agent",
+    "category": "ai-tool",
+    "tags": [
+      "agents",
+      "ai",
+      "awesome-list",
+      "cad",
+      "eda",
+      "hardware",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1498747814",
+    "createdAt": "2026-12-18T00:12:25.384Z"
+  },
+  {
+    "slug": "dotplane-sql-editor-with-built-in-data-analysis-hn",
+    "title": "Dotplane, SQL editor with built-in data analysis",
+    "shortDescription": "Проект «Dotplane, SQL editor with built-in data analysis», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Dotplane, SQL editor with built-in data analysis», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://dotplane.ai/app",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50944071",
+    "createdAt": "2026-12-18T00:12:25.297Z"
+  },
+  {
+    "slug": "sofatofu-a-crm-not-designed-for-humans-hn",
+    "title": "Sofatofu, a CRM not designed for humans",
+    "shortDescription": "Late August this year my partner and I started wondering whether a tool designed for agents would be fundamentally different than the same…",
+    "fullDescription": "Late August this year my partner and I started wondering whether a tool designed for agents would be fundamentally different than the same tool designed for humans. We don&#x27;t have an answer yet, but we started building one, a CRM, to find out. So far we&#x27;ve learned that there are features you can afford assuming an AI-first experience (forcing a read before a write, asking for a reason for every write) which would be completely unreasonable for humans, because they add friction. At the same time, there are things you cannot afford for agents, like APIs that return without limits or pagination, or documentation that is client rendered. We also designed it to be token frugal: fewer tokens, or smaller models for the same result, which means cheaper if you pay per API consumption, or less footprint on your hourly&#x2F;weekly limits. A ledger and audit logs become first-class citizens, and every change the agent makes needs a reason. Honestly, I&#x27;d love to know if anyone here is also building tools for agents, and if you&#x27;re doing things you wouldn&#x27;t reasonably do if the same tool was for humans instead. And of course, I&#x27;d love feedback on Sofatofu if you take the time to try it.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://sofatofu.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50943964",
+    "createdAt": "2026-12-18T00:12:25.297Z"
+  },
+  {
+    "slug": "a-free-starter-kit-for-getting-real-use-from-ai-at-work-no-coding-hn",
+    "title": "A free starter kit for getting real use from AI at work (no coding)",
+    "shortDescription": "Проект «A free starter kit for getting real use from AI at work (no coding)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A free starter kit for getting real use from AI at work (no coding)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aiautomationforbeginners.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50943866",
+    "createdAt": "2026-12-18T00:12:25.298Z"
+  },
+  {
+    "slug": "remote-mcp-server-for-us-stock-data-sec-insiders-filings-screener-hn",
+    "title": "Remote MCP server for US stock data (SEC insiders, filings, screener)",
+    "shortDescription": "Проект «Remote MCP server for US stock data (SEC insiders, filings, screener)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Remote MCP server for US stock data (SEC insiders, filings, screener)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://raspberrytrades.com/ai",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50943820",
+    "createdAt": "2026-12-18T00:12:25.298Z"
+  },
+  {
+    "slug": "i-made-a-daily-game-where-the-answer-is-alphabetically-between-2-words-hn",
+    "title": "I made a daily game where the answer is alphabetically between 2 words",
+    "shortDescription": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this…",
+    "fullDescription": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here. The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It&#x27;s basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds. Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I&#x27;m mostly a backend engineer, not good with frontend).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://wordgap.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50943180",
+    "createdAt": "2026-12-18T00:12:25.298Z"
+  },
+  {
+    "slug": "remember-draw-something-i-loved-it-so-i-brought-it-back-hn",
+    "title": "Remember Draw Something? I loved it, so I brought it back",
+    "shortDescription": "Hey HN, remember Draw Something? Back in 2012 half of my friends were playing it. And I just LOVED how simple and addictive it was. Right n…",
+    "fullDescription": "Hey HN, remember Draw Something? Back in 2012 half of my friends were playing it. And I just LOVED how simple and addictive it was. Right now everybody is building these fat 3D games with AI. I wanted the opposite: something super simple that I can play with my friends on the go and even with my kids. So I did. No install, no app, no account. My son posted it in the family chat and grandma and grandpa just started playing. Didn&#x27;t ask a single question. That was the moment I knew this kind of game still has potential, even more than 10 years later. &quot;Rat mal&quot; is German for &quot;take a guess&quot;, and &quot;mal&quot; also means &quot;draw!&quot;. Guess and draw in two words. Would love to hear what you think.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ratmal.app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50942582",
+    "createdAt": "2026-12-18T00:12:25.298Z"
+  },
+  {
     "slug": "do-weather-forecast-hit-how-compute-changed-landscape-hn",
     "title": "Do weather forecast hit? How compute changed landscape",
     "shortDescription": "Проект «Do weather forecast hit? How compute changed landscape», опубликован сообществом Hacker News.",
