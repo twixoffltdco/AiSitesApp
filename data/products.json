@@ -1,5 +1,59 @@
 [
   {
+    "slug": "zerokit-github",
+    "title": "ZeroKit",
+    "shortDescription": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+    "fullDescription": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.\n\nАвтор: OskarGroth. Найдено в GitHub Trending (AI-тематика). ⭐ 16 звёзд.",
+    "url": "https://oskargroth.com/blog/zerokit-metal-ui",
+    "category": "ai-tool",
+    "tags": [
+      "accessibility",
+      "ai",
+      "appkit",
+      "ios",
+      "macos",
+      "metal",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1502519581",
+    "createdAt": "2026-12-19T22:45:29.089Z"
+  },
+  {
+    "slug": "pii-detector-mit-licensed-model-for-redacting-personal-data-hn",
+    "title": "PII Detector – MIT-licensed model for redacting personal data",
+    "shortDescription": "Проект «PII Detector – MIT-licensed model for redacting personal data», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «PII Detector – MIT-licensed model for redacting personal data», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50970455",
+    "createdAt": "2026-12-19T22:45:30.823Z"
+  },
+  {
+    "slug": "veriline-soc-approval-and-llm-gateway-attestation-for-ai-code-hn",
+    "title": "VeriLine – SoC Approval and LLM gateway attestation for AI code",
+    "shortDescription": "Проект «VeriLine – SoC Approval and LLM gateway attestation for AI code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «VeriLine – SoC Approval and LLM gateway attestation for AI code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://veriline.org",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50969600",
+    "createdAt": "2026-12-19T22:45:30.823Z"
+  },
+  {
     "slug": "generate-clip-art-word-posters-from-2005-hn",
     "title": "Generate clip-art word posters from 2005",
     "shortDescription": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. How…",
