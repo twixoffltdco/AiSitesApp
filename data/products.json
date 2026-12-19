@@ -1,5 +1,123 @@
 [
   {
+    "slug": "perk-radar-github",
+    "title": "Perk-Radar",
+    "shortDescription": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration aler…",
+    "fullDescription": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alerts.\n\nАвтор: k48561276-a11y. Найдено в GitHub Trending (AI-тематика). ⭐ 24 звёзд.",
+    "url": "https://k48561276-a11y.github.io/Perk-Radar/",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "ai-tools",
+      "chatgpt",
+      "deals",
+      "developer-tools",
+      "free-api",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1501676282",
+    "createdAt": "2026-12-19T11:28:32.253Z"
+  },
+  {
+    "slug": "ottu-a-mac-clipboard-manager-that-redacts-secrets-pasted-into-ai-apps-hn",
+    "title": "Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps",
+    "shortDescription": "Проект «Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ottu – a Mac clipboard manager that redacts secrets pasted into AI apps», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aruvisoft.in/ottu",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50963882",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
+    "slug": "the-open-source-alternative-for-open-ai-skydive-powered-by-cua-driver-hn",
+    "title": "The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+    "shortDescription": "Проект «The Open Source Alternative for Open AI Skydive Powered by Cua Driver», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «The Open Source Alternative for Open AI Skydive Powered by Cua Driver», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/elreco/opendive",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50963623",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
+    "slug": "breach-a-social-media-platform-for-humpback-whales-hn",
+    "title": "Breach – a social media platform for humpback whales",
+    "shortDescription": "Breach turns real humpback sightings into a mock Strava called https:&#x2F;&#x2F;risa.breach.blue , mock Polarsteps called https:&#x2F;&#x2…",
+    "fullDescription": "Breach turns real humpback sightings into a mock Strava called https:&#x2F;&#x2F;risa.breach.blue , mock Polarsteps called https:&#x2F;&#x2F;wake.breach.blue and real Bluesky posts https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales The idea came to me when I heard about https:&#x2F;&#x2F;happywhale.com , a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were breached ? On the other hand, we share a large amount of personal info on social media. https:&#x2F;&#x2F;breach.blue is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters. In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan... Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks. The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap. Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post. Special shout-out to https:&#x2F;&#x2F;happywhale.com for giving me the green light for this, https:&#x2F;&#x2F;www.gbif.org and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown. You can read more over here https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach if you want to have some more background info about the project.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://breach.blue",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50963575",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
+    "slug": "ctrlwhy-see-why-a-line-of-code-exists-before-an-ai-agent-deletes-it-hn",
+    "title": "Ctrl+Why – see why a line of code exists before an AI agent deletes it",
+    "shortDescription": "Проект «Ctrl+Why – see why a line of code exists before an AI agent deletes it», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ctrl+Why – see why a line of code exists before an AI agent deletes it», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ctrlwhy.web.app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50963479",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
+    "slug": "control-ai-agents-on-your-mac-with-iphone-hn",
+    "title": "Control AI agents on your Mac with iPhone",
+    "shortDescription": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to…",
+    "fullDescription": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go. Started initially with screen sharing, then added terminals, the now 2-way audio sync to command Skydive when I&#x27;m out. Data transfer is encrypted two ways and on local network only. Use tailscale to connect it from anywhere. Lmk what you think!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://www.macremote.io",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50962952",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
+    "slug": "measuring-ai-in-stock-photo-search-with-two-result-counts-hn",
+    "title": "Measuring AI in stock photo search with two result counts",
+    "shortDescription": "Проект «Measuring AI in stock photo search with two result counts», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Measuring AI in stock photo search with two result counts», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/inoion/synthetic-stock-index",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50962740",
+    "createdAt": "2026-12-19T11:28:32.192Z"
+  },
+  {
     "slug": "spec-hint-160-token-rule-to-calibrate-model-size-x-reasoning-effort-hn",
     "title": "Spec-hint – ~160-token rule to calibrate Model Size x Reasoning Effort",
     "shortDescription": "Проект «Spec-hint – ~160-token rule to calibrate Model Size x Reasoning Effort», опубликован сообществом Hacker News.",
