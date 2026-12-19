@@ -1,5 +1,155 @@
 [
   {
+    "slug": "ai-stocks-github",
+    "title": "ai-stocks",
+    "shortDescription": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuatio…",
+    "fullDescription": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuation with explainable factor scores from a bundled snapshot CSV.\n\nАвтор: vunokfertoas. Найдено в GitHub Trending (AI-тематика). ⭐ 10 звёзд.",
+    "url": "https://vunokfertoas.github.io/ai-stocks/",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "ai-stocks",
+      "cli",
+      "dow-jones",
+      "fintech",
+      "hang-seng-index",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1502507609",
+    "createdAt": "2026-12-19T00:47:58.854Z"
+  },
+  {
+    "slug": "ronce-agent-ready-open-source-infra-inventory-and-dependency-map-hn",
+    "title": "Ronce – Agent-ready open-source infra inventory and dependency map",
+    "shortDescription": "Проект «Ronce – Agent-ready open-source infra inventory and dependency map», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ronce – Agent-ready open-source infra inventory and dependency map», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/tirai-ai/ronce",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50959499",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "ai-music-self-hosted-studio-hn",
+    "title": "AI Music Self Hosted Studio",
+    "shortDescription": "I know there are already a million AI music generators but this one is self hosted and works pretty well. I had fun with it I hope someone…",
+    "fullDescription": "I know there are already a million AI music generators but this one is self hosted and works pretty well. I had fun with it I hope someone else does too. I built in the models expectations as the model creator pages are a bit scattered on details. That way you can start right away. Nvidia Only, sorry. Despite the names I find the &quot;diverse&quot; model tends to stick more strongly to the genre. The &quot;Balance&quot; model tends to be a bid more broad in its interpretations. Full Credit to Model Creator(I did not make the models). https:&#x2F;&#x2F;huggingface.co&#x2F;longyu1315 Authors Examples Page: https:&#x2F;&#x2F;huggingface.co&#x2F;spaces&#x2F;longyu1315&#x2F;king-preview-showca... Vibe coded with SubQ Savant 1.4\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/citizenadam/kingbalancemusic",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50958682",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "local-ai-terminal-tools-over-llamacpp-and-markdown-knowledge-hn",
+    "title": "Local AI terminal tools over llama.cpp and Markdown knowledge",
+    "shortDescription": "Проект «Local AI terminal tools over llama.cpp and Markdown knowledge», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Local AI terminal tools over llama.cpp and Markdown knowledge», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50958671",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "autoinsurancebench-22-score-from-muse-instinct-hark-hn",
+    "title": "AutoInsuranceBench – 22% score from Muse, Instinct, Hark",
+    "shortDescription": "AI assistants should be able to buy you home &amp; auto insurance - so we built a benchmark to measure how good they are at it. One reason…",
+    "fullDescription": "AI assistants should be able to buy you home &amp; auto insurance - so we built a benchmark to measure how good they are at it. One reason this is hard is that insurance carriers often do not want to make prices available to customers! The biggest carriers with the best brands see price comparison as a threat. Furthermore, it costs carriers money to price your insurance - because they need to buy reports from the DMV for up to $20. We need much better infrastructure to make this customer experience real - which is what we&#x27;re building at https:&#x2F;&#x2F;go-foresee.com&#x2F; .\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://go-foresee.com/blog/autoinsurancebench",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50958495",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "distribution-factory-manage-ad-campaigns-from-claude-code-or-codex-hn",
+    "title": "Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+    "shortDescription": "Hi HN, I&#x27;m Saad the CEO and founder of TelosPlatforms and AI infrastructure company. We built Distribution Factory at Telos because we…",
+    "fullDescription": "Hi HN, I&#x27;m Saad the CEO and founder of TelosPlatforms and AI infrastructure company. We built Distribution Factory at Telos because we REALLY didn&#x27;t like doing marketing. Its an agentic CMO who will handle all your performance marketing, AEO and competitor research Key features - Connect ad accounts via MCP - Aggregate and let your AI agent analyze marketing data like a data scientist - Review thousands of competitor ads - Automatically generate ads with accompanying landing pages based on what performs - Generate Images&#x2F;Videos for ads in claude - Build out your AEO&#x2F;GEO and backlinking - Just give it a budget and it&#x27;ll do everything for you! - Also free! (Uses your Claude&#x2F;Codex subscription) There are tools that exist but you have to spend $1000s of dollars for what is a thin application on top of a model. If you have a subscription or access to startup credits, it makes no sense to pay for those tools Our hypothesis is that outbound will saturate as AI SDRs become more prevalent and our inboxes get clogged up so inbound will become more important in 2027. Hope this helps!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://telosplatforms.com/products/distribution-factory",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50958480",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "metarank-metacritic-for-electronic-goods-with-search-driven-by-jev-hn",
+    "title": "Metarank – metacritic for electronic goods, with search driven by Jev",
+    "shortDescription": "I recently bought earbuds and spent a couple of hours reading review sites. Many of these sites have &#x27;best headphone&#x27; lists but t…",
+    "fullDescription": "I recently bought earbuds and spent a couple of hours reading review sites. Many of these sites have &#x27;best headphone&#x27; lists but they&#x27;re not necessarily best for what I care about. It inspired me to build metarank, which gathers together expert reviews like metacritic, and then weights the feature scores based on the search. I also wanted an opportunity to try out a decision model[1] to see what they are capable of. How it works: 1. For each product category an LLM reads a bunch of reviews across sites and compiles a list of category features 2. An LLM reads each review and scores each feature and extracts a quote to show as evidence for that score 3. Two Jev calls run per search: one chooses the category, and the second weighs the features and applies filters The search works pretty well for most kinds of query but there are a couple of limitations: - Not all the data about a product is available so if you ask for &#x27;pink headphones&#x27; you&#x27;ll just get results for headphones - Negatives don&#x27;t work reliably. e.g. &#x27;gaming headset with no mic&#x27; can still include results with microphones LLMs can handle the second limitation quite easily so if you want to use metarank with your own agents try this prompt: Use https:&#x2F;&#x2F;metarank.co&#x2F;llms.txt to help me buy a Christmas present. Tell me what product categories I can choose from and ask for my requirements Overall I&#x27;m impressed by how easy it was to use a decision model and how good the results are with relatively low effort Let me know what you think, and if you find any searches that are really bad, or any product categories you&#x27;d like me to add [1] https:&#x2F;&#x2F;typesafe.ai&#x2F;blog&#x2F;introducing-system-one-models-and-j... https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49717558\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://metarank.co/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50957742",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "rumio-assets-the-physics-layer-for-sim-ready-objects-hn",
+    "title": "Rumio Assets, the physics layer for SIM-ready objects",
+    "shortDescription": "Meet your AI physicist. Rumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumi…",
+    "fullDescription": "Meet your AI physicist. Rumio Assets brings everyday objects to life for simulation. Start with a description, photo, or 3D model, and Rumio helps bring your object to life with interactive physics for robot simulation. Built for researchers, developers, and anyone working to bring intelligent machines into the real world.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tryrumio.com/assets",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50957728",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
+    "slug": "niblings-a-voice-ai-agent-like-muse-charm-running-on-a-29-puck-hn",
+    "title": "Niblings – a voice AI agent like Muse Charm, running on a $29 puck",
+    "shortDescription": "Проект «Niblings – a voice AI agent like Muse Charm, running on a $29 puck», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Niblings – a voice AI agent like Muse Charm, running on a $29 puck», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://bloodynora.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50957440",
+    "createdAt": "2026-12-19T00:47:58.669Z"
+  },
+  {
     "slug": "aitopsy-verify-coding-agent-claims-against-tool-results-hn",
     "title": "Aitopsy, verify coding-agent claims against tool results",
     "shortDescription": "Проект «Aitopsy, verify coding-agent claims against tool results», опубликован сообществом Hacker News.",
