@@ -1,5 +1,197 @@
 [
   {
+    "slug": "generate-clip-art-word-posters-from-2005-hn",
+    "title": "Generate clip-art word posters from 2005",
+    "shortDescription": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. How…",
+    "fullDescription": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM. However, the posters look like they were made 20 years ago. The clip-art it uses is pre-ai.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://postermaker2000.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50968596",
+    "createdAt": "2026-12-19T19:55:17.550Z"
+  },
+  {
+    "slug": "nebula-an-embeddable-microvm-and-container-runtime-for-desktop-apps-hn",
+    "title": "Nebula – an embeddable MicroVM and container runtime for desktop apps",
+    "shortDescription": "Hi HN, I&#x27;m sharing a project that I made a few months ago that has gotten some traction due to an gaming app I released on top of it.…",
+    "fullDescription": "Hi HN, I&#x27;m sharing a project that I made a few months ago that has gotten some traction due to an gaming app I released on top of it. I think that the gaming app is fun, but the interesting portion for the HN audience is the infrastructure that made it possible - nebula. Nebula is a way for apps to embed a microvm and a minimal container runtime into their electron or native desktop apps. Think &quot;use containers in your app without having to tell users anything about installing Docker, Podman, or Rancher&quot;. This allows you to do things like run a database inside of a linux container, run multiple web servers in their own independent containers across Mac, Windows, and Linux machines with the same code running on each of them. I have tested this with an Electron app embedding a gaming server + client infrastructure for an old MMO and it worked exceedingly well for non-technical users to get a multiple container system up and running on their own machines seamlessly. I had originally built nebula to enable safe AI agents running locally on a developer machine instead of in my kubernetes cluster, but realized that it could have a lot more use cases as well (like the gaming one). I hadn&#x27;t publicized it as much as other projects built on top of it, but thought that the infrastructure might be interesting for HN to know about. Nebula itself is an infrastructure project and is MIT licensed. I think that the closest project to it is smolvm, but when I built nebula, smolvm wasn&#x27;t doing anything to also support docker &amp; kubernetes work. Nebula integrates a rust rewrite of the a container daemon and &quot;slim&quot; rust versions of the client docker and kubectl clis - you are also free to use the standard docker and kubectl client clis, but that adds about 100MB to the build size for little benefit from my experience. Feel free to give feedback about the project or ask about how I faced the most interesting bug in my career while working on this project (AMD vs Intel x86-64 VM timer differences).\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Flux159/nebula",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50968272",
+    "createdAt": "2026-12-19T19:55:17.550Z"
+  },
+  {
+    "slug": "guise-a-profile-switcher-for-claude-code-codex-and-other-cli-tools-hn",
+    "title": "Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+    "shortDescription": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a doze…",
+    "fullDescription": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I cd into a project. Guise can also facilitate sharing of skills, AGENTS.md&#x2F;CLAUDE.md files, and more, and leverages existing configuration management regimes like gcloud configurations, etc.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://guise.nightmode.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50968169",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "guess-what-ais-think-party-game-hn",
+    "title": "Guess What AI's Think – Party Game",
+    "shortDescription": "We asked 27 frontier AIs a bunch of questions and you get points by guessing how they answered them. Like Family Feud but we survey AIs ins…",
+    "fullDescription": "We asked 27 frontier AIs a bunch of questions and you get points by guessing how they answered them. Like Family Feud but we survey AIs instead. Fun party game you can play on your phone solo, with others, or cast it to a TV. In person or remote. Free and fun! I made this after having a debate with my fiancé about how an AI would answer and it’s been spreading around my social circle! Let me know what you think! Coming soon to Apple TV, Roku, etc.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://superdupersays.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50968092",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "aura-v030-deterministic-zero-network-guard-for-ai-agents-npm-hn",
+    "title": "Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+    "shortDescription": "Проект «Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/kate8382/AURA",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50968071",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "chicane-a-proxy-that-answers-ai-pentest-agents-with-fake-secrets-hn",
+    "title": "Chicane, a proxy that answers AI pentest agents with fake secrets",
+    "shortDescription": "Проект «Chicane, a proxy that answers AI pentest agents with fake secrets», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Chicane, a proxy that answers AI pentest agents with fake secrets», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/manifold-security/chicane",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50967734",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "six-llms-play-tournament-chess-with-a-clock-3020-format-hn",
+    "title": "Six LLMs play tournament chess with a clock (30+20 format)",
+    "shortDescription": "Проект «Six LLMs play tournament chess with a clock (30+20 format)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Six LLMs play tournament chess with a clock (30+20 format)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aichesschampionship.com/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50967396",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "a-gym-for-our-brains-hn",
+    "title": "A Gym for Our Brains",
+    "shortDescription": "It feels like I’m thinking less and less the more I use AI. We invented gyms when machines took over much of our physical labor. Similarly,…",
+    "fullDescription": "It feels like I’m thinking less and less the more I use AI. We invented gyms when machines took over much of our physical labor. Similarly, I wanted to build a daily puzzle to continue exercising our brain. Today’s question: what’s the next date after today where all 8 digits are different? (DD&#x2F;MM&#x2F;YYYY)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://thebackpage.vercel.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50966932",
+    "createdAt": "2026-12-19T19:55:17.551Z"
+  },
+  {
+    "slug": "pieria-open-source-museum-art-for-any-screen-no-subscription-hn",
+    "title": "Pieria – Open-source museum art for any screen, no subscription",
+    "shortDescription": "Demo: https:&#x2F;&#x2F;demo.pieria.org Video: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=ps1z6XsLLRI This started several months ago w…",
+    "fullDescription": "Demo: https:&#x2F;&#x2F;demo.pieria.org Video: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=ps1z6XsLLRI This started several months ago when I was researching digital art frames. I found a lot of paywalled proprietary junk, often expecting a monthly fee to display what was basically public domain artwork. So I built Pieria. - Works with any screen, including e-ink. Did a ton of testing with an e-ink spectra 6 13.3&quot; to get it dialed in. - 2800-ish public domain artworks to download and after that, they&#x27;re yours. (some coolness like the entire Audubon Birds of North America, and all the classics and masterpieces you&#x27;d expect. - Nothing on my side needs to work for this to be self contained, and the only thing that dials back to me for anything is to retrieve the collections (and GH for the code). Once the art is on there, it works entirely offline. - I was a stickler about ensuring to include crops, both portrait and landscape for every work, and a set focal point and placard for everything - AI: Yep Claude wrote most of the code AND assisted with the crops, focal points, and placards (too many passes to count) for every work. - Needs 4 or 8GB RAM to run on a pi (as an all in one) - Not HTTPS by default, so not something you want to host on the Internet or public LAN, anyone could change the artwork\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/pieria-art/Pieria",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50966836",
+    "createdAt": "2026-12-19T19:55:17.552Z"
+  },
+  {
+    "slug": "weeknights-a-meal-planner-your-agent-can-use-hn",
+    "title": "Weeknights – A meal planner your agent can use",
+    "shortDescription": "Weeknights is a recipe book and meal planner that connects to your existing AI agent. It provides structure for your agent to store meals,…",
+    "fullDescription": "Weeknights is a recipe book and meal planner that connects to your existing AI agent. It provides structure for your agent to store meals, build your grocery list, print nice recipe pages that are formatted well. And be a toolkit for your agent to successfully help you plan meals.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://weeknights.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50966623",
+    "createdAt": "2026-12-19T19:55:17.552Z"
+  },
+  {
+    "slug": "myenhancer-ai-photo-enhancer-with-daily-free-credits-hn",
+    "title": "MyEnhancer – AI photo enhancer with daily free credits",
+    "shortDescription": "Проект «MyEnhancer – AI photo enhancer with daily free credits», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «MyEnhancer – AI photo enhancer with daily free credits», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://myenhancer.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50966447",
+    "createdAt": "2026-12-19T19:55:17.552Z"
+  },
+  {
+    "slug": "a-webgpu-ebru-marbling-bath-that-paints-your-photos-onto-gift-wrap-hn",
+    "title": "A WebGPU Ebru marbling bath that paints your photos onto gift wrap",
+    "shortDescription": "I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In…",
+    "fullDescription": "I built this because I wanted to enjoy playing with a marbling fluid simulator and thought it would look pretty good as wrapping paper. In order to get in time for Christmas, it looks up local printers in your area and exports the correct print file for them. (note: Walgreens and CVS are offering 40-60% off today, its all on the site). I threw in the AI photo remixing because it gives you a way to make it more personal and I thought it would be interesting to see it interact with the marbling. I hope you enjoy it! I just picked up my first wrap yesterday. Let me know if you have any questions or run into any issues.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://WrapPresent.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50966361",
+    "createdAt": "2026-12-19T19:55:17.552Z"
+  },
+  {
     "slug": "elephant-donate-your-disk-space-to-your-favorite-archive-hn",
     "title": "Elephant, donate your disk space to your favorite archive",
     "shortDescription": "Hey HN, I had this design in mind for ages and I&#x27;ve been working on it on and off, but after the shutdown of Anna&#x27;s Archive the o…",
