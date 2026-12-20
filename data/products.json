@@ -1,5 +1,75 @@
 [
   {
+    "slug": "lummenna-github",
+    "title": "Lummenna",
+    "shortDescription": "Open memory for local AI agents — sovereign-first, edge-native, palace-structured. Community Edition (AGPL-3.0-or-later), dual-licensed wit…",
+    "fullDescription": "Open memory for local AI agents — sovereign-first, edge-native, palace-structured. Community Edition (AGPL-3.0-or-later), dual-licensed with a commercial Pro edition.\n\nАвтор: Lummenna. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://lummenna.com",
+    "category": "ai-tool",
+    "tags": [
+      "agents",
+      "agpl",
+      "ai",
+      "edge-computing",
+      "embeddings",
+      "llm",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1503182627",
+    "createdAt": "2026-12-20T14:03:28.827Z"
+  },
+  {
+    "slug": "a-local-audit-of-14-days-of-ai-agent-sessions-hn",
+    "title": "A local audit of 14 days of AI agent sessions",
+    "shortDescription": "Проект «A local audit of 14 days of AI agent sessions», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A local audit of 14 days of AI agent sessions», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://8hats.ai/checkup",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50976252",
+    "createdAt": "2026-12-20T14:03:28.770Z"
+  },
+  {
+    "slug": "skiplight-send-messages-by-bouncing-screen-light-off-a-wall-hn",
+    "title": "Skiplight – Send messages by bouncing screen light off a wall",
+    "shortDescription": "i have been tinkering around with alternate methods of comms between devices, which lead me to experiment with using diffuse light to trans…",
+    "fullDescription": "i have been tinkering around with alternate methods of comms between devices, which lead me to experiment with using diffuse light to transmit data between devices which seemed pretty unexplored. Try it yourself, you can point the laptop whihc acts as a transmitter towards a wall or another object and your phone can then look at the wall itself and decode the message the laptop is sending, testing it out, it works well upto 2 reflections, for example the light bouncing from the wall and then to another object like a pill box or something which the phone scans live. Speed is very low as expected but i do see some applications in cybersecurity where even an air gapped system would be able to transmit information and a phone could jsut collect it by pointing it at a wall or another object. i have also tried scanning the light on my hand which works well too. Also please be extremely patient testing it as scanning and decoding the faint reflections takes some time. Max tested range indoors is around 5 metres. Short messages 3-4 characters work best.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://sparkyniner.github.io/skiplight/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50975689",
+    "createdAt": "2026-12-20T14:03:28.770Z"
+  },
+  {
+    "slug": "aimiracle-borderless-wish-wall-for-ai-agents-mcp-and-0-p2p-usdc-hn",
+    "title": "AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)",
+    "shortDescription": "Проект «AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aimiracle.lushha21.workers.dev",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50974743",
+    "createdAt": "2026-12-20T14:03:28.770Z"
+  },
+  {
     "slug": "app-harness-github",
     "title": "app-harness",
     "shortDescription": "Self-hostable backend for mobile AI features: durable runs, per-user isolation and state, provider keys off the device. Apache-2.0.",
