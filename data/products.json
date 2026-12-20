@@ -1,5 +1,107 @@
 [
   {
+    "slug": "app-harness-github",
+    "title": "app-harness",
+    "shortDescription": "Self-hostable backend for mobile AI features: durable runs, per-user isolation and state, provider keys off the device. Apache-2.0.",
+    "fullDescription": "Self-hostable backend for mobile AI features: durable runs, per-user isolation and state, provider keys off the device. Apache-2.0.\n\nАвтор: odtboun. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://leftspinai.com",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "backend",
+      "byok",
+      "durable-execution",
+      "llm",
+      "mobile",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1502655854",
+    "createdAt": "2026-12-20T07:34:39.946Z"
+  },
+  {
+    "slug": "xibe-a-coding-agent-that-starts-in-47ms-and-uses-just-21mb-ram-hn",
+    "title": "Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+    "shortDescription": "Hi HN! Xibe is an open-source coding agent written in C++. It focuses on speed and minimal resource usage: 47ms startup, 21MB idle RAM and…",
+    "fullDescription": "Hi HN! Xibe is an open-source coding agent written in C++. It focuses on speed and minimal resource usage: 47ms startup, 21MB idle RAM and a 23MB disk footprint in our benchmarks. It supports multiple model providers, tools, subagents, planning, code editing, persistent memory, MCP and sandboxing. Website: https:&#x2F;&#x2F;xibe.ai GitHub: https:&#x2F;&#x2F;github.com&#x2F;xibe-ai&#x2F;xibe Benchmarks: https:&#x2F;&#x2F;xibe.ai&#x2F;benchmarks&#x2F; Feedback is welcome!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/xibe-ai/xibe",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50973935",
+    "createdAt": "2026-12-20T07:34:39.779Z"
+  },
+  {
+    "slug": "lip-sync-cartoon-avatars-in-the-browser-no-ai-model-no-upload-hn",
+    "title": "Lip-sync cartoon avatars in the browser (no AI model, no upload)",
+    "shortDescription": "Проект «Lip-sync cartoon avatars in the browser (no AI model, no upload)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Lip-sync cartoon avatars in the browser (no AI model, no upload)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tools.spbasic.com/lip-sync-studio/",
+    "category": "image-video",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50973805",
+    "createdAt": "2026-12-20T07:34:39.779Z"
+  },
+  {
+    "slug": "capyrun-turn-plain-language-tasks-into-local-sandboxed-ai-apps-hn",
+    "title": "CapyRun – Turn plain-language tasks into local, sandboxed AI apps",
+    "shortDescription": "Проект «CapyRun – Turn plain-language tasks into local, sandboxed AI apps», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CapyRun – Turn plain-language tasks into local, sandboxed AI apps», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://capy.run/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50973385",
+    "createdAt": "2026-12-20T07:34:39.779Z"
+  },
+  {
+    "slug": "ai-singularity-dashboard-a-two-track-ces-bottleneck-index-hn",
+    "title": "AI Singularity Dashboard – A two-track CES bottleneck index",
+    "shortDescription": "Проект «AI Singularity Dashboard – A two-track CES bottleneck index», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Singularity Dashboard – A two-track CES bottleneck index», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://dyz.io/en/singularity/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50973128",
+    "createdAt": "2026-12-20T07:34:39.779Z"
+  },
+  {
+    "slug": "token-purchasing-parity-a-big-mac-index-for-ai-lab-credits-hn",
+    "title": "Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
+    "shortDescription": "Проект «Token Purchasing Parity- a Big Mac Index for AI Lab Credits», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Token Purchasing Parity- a Big Mac Index for AI Lab Credits», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://tokenppr.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50972917",
+    "createdAt": "2026-12-20T07:34:39.779Z"
+  },
+  {
     "slug": "bypassappui-github",
     "title": "BypassAppUI",
     "shortDescription": "Интерфейс написан на языке C# с использованием фреймворка MAUI. Главная задача приложения заключается в том чтобы обьединить и автоматизиро…",
