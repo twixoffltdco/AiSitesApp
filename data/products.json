@@ -1,5 +1,144 @@
 [
   {
+    "slug": "rune-betterui-github",
+    "title": "rune-betterui",
+    "shortDescription": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices drawn as native cards under the model's message.",
+    "fullDescription": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices drawn as native cards under the model's message.\n\nАвтор: anak1n-twelf. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/anak1n-twelf/rune-betterui",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "generative-ui",
+      "opencode",
+      "plugin",
+      "rune",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1503691705",
+    "createdAt": "2026-12-20T22:07:14.596Z"
+  },
+  {
+    "slug": "howtovibe-github",
+    "title": "howtovibe",
+    "shortDescription": "A free course on vibe coding the proper way: plan, structure, prompt, secure and ship like an engineer.",
+    "fullDescription": "A free course on vibe coding the proper way: plan, structure, prompt, secure and ship like an engineer.\n\nАвтор: abdullahafaq. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://howtovibe.iabd.dev",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "astro",
+      "beginners",
+      "claude-code",
+      "cloudflare",
+      "course",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1504323992",
+    "createdAt": "2026-12-20T22:07:14.596Z"
+  },
+  {
+    "slug": "transcribe-meetings-with-local-ai-hn",
+    "title": "Transcribe Meetings with Local AI",
+    "shortDescription": "Hey, compunity connects to your audio channel and transcribes it locally. No cloud and it&#x27;s free. Cheers, Massi.",
+    "fullDescription": "Hey, compunity connects to your audio channel and transcribes it locally. No cloud and it&#x27;s free. Cheers, Massi.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://compunity.ai/en/solutions/meeting-notes/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50982187",
+    "createdAt": "2026-12-20T22:07:16.106Z"
+  },
+  {
+    "slug": "barry-a-new-open-source-barcode-decoding-library-hn",
+    "title": "Barry – A new open-source barcode decoding library",
+    "shortDescription": "I&#x27;ve been missing a modern open source 1D and 2D barcode decoding library suitable for smartphone capturing. There&#x27;s basically ju…",
+    "fullDescription": "I&#x27;ve been missing a modern open source 1D and 2D barcode decoding library suitable for smartphone capturing. There&#x27;s basically just decades-old solutions like ZXing and ZBar in the open-source space, written before smartphone cameras became a thing and hence performing bad with anything other than perfect images. These are very good for generation, but severely limited when decoding. So I experimentally invested about $3500 worth of API tokens into (mostly) gpt-6.x-sol, about six weeks of non-stop runtime and several long evenings sitting in front of my trusty M1 MacBook Air to create Barry - a new 1D&#x2F;2D barcode decoding library written from scratch in Rust (of course, what else?) and compiled for all major desktop and mobile platforms as well as for the web! It performs usably well on typical smartphone or webcam images with barcodes at weird angles, over- or underexposure and similar difficulties. Source code and links to package repos and demos can be found at https:&#x2F;&#x2F;s1artie.github.io&#x2F;barry&#x2F; I have built demo apps for iOS and Android and brought them into the app stores for easy testing (and also because they display every possible metadata about barcodes you read, so they are in itself useful for debugging all barcode-related work). If you want to try it out without any installation whatsoever, just give the web workbench a spin, which decodes barcodes from webcam images using the Wasm version of Barry right in the browser (no images leaving it): https:&#x2F;&#x2F;s1artie.github.io&#x2F;barry&#x2F;workbench&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://s1artie.github.io/barry/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50982148",
+    "createdAt": "2026-12-20T22:07:16.107Z"
+  },
+  {
+    "slug": "open-skillmd-for-hermes-claude-code-and-cursor-verified-ai-data-hn",
+    "title": "Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+    "shortDescription": "Проект «Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://aiunderstanding.org/agents",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50981977",
+    "createdAt": "2026-12-20T22:07:16.107Z"
+  },
+  {
+    "slug": "tendling-a-tamagochi-that-lives-in-your-ai-chat-hn",
+    "title": "Tendling – a \"Tamagochi\" that lives in your AI chat",
+    "shortDescription": "Проект «Tendling – a \"Tamagochi\" that lives in your AI chat», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Tendling – a \"Tamagochi\" that lives in your AI chat», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://tendling.pet/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50981038",
+    "createdAt": "2026-12-20T22:07:16.107Z"
+  },
+  {
+    "slug": "two-browser-games-designed-by-a-3-year-old-and-a-5-year-old-hn",
+    "title": "Two browser games designed by a 3-year-old and a 5-year-old",
+    "shortDescription": "My 5-year-old has been mentioning video games for a few weeks. We&#x27;re not getting a console, so I asked if he&#x27;d like to make his o…",
+    "fullDescription": "My 5-year-old has been mentioning video games for a few weeks. We&#x27;re not getting a console, so I asked if he&#x27;d like to make his own game instead. What we did: He wrote down how it should work on paper (admittedly, I was sneaking in some writing practice), then dictated his instructions to Claude. My 3-year-old did the same, minus the writing. The results: - Save the Baubles: Elves steal baubles from a Christmas tree. You tap the elves and Santa zooms out of the tree to stop them. - Kick &#x27;Em Monsters: Monsters emerge from a cave to steal gingerbread men. A little boy kicks them away. Each game was built with a single prompt to Claude Fable. While Claude was building, we made the soundtracks using ElevenMusic. &quot;Very Exciting Games&quot; is now open for business :)\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50980895",
+    "createdAt": "2026-12-20T22:07:16.107Z"
+  },
+  {
+    "slug": "motionscript-open-source-motion-graphics-for-humans-and-ai-agents-hn",
+    "title": "Motionscript – open-source motion graphics for humans and AI agents",
+    "shortDescription": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents…",
+    "fullDescription": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://motionscript.dev",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50980645",
+    "createdAt": "2026-12-20T22:07:16.107Z"
+  },
+  {
     "slug": "poji-launcher-github",
     "title": "poji-launcher",
     "shortDescription": "Local-first AI character studio: dual-role stage, Scratch-like automation, CRT/film/VCD filters, and AI scene generation",
