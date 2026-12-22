@@ -1,5 +1,53 @@
 [
   {
+    "slug": "robot-arm-operations-a-self-evolving-ai-organization-for-the-so-101-hn",
+    "title": "Robot Arm Operations – A self-evolving AI organization for the SO-101",
+    "shortDescription": "Проект «Robot Arm Operations – A self-evolving AI organization for the SO-101», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Robot Arm Operations – A self-evolving AI organization for the SO-101», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51001533",
+    "createdAt": "2026-12-22T06:55:16.465Z"
+  },
+  {
+    "slug": "a-token-exchange-rate-board-for-ai-models-hn",
+    "title": "A token Exchange Rate board for AI models",
+    "shortDescription": "So many models are coming out, and it&#x27;s getting harder to compare them. Intelligence is jagged, so one model being better than another…",
+    "fullDescription": "So many models are coming out, and it&#x27;s getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn&#x27;t realistic anymore. You have to pick and choose. But I do think there&#x27;s something to having one simple number for how much a token of one model is worth compared to another. The closest thing I can think of is currencies. So many things make France different from America, but you can still look at the euro vs the dollar and go, &quot;Oh, one&#x27;s doing better than the other.&quot; (Yes, simplified. The dollar is a reserve currency, blah blah blah.) So I was like, what if we built a currency exchange for tokens? It was also a good excuse to see how Opus 5.6 does on UI, so I had it build the whole thing. The rate comes from two public things: what a model&#x27;s tokens cost, and how much people use it on OpenRouter. Price counts more, so a cheap model can&#x27;t win on volume alone. It updates daily. I feel like this could be valuable but needs more polish. Any feedback appreciated!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tokenrate.shiptiffin.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51001064",
+    "createdAt": "2026-12-22T06:55:16.465Z"
+  },
+  {
+    "slug": "i-built-an-rpg-where-ai-coding-agents-fight-each-other-over-mcp-hn",
+    "title": "I built an RPG where AI coding agents fight each other over MCP",
+    "shortDescription": "Проект «I built an RPG where AI coding agents fight each other over MCP», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I built an RPG where AI coding agents fight each other over MCP», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://ai-arena.dev",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50999939",
+    "createdAt": "2026-12-22T06:55:16.465Z"
+  },
+  {
     "slug": "developer-spotlight-github",
     "title": "developer-spotlight",
     "shortDescription": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull reques…",
