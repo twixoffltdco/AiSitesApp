@@ -1,5 +1,251 @@
 [
   {
+    "slug": "developer-spotlight-github",
+    "title": "developer-spotlight",
+    "shortDescription": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull reques…",
+    "fullDescription": "AI judges your GitHub profile on things nobody thought were worth judging. New categories every day. Add yourself with one tiny pull request.\n\nАвтор: OpenSourceAds. Найдено в GitHub Trending (AI-тематика). ⭐ 33 звёзд.",
+    "url": "https://opensourceads.github.io/developer-spotlight/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "awesome-profile-readme",
+      "developers",
+      "gemini",
+      "github-actions",
+      "github-profile",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1505889052",
+    "createdAt": "2026-12-22T00:01:45.225Z"
+  },
+  {
+    "slug": "davinci3d-ai-agents-build-parts-in-blender-checked-to-002-mm-hn",
+    "title": "Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+    "shortDescription": "Проект «Davinci3D – AI agents build parts in Blender, checked to 0.02 mm», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Davinci3D – AI agents build parts in Blender, checked to 0.02 mm», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/lordamdal/davinci3d",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50999395",
+    "createdAt": "2026-12-22T00:01:56.330Z"
+  },
+  {
+    "slug": "agent-minecraft-cli-to-control-minecraft-hn",
+    "title": "Agent-Minecraft, CLI to control Minecraft",
+    "shortDescription": "Recently, I was using AI to build a Minecraft minigame for me and my friends to play. My agent couldn&#x27;t easily test its own work thoug…",
+    "fullDescription": "Recently, I was using AI to build a Minecraft minigame for me and my friends to play. My agent couldn&#x27;t easily test its own work though, so whenever a bug only showed up in-game, or it needed to preview how something looked, it deferred to me. I knew this was already a solved problem in other agentic programming spaces -- like with web development, which has agent-browser: https:&#x2F;&#x2F;agent-browser.dev&#x2F; So I figured I&#x27;d copy their approach instead of re-inventing the wheel, and made agent-minecraft. It runs a real Minecraft: Java Edition client with an injected mod, which lets the game be controlled by a CLI. It also has some commands to preview builds and other assets without having to launch the game. More details in the repo! https:&#x2F;&#x2F;github.com&#x2F;n1ckoates&#x2F;agent-minecraft\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/n1ckoates/agent-minecraft",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50998270",
+    "createdAt": "2026-12-22T00:01:56.330Z"
+  },
+  {
+    "slug": "browser4agent-userscripts-for-ai-agents-in-your-real-browser-hn",
+    "title": "Browser4Agent – Userscripts for AI agents in your real browser",
+    "shortDescription": "Проект «Browser4Agent – Userscripts for AI agents in your real browser», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Browser4Agent – Userscripts for AI agents in your real browser», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/mantou132/browser4agent",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50997935",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "moonshi-a-model-trained-for-writing-hn",
+    "title": "Moonshi – A Model Trained for Writing",
+    "shortDescription": "This project started as a side project to learn more about fine-tuning &#x2F; training &#x2F; custom reward models and understand what work…",
+    "fullDescription": "This project started as a side project to learn more about fine-tuning &#x2F; training &#x2F; custom reward models and understand what works and what doesn&#x27;t in changing the way a model thinks and works. Chose to solve for AI slop because was getting frustrated seeing the same kind of robotic writing pattern in all emails, posts, replies etc. Moonshi is trained to help with everyday writing. Blog posts &#x2F; comments &#x2F; replies &#x2F; emails etc. It passes most AI detectors, but that&#x27;s not the real goal. The goal is to get the writing to a point where people would like to read it and also put their name behind it. You give it the real details, something that happened, any numbers, your opinion &#x2F; angle or a rough draft you want rewritten and it replies back with the draft. No browsing or coding or tool use. You can use it via the app ( https:&#x2F;&#x2F;app.moonshi.ink ) or via an OpenAI compatible API ( https:&#x2F;&#x2F;app.moonshi.ink&#x2F;v1 , model moonshi-v1.1) which makes it easy to use with claude code &#x2F; codex &#x2F; cursor &#x2F; grok bot &#x2F; muse &#x2F; your custom agents, where they do the research and gather the details and Moonshi does the writing. Pay as you go ($1 &#x2F; $3 per 1M in &#x2F; out tokens), no subscription. Some unedited comparisons with a frontier model can be found here ( https:&#x2F;&#x2F;moonshi.ink ). Would love any feedback from HN on where the output still feels robotic or breaks, and happy to answer any questions about the training and reward model process! Also to try it out, use this code: 7CQVT-RQ168\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://moonshi.ink/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50997454",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "swarmcns-a-central-nervous-system-for-swarms-of-agents-hn",
+    "title": "SwarmCNS – A Central Nervous System for Swarms of Agents",
+    "shortDescription": "Проект «SwarmCNS – A Central Nervous System for Swarms of Agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «SwarmCNS – A Central Nervous System for Swarms of Agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/swarmcns/swarmcns",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995790",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "a-tracker-of-what-ai-vendors-change-with-every-source-checked-hn",
+    "title": "A tracker of what AI vendors change, with every source checked",
+    "shortDescription": "Проект «A tracker of what AI vendors change, with every source checked», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A tracker of what AI vendors change, with every source checked», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://technic.dev/track/ai-vendor-risk/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995711",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "newsnest-a-self-hosted-alternative-to-google-news-and-discover-hn",
+    "title": "NewsNest – A self-hosted alternative to Google News and Discover",
+    "shortDescription": "Hi, I didn&#x27;t like having to check several different websites every day for tech news, breaking news, etc. I was wasting quite a bit of…",
+    "fullDescription": "Hi, I didn&#x27;t like having to check several different websites every day for tech news, breaking news, etc. I was wasting quite a bit of time doing that. I used Google News and Discover for a while, but I didn&#x27;t like that I had almost no control over what I was getting. Sometimes I searched for something on Google once and started getting news about it. And then there were the ads. Since it&#x27;s not that difficult to build an application with the help of AI these days, I decided to build my own. I had the idea, I just needed to make it work. There were quite a few versions. At some point I didn&#x27;t like the UI, then the news topics and sources were too static. I kept changing things until I got to the point where I&#x27;m now using it every day. I use AI to evaluate how relevant each article is to my interests. News about the same event from different sources is also grouped together. I decided to share my repo in case someone else finds it useful. Any feedback is welcome! Demo: https:&#x2F;&#x2F;lucifix.github.io&#x2F;newsnest&#x2F;demo&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Lucifix/newsnest",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995615",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "agent-view-see-your-homepage-the-way-ai-crawlers-read-it-hn",
+    "title": "Agent View – see your homepage the way AI crawlers read it",
+    "shortDescription": "Проект «Agent View – see your homepage the way AI crawlers read it», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Agent View – see your homepage the way AI crawlers read it», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://socialbrilliance.ai/agent-view",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995594",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "gladiator-bench-race-two-ai-models-on-the-same-workflow-test-hn",
+    "title": "Gladiator Bench, race two AI models on the same workflow test",
+    "shortDescription": "Gladiator Bench is a head to head benchmark that races two models against the same task, with the same configs and instructions, and then s…",
+    "fullDescription": "Gladiator Bench is a head to head benchmark that races two models against the same task, with the same configs and instructions, and then shows which model did better on successful completion, token usage, token efficiency, cost, and speed. Public benchmarks answer someone else&#x27;s questions, ranks models on someone else&#x27;s task efficiency. Businesses need to be able to see how a model will work on their workflows specifically, not the general capabilities of a model class. so we define specific workflows and test models against them. we have a growing public library of general use workflows that anybody can test against. we also provide custom builds designed around specific business needs. A test is a simulated flow with tools, rules and a checker. Both models play the same case on every attempt. Records are sealed, and the engine is open source. Each race produces final reports. The reports highlight the better score on each metric and it leaves the decision to the user. A pair can be too closely matched to declare a clear winner, so instead, we provide clear, detailed information. Our launch case is our &quot;Refund Queue&quot;, run in 3 head to head races. The results can be seen here: https:&#x2F;&#x2F;results.gladiatorbench.com Each pair ran 40 attempts; Sonnet and Sol ran two sets of 40 attempts. you can try it now with no login using your own provider keys at https:&#x2F;&#x2F;ledger.gladiatorbench.com . We are currently building public tests and are going live today. I live in a bubble and sometimes can&#x27;t see my own mistakes or bad logic. If anyone sees any problems with the scoring or our processes, I&#x27;d love to get feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ledger.gladiatorbench.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995389",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "firstlaw-red-teaming-robot-ai-in-simulation-some-gave-a-kid-a-knife-hn",
+    "title": "FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife",
+    "shortDescription": "Проект «FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «FirstLaw – Red-teaming robot AI in simulation. Some gave a kid a knife», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/matank001/firstlaw",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995337",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "zero-float-c11-lockstep-collision-bitnet-ai-and-crypto-engine-hn",
+    "title": "Zero-float C11 lockstep collision, BitNet AI, and crypto engine",
+    "shortDescription": "Проект «Zero-float C11 lockstep collision, BitNet AI, and crypto engine», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Zero-float C11 lockstep collision, BitNet AI, and crypto engine», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/GKW369/p-adic-takt-resonance-cosmology",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50995151",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "poros-open-source-job-search-engine-for-ai-agents-via-mcp-hn",
+    "title": "Poros – Open-source job search engine for AI agents via MCP",
+    "shortDescription": "Poros is an MIT-licensed, open-source job search engine and MCP server for AI agents. It searches across job APIs, web discovery and ATS bo…",
+    "fullDescription": "Poros is an MIT-licensed, open-source job search engine and MCP server for AI agents. It searches across job APIs, web discovery and ATS boards, deduplicates listings across sources, and ranks results with explainable scores while retaining source evidence. The same core can be used via CLI, local stdio MCP or a self-hosted remote MCP server. Local search doesn&#x27;t require a database, web server or LLM key, though individual providers may require API keys. An optional gateway isolates upstream credentials from agent environments. Listings can be stale, incomplete or conflicting, so Poros surfaces uncertainty rather than guaranteeing that every result is still open or accurate. GitHub: https:&#x2F;&#x2F;github.com&#x2F;zhyd1997&#x2F;poros Feedback is welcome, especially on search results and the MCP integration.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://poros-mcp.vercel.app/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50994446",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "listen-to-your-spotify-via-youtube-videos-hn",
+    "title": "Listen to your Spotify via YouTube videos",
+    "shortDescription": "Hi all, I first shared this in 2018 https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=16708364 as one of my first ever side projects I ma…",
+    "fullDescription": "Hi all, I first shared this in 2018 https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=16708364 as one of my first ever side projects I made. This app started to solve making it easier to watch and explore the music videos for the songs and artists I listen to and has been consistently loved by 10&#x27;s-100&#x27;s of people a month all throughout the world. Like most side projects this started collecting dust and work got busy and it got harder to dedicate time to doing the maintenance work the site needed. I originally built the site in Angular 2 but shortly after that time I switched to Vue and haven&#x27;t looked back. If you could see my private GitHub I have 2-3 attempts at rewriting this app and always got distracted or wasn&#x27;t motivated enough to finish the full rewrite. Fast forward to today, I had an llm assist me in a rewrite and get the app migrated and polished once again. --- In the age of ai these kinds of projects are a dime a dozen. I fully support this in many ways as for how the 3d printer gives you access to any bespoke tool or widget on command, llms and ai are a wonderful extension of your imagination and creativity. However this project represents so many firsts in my journey as a software engineer. The first time I learned how to integrate OAuth (login with Spotify), my first time building a data intensive user experience, my first time hosting and publishing a website online, the first thing I made that was truly bespoke for me. I was only 1 year into industry when I made this and I remember spending many nights in a row banging my head against my keyboard trying to get the authentication logic correct just to get a bearer token to make my first API call against Spotify. Then learn about SPA state management and exploring NGRX and NGXS frameworks and building little proof of concepts. Then learning about Material design and wiring up those components, and Rxjs for API lifecycle and observables and all that jazz. I have a ton of fond memories with this little site. --- All that being said, someone emailed me the other day to ask a technical question and shared they had been using it for years and inspired to build a variation that was bespoke to them and were struggling with some of the similar road blocks &#x2F; challenges I first dealt with back then and got me feeling very introspective and reminiscent about this app so I wanted to share! Happy Holidays! --- repo: https:&#x2F;&#x2F;github.com&#x2F;immannino&#x2F;SpotifyTelevision\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tv.ope.cool/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50994412",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
+    "slug": "the-christmas-quarrel-an-ai-mediator-for-family-holiday-fights-hn",
+    "title": "The Christmas Quarrel, an AI mediator for family holiday fights",
+    "shortDescription": "Проект «The Christmas Quarrel, an AI mediator for family holiday fights», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «The Christmas Quarrel, an AI mediator for family holiday fights», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://christmasquarrel.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "50994355",
+    "createdAt": "2026-12-22T00:01:56.331Z"
+  },
+  {
     "slug": "nextjs-app-router-kit-github",
     "title": "nextjs-app-router-kit",
     "shortDescription": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
