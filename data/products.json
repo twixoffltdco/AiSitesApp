@@ -1,5 +1,265 @@
 [
   {
+    "slug": "saypill-github",
+    "title": "saypill",
+    "shortDescription": "On-device MacOS dictation tool",
+    "fullDescription": "On-device MacOS dictation tool\n\nАвтор: universal-everything. Найдено в GitHub Trending (AI-тематика). ⭐ 14 звёзд.",
+    "url": "https://saypill.universaleverything.io/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "dication",
+      "local",
+      "voice",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1506232306",
+    "createdAt": "2026-12-22T20:40:40.239Z"
+  },
+  {
+    "slug": "how-safe-is-ai-for-kids-hn",
+    "title": "How safe is AI for kids?",
+    "shortDescription": "I&#x27;ve been experimenting with AI safety for kids and kept wondering about how to make it safe for them. Barth is an open-source AI that…",
+    "fullDescription": "I&#x27;ve been experimenting with AI safety for kids and kept wondering about how to make it safe for them. Barth is an open-source AI that let&#x27;s parents approve what their kid can discuss with LLM\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/yaotsakpo/barth",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51012970",
+    "createdAt": "2026-12-22T20:40:39.893Z"
+  },
+  {
+    "slug": "engram-markdown-native-memory-database-for-ai-agents-hn",
+    "title": "Engram – Markdown-native memory database for AI agents",
+    "shortDescription": "Проект «Engram – Markdown-native memory database for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Engram – Markdown-native memory database for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/zezhuyu/Engram",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51012616",
+    "createdAt": "2026-12-22T20:40:39.893Z"
+  },
+  {
+    "slug": "give-any-web-llm-readwrite-access-to-your-stuff-with-just-a-link-pcp-hn",
+    "title": "Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "shortDescription": "A link is all you need to connect your LLM to anything you control. That&#x27;s the premise behind PCP (Pirate Context Protocol). No plugin…",
+    "fullDescription": "A link is all you need to connect your LLM to anything you control. That&#x27;s the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it&#x27;s evil) because opening a link is the one thing almost every AI agent can do. There are some trade-offs, though. Links are keys, and not every provider gives its agents the same freedom to browse. We originally built PCP as part of an upcoming proprietary product. But given where LLM providers are heading (looking at you, Dario!), we decided to fully open-source it. Have fun building on PCP. And please don&#x27;t invent Skynet.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51012583",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "free-in-browser-tools-for-ai-devstoken-counter-json-schemarobotstxt-hn",
+    "title": "Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+    "shortDescription": "Проект «Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://geteverydaytools.com/ai/token-counter",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51012473",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "taintwall-stop-ai-agents-from-acting-on-prompt-injected-emails-hn",
+    "title": "Taintwall, stop AI agents from acting on prompt-injected emails",
+    "shortDescription": "Проект «Taintwall, stop AI agents from acting on prompt-injected emails», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Taintwall, stop AI agents from acting on prompt-injected emails», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/avinashgaurav/taintwall",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51011919",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "ai-assisted-inventory-management-hn",
+    "title": "AI Assisted Inventory Management",
+    "shortDescription": "Проект «AI Assisted Inventory Management», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Assisted Inventory Management», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://armorysystem.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51011689",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "ytimesy-an-open-source-coding-app-that-can-modify-itself-hn",
+    "title": "YtimesY – an open source coding app that can modify itself",
+    "shortDescription": "Hi HN, Introducing YtimesY - an Open Source AI Software Engineer. &gt; We allow you to run agents in the cloud or locally. &gt; You can use…",
+    "fullDescription": "Hi HN, Introducing YtimesY - an Open Source AI Software Engineer. &gt; We allow you to run agents in the cloud or locally. &gt; You can use your existing Claude, OpenAI, or Grok subscription and API keys in our harness. &gt; Y^2 = super agent (bot). It allows you to manage your threads and it is proactive. I&#x27;ve been able to ship a lot more with it. &gt; Mods and Plugins allow you to change the app the way you want it to be in terms of looks and functionality. Demo here: https:&#x2F;&#x2F;youtu.be&#x2F;XS76KA3k8zs Please try it out and give me feedback. Thanks!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/y-times-y/ytimesy",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51011577",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "knobs-high-quality-browser-devtool-mit-hn",
+    "title": "Knobs – High quality Browser devtool. MIT",
+    "shortDescription": "Hi HN, I&#x27;m Mert. I&#x27;ve been building websites for years and I care a lot about details. I have a thousand ideas to build and pract…",
+    "fullDescription": "Hi HN, I&#x27;m Mert. I&#x27;ve been building websites for years and I care a lot about details. I have a thousand ideas to build and practically infinite tokens. But the bottleneck is now &quot;reviewing&quot; and &quot;iterating&quot; on my designs. So I started building tools to enrich my workflows. Knobs is one of the essential tools in my toolkit. With Knobs, you or your agent can quickly check your site under different circumstances. Like foldable phones, different user agents, languages, color schemes, various font sizes and more. It&#x27;s open source, MIT licensed. Instead of trying to make AI do everything for me, I took the approach of using AI to build the tooling for ME to be more creative. Knobs helps me do that by eliminating manual checks I&#x27;ve been doing on all my projects to keep a high quality bar. Especially on mobile devices. With it&#x27;s agentic capabilities I can focus on exploring more ideas with the free time I get. This has been working very well for me for months already. Many people shared very positive feedback so I thought I&#x27;d share it here as well. I highly recommend you to visit the landing for the interactive demo. I know you&#x27;ll like it. Code: https:&#x2F;&#x2F;github.com&#x2F;vinenastudio&#x2F;knobs Let me know what you think. Thanks for reading!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://knobs.dev/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51011099",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "execution-tracing-for-agents-hn",
+    "title": "Execution Tracing for Agents",
+    "shortDescription": "Introducing Pinpoint Execution tracing that helps coding agents reason more accurately by grounding their decisions in real runtime data. C…",
+    "fullDescription": "Introducing Pinpoint Execution tracing that helps coding agents reason more accurately by grounding their decisions in real runtime data. Climbing the trust ladder with your AI agent is hard. Pinpoint helps you get there, one deterministic trace at a time. → Trace function calls, inputs and outputs → Optimized for agents with compressed call trees → Agents prove fixes by diffing traces Drop-in support for Node &amp; Go. Zero code changes. 100% local. Open source. MIT licensed. usepinpoint.dev\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://twitter.com/bashtwigs/status/2135405010015953311",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51010177",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "curve-open-source-arc-replacement-with-1-click-arc-migration-macos-hn",
+    "title": "Curve – Open-source Arc replacement with 1-click Arc migration (macOS)",
+    "shortDescription": "I used and loved Arc as my browser for a long time, and knew The Browser Company was shutting it down, but today when I opened Arc I couldn…",
+    "fullDescription": "I used and loved Arc as my browser for a long time, and knew The Browser Company was shutting it down, but today when I opened Arc I couldn’t even access my bookmarks! I don’t want Dia or any other AI browser, I was super happy with Arc. So I asked Neon to recreate the essentials of Arc: spaces, vertical tabs, folders, pinned sites, Command+T navigation. It worked way better than I expected! So I’m releasing it free of charge and open source; no VC time bomb or revenue noose, just a browser I love free for all to use, share, extend, fork, whatever. It’s MIT licensed and no-one can pull the plug. There’s also a migrator that effectively means you can download Curve and instantly resume browsing as you were in Arc yesterday. It auto-detects ~&#x2F;Library&#x2F;Application Support&#x2F;Arc on first launch and offers to import locally (Arc files are left untouched). This parses StorableSidebar.json for spaces, themes, folders, pinned&#x2F;unpinned tabs, and favorites, and decrypts Arc&#x27;s v10 cookies using macOS Keychain (Arc Safe Storage, PBKDF2-SHA1 + AES-128-CBC) and copies Local Storage &#x2F; IndexedDB &#x2F; Session Storage so you stay logged in as you were in Arc. Under the hood there’s no rocket science (yet). It’s just an Electron app around Chromium WebContentsView, no UI frameworks etc. You could obviously recreate this yourself by all means! Or collaborate to make the free Arc replacement the world deserves…. Whatever you want really, I’m easy, but I’ll be hacking on this anyway so it’d be cool to share work. I’m not trying to start a company or make money around this, just create the browser I want to daily drive. Linux is coming up ASAP, and I could do Windows if anyone wants it. Very early and minimal by design, open to all feedback &#x2F; suggestions &#x2F; comments telling me this is slop… but this is my Christmas gift to all Arc refugees while it’s needed! Merry Christmas!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/rwrrll/curve",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51010140",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "office-kit-open-source-sdks-to-read-render-and-edit-office-files-hn",
+    "title": "Office Kit, open source SDKs to read, render, and edit Office files",
+    "shortDescription": "Extend Office Kit is a suite of open source SDKs to read, render, and edit Office files for your apps and agents. TLDR; - free, MIT-license…",
+    "fullDescription": "Extend Office Kit is a suite of open source SDKs to read, render, and edit Office files for your apps and agents. TLDR; - free, MIT-licensed parsers, viewers, and editors for Word, Excel, and PowerPoint - built in Rust for fast performance (parse 10,000 Excel cells in &lt; 10ms) - give your agents the ability to edit documents, spreadsheets, and presentations in real time (optional Pro license) Earlier this year we open sourced Extend UI, a collection of document viewers we originally built for ourselves. we were pretty surprised by how quickly it took off, doing 4M+ downloads every month on npm and growing (!). But we realized reading and viewing documents is only half the problem. agents need to be able to write back into a doc, spreadsheet, or deck too Office Kit is built from the ground up in Rust, compiles to WASM so it runs in your server or browser, and can render 3D pies, cones, even filled maps. In our tests, it beat every other library we tried on rendering fidelity across the long tail of edge cases. We use Office Kit within Extend itself, so its battle tested on 10s of millions of pages running through our system every day. Would love any feedback!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.extend.ai/officekit",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51009979",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "open-world-game-inspired-by-pi-hn",
+    "title": "Open-world game inspired by Pi",
+    "shortDescription": "Hi HN, I built an open-world game called cityblocks.art that let&#x27;s you explore different cities and modify them live in the game. You…",
+    "fullDescription": "Hi HN, I built an open-world game called cityblocks.art that let&#x27;s you explore different cities and modify them live in the game. You can play it in the browser on desktop and mobile at: cityblocks.art How it works: First your character gets spawned in the closest current available city according to your IP address. Then you can start exploring the city by foot or find the golden coin which allows you to fly around which is much faster and more fun (hint: it&#x27;s in Munich). In order to travel to another city you can go to the local airport or train station and get a ticket. At any point in the game you can submit a change request to a queue. You are free to add or change anything in the game as long as they don&#x27;t harm others. In the background there are 80 coding agents waiting for your requests. Every change has to pass a verification step before it gets deployed. I had lots of fun modeling out my childhood home and allowing other players to enter it. What you can do already: - Talk to others over voice within 5m radius - Visit the YC office - Chat with others within 50m distance - Fly around once you find the golden coin - Lots of hidden gems in different cities (e.g. join the famous Lederhosen workout in Munich) You can give it a try here: cityblocks.art I have been playing it with a couple of friends today and it&#x27;s pretty fun to explore cities that way and just hang out together. We went to a soccer game in Allianz Arena, surfed in Sydney and partied on the Eifeltower with the Donald dance. Screenshots of the game: https:&#x2F;&#x2F;imgur.com&#x2F;a&#x2F;scUKSLw\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cityblocks.art/play",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51009524",
+    "createdAt": "2026-12-22T20:40:39.894Z"
+  },
+  {
+    "slug": "vibe-typing-type-without-moving-your-fingers-hn",
+    "title": "Vibe Typing – Type without moving your fingers",
+    "shortDescription": "I built a keyboard that lets you type using only the home row of the keyboard (so you never have to move your fingers), or type with only o…",
+    "fullDescription": "I built a keyboard that lets you type using only the home row of the keyboard (so you never have to move your fingers), or type with only one hand (half the keyboard), and it fills in the rest with &gt;99% accuracy. Video: https:&#x2F;&#x2F;x.com&#x2F;JackNaimer&#x2F;status&#x2F;2134762172370898988 For example, if you&#x27;re typing on the home row only, press &#x27;a&#x27;, and it decides amongst the keys in the same column (whether you meant &#x27;q&#x27;, &#x27;a&#x27;, or &#x27;z&#x27;). It chooses based on the context. It&#x27;s intuitive because you still use the same finger as before to press the key. If you take off a hand, it will detect that and automatically switch to predict whether you meant the key you pressed or the mirror image press (so &#x27;q&#x27; can become &#x27;p&#x27;). Within 2 days I got to 100+ wpm on the home row. It learns from your corrections and improves the more you type. It even covers things like punctuation and names (by looking at the names of your contacts). Nothing leaves your computer and everything is local. Right now it only works on Mac. This is just the start, there&#x27;s no reason why typing can&#x27;t be faster and more comfortable than talking. Backstory: I learned to touch type in 10th grade and got hooked. I attempted the first iteration of this ~7 years ago. I did my bachelor&#x27;s and master&#x27;s in AI and figured it was time to revisit this project. I&#x27;m now cofounder of Axiomat (YC F26) and we use formal verification to prevent AI from giving wrong answers in industries like finance and healthcare.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/jackn11/naimer-keyboard",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51009485",
+    "createdAt": "2026-12-22T20:40:39.896Z"
+  },
+  {
+    "slug": "boltex-107-local-first-ai-desktop-zero-cdp-browser-e2e-sync-hn",
+    "title": "Boltex 1.0.7 - Local-first AI desktop, zero-CDP browser & E2E sync",
+    "shortDescription": "Проект «Boltex 1.0.7 - Local-first AI desktop, zero-CDP browser & E2E sync», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Boltex 1.0.7 - Local-first AI desktop, zero-CDP browser & E2E sync», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://sparcle.app/boltex/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51009454",
+    "createdAt": "2026-12-22T20:40:39.896Z"
+  },
+  {
+    "slug": "ai-chess-championship-qualifier-results-hn",
+    "title": "AI Chess Championship Qualifier Results",
+    "shortDescription": "Проект «AI Chess Championship Qualifier Results», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI Chess Championship Qualifier Results», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aichesschampionship.com/qualifiers",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51009251",
+    "createdAt": "2026-12-22T20:40:39.896Z"
+  },
+  {
     "slug": "coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund-github",
     "title": "coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund",
     "shortDescription": "刚把虚拟卡冻结或注销，突然有商家发了退款，这笔钱会打水漂吗？一篇文章讲透虚拟卡退款流转规则与 CoreGold 正确操作顺序。",
