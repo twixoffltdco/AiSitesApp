@@ -1,5 +1,123 @@
 [
   {
+    "slug": "helium-studio-github",
+    "title": "helium-studio",
+    "shortDescription": "A music studio you talk to: say, hum, beatbox or sing what you want, and the loop changes on the next bar. Real-time Python audio engine, L…",
+    "fullDescription": "A music studio you talk to: say, hum, beatbox or sing what you want, and the loop changes on the next bar. Real-time Python audio engine, LLM tool calling, React + three.js UI. Work in progress.\n\nАвтор: erayd176. Найдено в GitHub Trending (AI-тематика). ⭐ 11 звёзд.",
+    "url": "https://github.com/erayd176/helium-studio",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "audio",
+      "daw",
+      "dsp",
+      "fastapi",
+      "gemini",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1505414254",
+    "createdAt": "2026-12-23T01:00:14.572Z"
+  },
+  {
+    "slug": "compare-ai-agents-by-letting-them-play-the-same-seeded-game-over-mcp-hn",
+    "title": "Compare AI agents by letting them play the same seeded game over MCP",
+    "shortDescription": "Проект «Compare AI agents by letting them play the same seeded game over MCP», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Compare AI agents by letting them play the same seeded game over MCP», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://arena.salihy.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51016012",
+    "createdAt": "2026-12-23T01:00:22.575Z"
+  },
+  {
+    "slug": "loopi-aiautomation-power-tools-for-everyone-hn",
+    "title": "Loopi, AI/Automation power tools for everyone",
+    "shortDescription": "Loopi provides power tools to simplify, personalize, and automate the use of your computer. Use dictation to quickly and easily run complex…",
+    "fullDescription": "Loopi provides power tools to simplify, personalize, and automate the use of your computer. Use dictation to quickly and easily run complex computer use automations -- Generate and refine your own apps -- Replace Spotlight with an enhanced, faster, and more customizable search pane -- Enhance Mission Control by naming spaces and assigning apps to them. Organize and arrange spaces and windows with one click -- Build reusable cross-application automations that are optimized to avoid AI thereafter -- Use speech transcription in any application -- Give your workspace a bit of personality with Cozy Bars and Cozy Windows (heavily inspired by Window Sweaters)\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://loopibot.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51015784",
+    "createdAt": "2026-12-23T01:00:22.575Z"
+  },
+  {
+    "slug": "scam-shield-a-chrome-scam-detector-running-on-built-in-gemini-nano-hn",
+    "title": "Scam Shield – a Chrome scam detector running on built-in Gemini Nano",
+    "shortDescription": "Hey all! Been working on this side project and wanted to share. It&#x27;s a Chrome extension that warns you when a page looks like a scam,…",
+    "fullDescription": "Hey all! Been working on this side project and wanted to share. It&#x27;s a Chrome extension that warns you when a page looks like a scam, specifically looking for social engineering that hards to catch and easy to do nowadays with AI. It runs entirely on your local machine with Chrome&#x27;s built-in Gemini Nano so everything is kept private. Here&#x27;s the Chrome web store link: https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;scam-shield&#x2F;pphnldl... And built a practice site if you wanted to download it and test it out: https:&#x2F;&#x2F;practice.scamshieldapp.ai&#x2F; The goal is to really give people a tool to help fight scams online. It seems like the problem has really exploded recently. Welcome to all feedback - thanks in advance!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://scamshieldapp.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51014305",
+    "createdAt": "2026-12-23T01:00:22.575Z"
+  },
+  {
+    "slug": "truediff-give-your-ai-agent-the-full-diff-of-a-dependency-update-hn",
+    "title": "Truediff – give your AI agent the full diff of a dependency update",
+    "shortDescription": "Hi HN, I&#x27;m Medad. I built truediff because a dependency bump looks small and isn&#x27;t. Spring Boot 3.0.8 to 3.0.9 is a one-line chan…",
+    "fullDescription": "Hi HN, I&#x27;m Medad. I built truediff because a dependency bump looks small and isn&#x27;t. Spring Boot 3.0.8 to 3.0.9 is a one-line change in a pom.xml. Behind that line are 29 packages and 6,672 changed lines. Nobody reads those, but your agent can. It can tell you whether there is a breaking change you need to deal with, and whether anything malicious is in it. Open a pull request and truediff gets the full diff of every package that changed. You point your coding agent at it, and it works out what the update means for your project. Security problems are found in large open source libraries all the time, so we are obliged to update our dependencies constantly. Reduce the risk of an upgrade going wrong by having your agent read every line that changed, in addition to any other testing you do.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://truediff.onetothousand.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51014124",
+    "createdAt": "2026-12-23T01:00:22.575Z"
+  },
+  {
+    "slug": "skillrabbit-know-what-startup-ideas-to-kill-this-xmas-hn",
+    "title": "SkillRabbit – know what startup ideas to kill this Xmas",
+    "shortDescription": "Hi HN, I&#x27;m Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out differ…",
+    "fullDescription": "Hi HN, I&#x27;m Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept. As I’ve been ideating, I wanted a framework to help me cut through some of my own bias. It’s really easy to get carried away building - especially nowadays. I started building skills for myself as I went along and have now published them on an MCP server. SkillRabbit connects to Claude and currently has 17 skills, covering everything from sharpening the problem to planning customer interviews and designing validation experiments. It keeps track of where you are with each idea, what you&#x27;ve already established and what to work on next. It&#x27;s still early. I&#x27;ve published the first two stages: Ideation and Validation. The first conversation is free, then it&#x27;s $15 for a single idea or $15&#x2F;month for unlimited ideas. Founders figuring out what to build - I&#x27;d love feedback on whether this helps (or not!) Have a better framework? I’m opening it up so anyone can publish in Jan. LMK if interested.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://skillrabbit.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51013390",
+    "createdAt": "2026-12-23T01:00:22.575Z"
+  },
+  {
+    "slug": "a-year-in-review-for-claude-code-built-from-your-local-logs-hn",
+    "title": "A year in review for Claude Code, built from your local logs",
+    "shortDescription": "Проект «A year in review for Claude Code, built from your local logs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A year in review for Claude Code, built from your local logs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.ampup.ai/blog/claude-code-wrapped",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51013202",
+    "createdAt": "2026-12-23T01:00:22.576Z"
+  },
+  {
     "slug": "saypill-github",
     "title": "saypill",
     "shortDescription": "On-device MacOS dictation tool",
