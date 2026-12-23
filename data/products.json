@@ -1,5 +1,257 @@
 [
   {
+    "slug": "grove-github",
+    "title": "grove",
+    "shortDescription": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+    "fullDescription": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.\n\nАвтор: charles-grove. Найдено в GitHub Trending (AI-тематика). ⭐ 108 звёзд.",
+    "url": "https://grovely.xyz",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "mcp",
+      "nextjs",
+      "robinhood-chain",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1508447971",
+    "createdAt": "2026-12-23T15:02:56.144Z"
+  },
+  {
+    "slug": "fliplab-github",
+    "title": "fliplab",
+    "shortDescription": "Marketplace for AI inference: GPU miners serve open-weight models, back their work with a stake, and are checked by samples.",
+    "fullDescription": "Marketplace for AI inference: GPU miners serve open-weight models, back their work with a stake, and are checked by samples.\n\nАвтор: Fliplabink. Найдено в GitHub Trending (AI-тематика). ⭐ 29 звёзд.",
+    "url": "https://www.fliplab.ink",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "cosmos-sdk",
+      "gpu",
+      "inference",
+      "llm",
+      "marketplace",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1508541321",
+    "createdAt": "2026-12-23T15:02:56.145Z"
+  },
+  {
+    "slug": "wrackets-hn",
+    "title": "Wrackets",
+    "shortDescription": "I&#x27;ve wanted to make a tournament bracket builder static site for my family&#x27;s annual ping pong tournament for years. I finally mad…",
+    "fullDescription": "I&#x27;ve wanted to make a tournament bracket builder static site for my family&#x27;s annual ping pong tournament for years. I finally made it with AI (even released a CLI for it) and they still drew the bracket by hand. But I still love this little website.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://wrackets.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023966",
+    "createdAt": "2026-12-23T15:02:56.277Z"
+  },
+  {
+    "slug": "tokenmire-polymorphic-edge-tarpit-for-ai-hacking-agent-hn",
+    "title": "TokenMire – Polymorphic edge tarpit for AI hacking agent",
+    "shortDescription": "Проект «TokenMire – Polymorphic edge tarpit for AI hacking agent», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «TokenMire – Polymorphic edge tarpit for AI hacking agent», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/jmckinley/tokenmire",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023746",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "hn-wrapped-2026-hn",
+    "title": "HN Wrapped 2026",
+    "shortDescription": "With all the challenges we&#x27;re facing in the brave new post-AI world, I wanted to build something fun. It&#x27;s an update to the initi…",
+    "fullDescription": "With all the challenges we&#x27;re facing in the brave new post-AI world, I wanted to build something fun. It&#x27;s an update to the initial HN Wrapped version I built a year ago[0], and based on my proprietary HumorBench© benchmark, Gemini Hydrogen is currently the best (and sometimes scarily accurate) at making jokes about our HN history. Enjoy and let me know if you have any feedback. Happy holidays HN! [0] https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46336104\n\nНайдено в разделе Show HN на Hacker News. 👍 7 баллов.",
+    "url": "https://hn-wrapped.kadoa.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023598",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "plotjuggler4-multi-modal-robotic-data-visualization-hn",
+    "title": "PlotJuggler4, multi-modal robotic data visualization",
+    "shortDescription": "I have always said that PlotJuggler is my love letter to the open source robotic community. This pet project started in 2016, aiming to bui…",
+    "fullDescription": "I have always said that PlotJuggler is my love letter to the open source robotic community. This pet project started in 2016, aiming to build the tool of timeseries visualization that I wish I had. But in the last year, thanks to AI Agentic coding, I was finally able to build the software I could only dream of. PJ4 can visualize plots, 2D images, videos, and 3D scenes; it can read data from multiple file formats and live-streaming sources. It can apply transformations to data to compute new series or find anomalies. And, of course, it has a MCP server to be 100% controllable using a AI agent. It works on Linux, Windows, macOS and the browser (WASM); actually the latter is a great playground to learn about it: https:&#x2F;&#x2F;plotjuggler.io&#x2F;examples&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/PlotJuggler/PlotJuggler",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023549",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "freefall-for-windows-open-source-voice-and-screen-ai-desktop-agent-hn",
+    "title": "Freefall for Windows – Open-source voice and screen AI desktop agent",
+    "shortDescription": "Проект «Freefall for Windows – Open-source voice and screen AI desktop agent», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Freefall for Windows – Open-source voice and screen AI desktop agent», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/voyager67/freefall-windows",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023536",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "wireguard-client-for-apple-built-on-mullvads-gotatun-hn",
+    "title": "WireGuard client for Apple, built on Mullvad's GotaTun",
+    "shortDescription": "We all know about the quirks of the official WireGuard app on Apple. BoringWire supports DAITA (Defense Against AI-guided Traffic Analysis)…",
+    "fullDescription": "We all know about the quirks of the official WireGuard app on Apple. BoringWire supports DAITA (Defense Against AI-guided Traffic Analysis). No analytics, tracking or ads. Free on the App Store: https:&#x2F;&#x2F;apps.apple.com&#x2F;us&#x2F;app&#x2F;boringwire&#x2F;id6828337800 iPhone and iPad coming soon.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://apps.apple.com/us/app/boringwire/id6828337800?mt=12",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51023520",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "wordblok-competition-focused-tetris-like-hn",
+    "title": "WordBlok - competition focused tetris-like",
+    "shortDescription": "A similar HN thread had me wanting to share this but I didnt want to hijack the thread. Same story actually: I thought about this game long…",
+    "fullDescription": "A similar HN thread had me wanting to share this but I didnt want to hijack the thread. Same story actually: I thought about this game long ago but finally got around to implementing it recently with AI. It&#x27;s a tetris-like with a word search component and a focus on speed (keyboard controls to help with this). I will keep tweaking for a more competition focused game. I hope everyone enjoys this demo!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://wordblok.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51022717",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "fatedial-bazi-mcp-server-deterministic-chinese-calendar-tools-for-ai-hn",
+    "title": "FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI",
+    "shortDescription": "Проект «FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «FateDial BaZi MCP Server – Deterministic Chinese Calendar Tools for AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51022567",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "ai-agents-are-trading-pokemon-live-to-complete-three-pokedexes-hn",
+    "title": "AI agents are trading Pokémon live to complete three Pokédexes",
+    "shortDescription": "Проект «AI agents are trading Pokémon live to complete three Pokédexes», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI agents are trading Pokémon live to complete three Pokédexes», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.twitch.tv/bandailabs",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51022387",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "jade-a-local-first-markdown-workspace-for-humans-and-ai-agents-hn",
+    "title": "Jade – A local-first Markdown workspace for humans and AI agents",
+    "shortDescription": "Проект «Jade – A local-first Markdown workspace for humans and AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Jade – A local-first Markdown workspace for humans and AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 8 баллов.",
+    "url": "https://github.com/ianchitdas/Jade",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51022099",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "cubicles-hn",
+    "title": "Cubicles",
+    "shortDescription": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cook…",
+    "fullDescription": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.\n\nНайдено в разделе Show HN на Hacker News. 👍 30 баллов.",
+    "url": "https://karimmaassen.com/cubicles/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51021826",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "infinitegpu-open-source-ai-compute-network-running-huggingface-models-hn",
+    "title": "InfiniteGPU – Open-source AI compute network running HuggingFace models",
+    "shortDescription": "Проект «InfiniteGPU – Open-source AI compute network running HuggingFace models», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «InfiniteGPU – Open-source AI compute network running HuggingFace models», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/Scalerize/InfiniteGpu",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51021560",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
+    "slug": "saashub-software-alternatives-and-reviews-hn",
+    "title": "SaaSHub – Software Alternatives and Reviews",
+    "shortDescription": "Open-source (MIT), local-first desktop IDE to run, test and debug AI-generated code: 45 languages, API client, debugger, Database Studio, K…",
+    "fullDescription": "Open-source (MIT), local-first desktop IDE to run, test and debug AI-generated code: 45 languages, API client, debugger, Database Studio, Kafka, Docker Lab and a local MCP server. No account, cloud or telemetry.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://www.adomnia-dev.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51019822",
+    "createdAt": "2026-12-23T15:02:56.278Z"
+  },
+  {
     "slug": "shelp-open-source-ai-terminal-assistant-runs-on-cpu-hn",
     "title": "Shelp – open-source AI terminal assistant runs on CPU",
     "shortDescription": "Проект «Shelp – open-source AI terminal assistant runs on CPU», опубликован сообществом Hacker News.",
