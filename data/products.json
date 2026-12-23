@@ -1,5 +1,245 @@
 [
   {
+    "slug": "3d-chart-of-ai-model-cost-vs-task-time-vs-intelligence-hn",
+    "title": "3D chart of AI model cost vs. task-time vs. intelligence",
+    "shortDescription": "When thinking about models I primarily look at 3 variables: intelligence, cost, and time spent per task. I wanted to create a 3d visualizat…",
+    "fullDescription": "When thinking about models I primarily look at 3 variables: intelligence, cost, and time spent per task. I wanted to create a 3d visualization to see the pareto frontier on these 3 variables.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://ai-model-frontier.pages.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51028238",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "sumo-a-private-chromium-browser-built-for-you-and-your-ai-agents-hn",
+    "title": "Sumo – A private Chromium browser built for you and your AI agents",
+    "shortDescription": "Проект «Sumo – A private Chromium browser built for you and your AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Sumo – A private Chromium browser built for you and your AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/amplifiedarchitect/SumoBrowser",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51027635",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "tillpad-ephemeral-workspaces-and-hard-spend-caps-for-ai-agents-hn",
+    "title": "Tillpad – Ephemeral workspaces and hard spend caps for AI agents",
+    "shortDescription": "Проект «Tillpad – Ephemeral workspaces and hard spend caps for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Tillpad – Ephemeral workspaces and hard spend caps for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tillpad.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51027239",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "better-hn-chrome-extension-with-tldr-filtering-dark-mode-etc-hn",
+    "title": "Better HN – Chrome extension with tldr, filtering, dark mode, etc.",
+    "shortDescription": "Install link: https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;better-hn&#x2F;phakhfnij... Features: - Hide stories by topic (e…",
+    "fullDescription": "Install link: https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;better-hn&#x2F;phakhfnij... Features: - Hide stories by topic (e.g. AI, crypto, US politics) - Adds a tldr link to stories that displays a short summary when clicked - Adds a dark mode toggle - Highlights new stories that have appeared since your last visit - Highlights busy comment threads - You can disable features you don&#x27;t want\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/alpha21/better-hn",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51027087",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "find-the-ir-code-for-any-tv-with-a-flipper-zero-and-apple-watch-hn",
+    "title": "Find the IR Code for Any TV with a Flipper Zero and Apple Watch",
+    "shortDescription": "I&#x27;ve just bought a second-hand Flipper Zero and started tinkering with it. One of the most useful functions was IR for me. After switc…",
+    "fullDescription": "I&#x27;ve just bought a second-hand Flipper Zero and started tinkering with it. One of the most useful functions was IR for me. After switching from Android to iPhone I miss my old Xiaomi&#x27;s IR transmitter. I tried a few IR apps on the Flipper but I didn&#x27;t find one that could decode a single code and then open the other known buttons of that remote. I grouped the codes by protocol and address. When one code works the other buttons in that group open as a remote. I started building it on Flipper Zero itself and extended it to iPhone and Apple Watch. iPhones have no IR transmitter, so the Flipper still sends the signal and you need a Flipper Zero. The watch connects to it directly without the phone. The app is vibe-coded, so it might miss some functions for now but I can fix&#x2F;add functions if you need. Air conditioners etc. are not supported for now but I can extend the app. Everything is open-source in my repo, so you can contribute too. I am an English Teacher &#x2F; freelance coder so hit me slowly :) The iPhone and Watch app is free on the App Store. If you don&#x27;t have a Flipper you can look around in demo mode: https:&#x2F;&#x2F;apps.apple.com&#x2F;app&#x2F;id6849606680\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/bcanata/flipper-smart-ir-remote",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026864",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "saypace-offline-45-ipa-american-english-audio-lab-and-android-ai-hn",
+    "title": "Saypace – Offline 45-IPA American English Audio Lab and Android AI",
+    "shortDescription": "Проект «Saypace – Offline 45-IPA American English Audio Lab and Android AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Saypace – Offline 45-IPA American English Audio Lab and Android AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://saypace-english.github.io/american-english-ipa-chart/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026629",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "catbox-build-your-own-local-ai-workspace-claude-codex-gemini-hn",
+    "title": "CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
+    "shortDescription": "Проект «CatBox – Build your own local AI workspace (Claude, Codex, Gemini)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «CatBox – Build your own local AI workspace (Claude, Codex, Gemini)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/guigulaoshi/catbox",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026523",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "setti-native-windows-settings-launcher-window-in-47-ms-hn",
+    "title": "Setti – native Windows settings launcher, window in 47 ms",
+    "shortDescription": "Hi. I built Setti because opening a page in Windows Settings costs time twice: the app needs about 484 ms to show a window, and then you cl…",
+    "fullDescription": "Hi. I built Setti because opening a page in Windows Settings costs time twice: the app needs about 484 ms to show a window, and then you click through categories to find the page. Setti is one portable 3.4 MB .exe (Go, raw Win32, no installer, no runtime, no background service, no network). It shows its window in 47 ms and searches all 220 ms-settings: pages plus 25 native toggles while you type — by Russian or English name, keyword or URI, tolerating typos, transposed letters and abbreviations (bt → Bluetooth). Enter opens the page. The 25 toggles (app and system theme, transparency, window animations, file name extensions, hidden files, taskbar alignment, clipboard history, game mode and so on) are read and written directly in HKCU. Every change is appended to a JSONL journal with the previous value, and Ctrl+Z reverts the last one. Nothing outside HKCU is written. Measured on one machine (Ryzen AI 7 445, 32 GB, Windows 11 build 26300) with one harness for both targets, 20 launches each, alternating order, 2 warm-ups discarded, 1 ms polling, warm file cache: - time to a visible window: 47.3 ms median (42.3–58.4) vs 483.7 ms (463.5–562.2) for ms-settings:display - search: 117 µs average over 8 queries (go test -bench, median of 3 runs) - working set when the window appears: 11.6 MB vs 103.3 MB for SystemSettings.exe The harness, the method and the limits are in the README: https:&#x2F;&#x2F;github.com&#x2F;Balanov&#x2F;setti#benchmarks Caveats: the window is detected when it becomes visible, a few milliseconds before its content is fully painted; the Settings window belongs to the shared ApplicationFrameHost.exe; the interface is in Russian, English page names are searchable; tested on Windows 11 build 26300 only; the binary is unsigned, so SmartScreen will ask. Setti was written with an AI coding assistant under my direction; I own the repository and the measurements. Licence: AGPL-3.0-or-later, with a paid commercial licence for organisations that cannot comply with the AGPL. Download: https:&#x2F;&#x2F;github.com&#x2F;Balanov&#x2F;setti&#x2F;releases&#x2F;latest\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/Balanov/setti",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026426",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "tracking-hn-sentiment-on-ai-labs-and-their-models-hn",
+    "title": "Tracking HN sentiment on AI labs and their models",
+    "shortDescription": "Проект «Tracking HN sentiment on AI labs and their models», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Tracking HN sentiment on AI labs and their models», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 188 баллов.",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026332",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "stillsafe-check-what-keys-and-source-maps-your-ai-built-app-ships-hn",
+    "title": "StillSafe – Check what keys and source maps your AI-built app ships",
+    "shortDescription": "Проект «StillSafe – Check what keys and source maps your AI-built app ships», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «StillSafe – Check what keys and source maps your AI-built app ships», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://stillsafe.galgrodetzki.workers.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51026199",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "z0-math-proven-web-framework-for-ai-agents-hn",
+    "title": "Z0 – Math proven web framework for AI agents",
+    "shortDescription": "Проект «Z0 – Math proven web framework for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Z0 – Math proven web framework for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/agentum-cloud/z0",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51025939",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "i-log-ai-outages-breaches-cves-capability-etc-from-170-sources-hn",
+    "title": "I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+    "shortDescription": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for un…",
+    "fullDescription": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event. On top of the events (In Indicators) are two draft indices, where 1.0 is a usual year. Pace measures how fast the frontier is moving: model releases, uptake, research and build-out. It reads about 2.5. Strain measures the cost: software failures, labor and harms, etc recorded in the news. It reads about 1.5. Both show their ranges and inputs. Going to bring in X over the next week or so and really scale up event classification. I think its a really good use of a decision model as now we&#x27;ve parsed 10&#x27;s of thousands of events for 10&#x27;s of dollars and a regex based approach would suck and LLM based approach would be slow and expensive. I also use haiku to combine event into threads where applicable to track evolving stories or situations over time. What I&#x27;d most like: criticism of the Pace&#x2F;Strain method, and sources I&#x27;m missing.\n\nНайдено в разделе Show HN на Hacker News. 👍 8 баллов.",
+    "url": "https://singularityrecord.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51025861",
+    "createdAt": "2026-12-23T20:50:47.256Z"
+  },
+  {
+    "slug": "some-relief-from-hn-fomo-hn",
+    "title": "Some Relief from HN FOMO",
+    "shortDescription": "I&#x27;ve been addicted to HN since 2007. I built this to help me a little bit with that: I want to be able to be &quot;done&quot; with a d…",
+    "fullDescription": "I&#x27;ve been addicted to HN since 2007. I built this to help me a little bit with that: I want to be able to be &quot;done&quot; with a day of HN without constantly refreshing for newer content, and I don&#x27;t want to go over the ad nauseam arguments. It&#x27;s not your typical &quot;AI summary&quot;. It uses the latest DeepSeek Flash model, so it costs me about $2 a day. Not bad. Much like ETFs, of course if everyone switched to consuming HN this way, then the system will break. But sometimes you want to drink out of the firehose, and sometimes, well, you just want to keep that FOMO at bay without a huge cost to your productivity. What do you think?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://histre.com/news/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51025677",
+    "createdAt": "2026-12-23T20:50:47.257Z"
+  },
+  {
+    "slug": "wavespace-a-web-based-music-making-platform-written-by-hand-hn",
+    "title": "Wavespace – A web-based music-making platform written by hand",
+    "shortDescription": "I started working on Wavespace a year and a half ago, as an experiment to see whether I could write a music tracker (similar to FastTracker…",
+    "fullDescription": "I started working on Wavespace a year and a half ago, as an experiment to see whether I could write a music tracker (similar to FastTracker or OpenMPT) that runs in the browser. It took a few tries, but I finally made a working prototype using the Leptos framework for Rust. Gradually, I began to realize that a music-making app could take advantage of the web in ways that would make it distinct from Ableton or FL Studio. I added a backend to let users log in and edit their songs from multiple devices, and a searchable database of instruments published by users. I had the opportunity to spend a semester working on Wavespace for class credit (unfortunately, I also had to take other classes) as part of the Idea to Prototype course in Georgia Tech&#x27;s CREATE-X program. I got feedback from a few students and some invaluable mentorship. A note about &quot;written by hand&quot;: an AI agent has never touched this code. I do occasionally ask Google or ChatGPT questions to figure out where to start when solving a problem or implementing a feature, but I write all the code myself, both for learning (this is my first full-stack app, after all) and to fully understand the codebase.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://wavespace.mondobe.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51025235",
+    "createdAt": "2026-12-23T20:50:47.257Z"
+  },
+  {
+    "slug": "ruvix-a-rust-terminal-editor-inspired-by-my-neovim-setup-hn",
+    "title": "Ruvix – a Rust terminal editor inspired by my Neovim setup",
+    "shortDescription": "Hey Hacker News! I have been working on Ruvix, a text editor that runs in the terminal and is written in Rust. Ruvix aims to bring parts of…",
+    "fullDescription": "Hey Hacker News! I have been working on Ruvix, a text editor that runs in the terminal and is written in Rust. Ruvix aims to bring parts of my Neovim workflow into a binary, so you do not need a full Neovim setup. Some features currently implemented: - Insert and Command modes that behave like Vim. - Catppuccin Mocha color theme. - Hybrid line numbers that combine relative numbers. - Fuzzy file finder for file search. - Buffer switcher that shows previews. - Dashboard that lists files. - Auto-pairing of brackets and notifications. - Split windows that dim panes. Ruvix is still in stages and I am continuing its development. I would appreciate feedback, suggestions and contributions! Repository: https:&#x2F;&#x2F;tangled.org&#x2F;codewithzaqar.tngl.sh&#x2F;ruvix\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tangled.org/codewithzaqar.tngl.sh/ruvix",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51025159",
+    "createdAt": "2026-12-23T20:50:47.257Z"
+  },
+  {
     "slug": "grove-github",
     "title": "grove",
     "shortDescription": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
