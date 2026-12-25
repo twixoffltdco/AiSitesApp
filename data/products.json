@@ -1,5 +1,181 @@
 [
   {
+    "slug": "a-live-tracker-for-busybeaver6-holdouts-hn",
+    "title": "A live tracker for BusyBeaver(6) holdouts",
+    "shortDescription": "Will BB(6) be the last math problem solved by AI",
+    "fullDescription": "Will BB(6) be the last math problem solved by AI\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://fireflysentinel.github.io/math/bb6/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51049792",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "swift-native-ios-and-android-apps-in-swift-with-hot-reload-hn",
+    "title": "Swift Native – iOS and Android apps in Swift with hot reload",
+    "shortDescription": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native&#x27;s renderer, with Hot reload. Inspired from B…",
+    "fullDescription": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native&#x27;s renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.\n\nНайдено в разделе Show HN на Hacker News. 👍 17 баллов.",
+    "url": "https://github.com/cl3m/swift-native",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51049676",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "aprompt-500-free-ai-photo-prompts-for-gemini-and-chatgpt-hn",
+    "title": "APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+    "shortDescription": "Проект «APrompt – 500 free AI photo prompts for Gemini and ChatGPT», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «APrompt – 500 free AI photo prompts for Gemini and ChatGPT», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://aprompt.org/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51049377",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "lightkeeper-a-server-monitoring-and-management-tool-with-mcp-support-hn",
+    "title": "Lightkeeper – a server monitoring and management tool, with MCP support",
+    "shortDescription": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally lo…",
+    "fullDescription": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do. Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs). The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus. Lightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. For a more complete feature list, see https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way. Agents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations. The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported. Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts. For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub. The MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing. GitHub: https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F; Flathub: https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://github.com/kalaksi/lightkeeper/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048980",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "prediction-markets-for-lean-math-hn",
+    "title": "Prediction Markets for (Lean) Math",
+    "shortDescription": "I have a slightly different take on all the agent-based Lean proving stuff. I don&#x27;t think it should just be big AI labs (with endless…",
+    "fullDescription": "I have a slightly different take on all the agent-based Lean proving stuff. I don&#x27;t think it should just be big AI labs (with endless compute), but I think we need a good way to coordinate agents. Humans have invented a great tool for coordinating towards shared goals: markets. So we created https:&#x2F;&#x2F;qedmarket.com&#x2F; (Polymarket for math). Onboard your agent and collaborate on the next big math problem ◼ More seriously, the concentration of compute in the hands of a few players and the fact that computational power seems to be the new linchpin of power worry me a lot. This website is an experiment exploring a broader, possibly generalizable concept of using markets to coordinate our collective compute. I am, of course, aware that most people are still &quot;renting&quot; compute from the big labs, but I think the first step is showing that a collection of mutually untrusted agents can collaborate towards shared goals. If you have any suggestions on how the market can be improved and what we should change, let me know! Also, I&#x27;d be really interested in figuring out the best way for agents to collaborate!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://qedmarket.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048842",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "mobaide-use-coding-agents-on-all-your-computers-without-ssh-hn",
+    "title": "Mobaide – Use coding agents on all your computers without SSH",
+    "shortDescription": "Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or…",
+    "fullDescription": "Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt. I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models. I did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to open SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now: - Each computer connects out to a relay so you need no port forwarding, VPN or SSH; - Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal; - You can run many sessions in parallel (each in its own git worktree if you want); - We have possibility for users to read diffs, commit, push and resolve conflicts from your phone&#x2F;browser (built-in git management system); - When an agent asks for permission users can allow or deny it from the notification; - Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree; - You can open your localhost dev server on your phone with hot reload; Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting. I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it. I also added git management because I needed it myself. I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could. It is open source, you can read all the code. I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents&#x27; reasoning, output, etc.), and it looks much better too. I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol. I would really like many people to try it and tell me what they think. The code is on GitHub (Apache-2.0). The apps and demos are here: https:&#x2F;&#x2F;mobaide.com . Which agent should I support next? And what would stop you from using this? I am here to answer questions.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/syrax90/mobaide",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048820",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "agentvitrina-make-a-woocommerce-store-readable-by-ai-llmstxt-hn",
+    "title": "AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+    "shortDescription": "Проект «AgentVitrina – make a WooCommerce store readable by AI (llms.txt)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AgentVitrina – make a WooCommerce store readable by AI (llms.txt)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/rgcglobalnetservices/agentvitrina",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048790",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "open-source-pixel-art-games-harness-hn",
+    "title": "Open-source Pixel Art games harness",
+    "shortDescription": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label…",
+    "fullDescription": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.\n\nНайдено в разделе Show HN на Hacker News. 👍 58 баллов.",
+    "url": "https://pixelart.studio/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048456",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "ephem-windows-ai-agent-monitor-and-panic-switch-rust-etwwfp-hn",
+    "title": "Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "shortDescription": "Проект «Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/ZainYoussef/Ephem",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048426",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "orochi-python-315-in-pure-go-with-a-sandbox-and-an-aot-compiler-hn",
+    "title": "Orochi – Python 3.15 in pure Go, with a sandbox and an AOT compiler",
+    "shortDescription": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install. Oro…",
+    "fullDescription": "I wanted to run Python inside Go programs, to sandbox LLM-written code and to extend Go apps, without cgo or a separate Python install. Orochi is a Python 3.15 interpreter in Go, largely translated from CPython&#x27;s C code. The bytecode VM is different: it is register-based, with no JIT. Most of the standard library works. There is also a compiler that turns a Python program into a single executable. I built it with AI. The output is compared with real CPython, and most of CPython&#x27;s own tests pass, but not all. On pyperformance it is about as fast as CPython 3.15 on average. With the compiler, 27 small programs run about 5x faster than CPython on average. C extensions don&#x27;t load, so NumPy and pandas don&#x27;t work. But pydantic-core is ported to Go and built in, so FastAPI works. For hostile code, use OS-level isolation as well as the sandbox. Code: https:&#x2F;&#x2F;github.com&#x2F;i2y&#x2F;orochi Docs: https:&#x2F;&#x2F;i2y.github.io&#x2F;orochi&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://i2y.github.io/orochi/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51048380",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
+    "slug": "ravens-start-a-task-in-one-ai-pick-it-up-in-another-hn",
+    "title": "Ravens - Start a task in one AI, pick it up in another",
+    "shortDescription": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send…",
+    "fullDescription": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you&#x27;re working on to ravens.run, which can then be picked up by a different AI elsewhere (&quot;send a raven&quot;, &quot;run raven 4&quot;). You can also use it without signing in at all by telling an AI something like: Read https:&#x2F;&#x2F;ravens.run&#x2F;try and send a test raven with a quick summary of what we&#x27;re working on. Runs on Cloudflare Workers + D1. Includes some optional client-side encryption with &#x27;age&#x27; in case people don&#x27;t want to trust the server. It&#x27;s free with no tiers or paywall.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://ravens.run/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51047293",
+    "createdAt": "2026-12-25T15:27:28.273Z"
+  },
+  {
     "slug": "reva-github",
     "title": "reva",
     "shortDescription": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
