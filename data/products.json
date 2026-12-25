@@ -1,5 +1,101 @@
 [
   {
+    "slug": "ai-self-portraits-in-svg-hn",
+    "title": "AI Self Portraits in SVG",
+    "shortDescription": "I find AI art interesting only when it says something about the underlying model. Here is my take. Enjoy and happy holidays!",
+    "fullDescription": "I find AI art interesting only when it says something about the underlying model. Here is my take. Enjoy and happy holidays!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aiselfsvgs.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51053644",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
+    "slug": "visualizing-the-anomalous-kinetic-energy-of-dropped-airpods-hn",
+    "title": "Visualizing the anomalous kinetic energy of dropped AirPods",
+    "shortDescription": "Every time I drop my airpods I&#x27;m always amazed at the velocity in which they shoot out of there. Thought it would be funny to visualiz…",
+    "fullDescription": "Every time I drop my airpods I&#x27;m always amazed at the velocity in which they shoot out of there. Thought it would be funny to visualize the physics of it.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51052793",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
+    "slug": "codeverifydev-detected-6-h-23-med-and-16l-priority-bugs-in-bun-for-7-hn",
+    "title": "Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7",
+    "shortDescription": "Reminder, this repository was built by the smartest AI models on the planet Get codeverify.dev today to completely change how you code. You…",
+    "fullDescription": "Reminder, this repository was built by the smartest AI models on the planet Get codeverify.dev today to completely change how you code. You no longer need agentic code verification\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/oven-sh/bun/issues/51786",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51052289",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
+    "slug": "clothes-swap-browser-based-ai-clothes-swapping-on-device-and-private-hn",
+    "title": "Clothes Swap – browser-based AI clothes swapping, on-device and private",
+    "shortDescription": "Проект «Clothes Swap – browser-based AI clothes swapping, on-device and private», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Clothes Swap – browser-based AI clothes swapping, on-device and private», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://swaptryon.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51051442",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
+    "slug": "canard-a-zulip-client-written-in-rust-with-iced-hn",
+    "title": "Canard, a Zulip client written in Rust with iced",
+    "shortDescription": "Hi, I&#x27;m Andy. I&#x27;ve been writing Rust and iced libraries for a couple of years now, but this is the first time I&#x27;ve had a cha…",
+    "fullDescription": "Hi, I&#x27;m Andy. I&#x27;ve been writing Rust and iced libraries for a couple of years now, but this is the first time I&#x27;ve had a chance to publish a short, sweet and hopefully useful app to share with others. I started writing Canard back when Discord announced they&#x27;d require age verification. In the iced Discord server, most of us wanted to move to Zulip but hated how the topic experience felt for day-to-day chatting, so I wondered if I could make it feel like Discord. I didn&#x27;t get around to finishing it right away, as I had to spend time on my main project. But as part of that project, I built a shadcn&#x2F;ui clone for iced named icedcn ( https:&#x2F;&#x2F;icedcn.airstrike.fyi ). So I thought: why not dogfood icedcn to finish the Zulip client I had started? This is the result. It&#x27;s highly experimental and I&#x27;ve only tested it myself on macOS, but others have been able to use it on Linux with no issues. I&#x27;d love to hear what you think! Above all, I wanted to show the community what you can build with iced these days and how fast it feels.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://canard.airstrike.fyi/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51051095",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
+    "slug": "i-remade-rust-legacy-2015-in-rust-using-ai-hn",
+    "title": "I remade Rust Legacy (2015) in Rust using AI",
+    "shortDescription": "I remade Rust Legacy 2015, which is no longer supported by Facepunch, by porting the client to the web and the backend to Rust.",
+    "fullDescription": "I remade Rust Legacy 2015, which is no longer supported by Facepunch, by porting the client to the web and the backend to Rust.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://rustinrust.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51051041",
+    "createdAt": "2026-12-25T20:46:19.225Z"
+  },
+  {
     "slug": "a-live-tracker-for-busybeaver6-holdouts-hn",
     "title": "A live tracker for BusyBeaver(6) holdouts",
     "shortDescription": "Will BB(6) be the last math problem solved by AI",
