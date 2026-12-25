@@ -1,5 +1,107 @@
 [
   {
+    "slug": "reva-github",
+    "title": "reva",
+    "shortDescription": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
+    "fullDescription": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\n\nАвтор: EynaExp. Найдено в GitHub Trending (AI-тематика). ⭐ 24 звёзд.",
+    "url": "https://github.com/EynaExp/reva#readme",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "binary-analysis",
+      "docker",
+      "ghidra",
+      "mcp",
+      "radare2",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510681397",
+    "createdAt": "2026-12-25T07:54:12.631Z"
+  },
+  {
+    "slug": "quarry-an-open-source-native-database-client-with-an-ai-helper-hn",
+    "title": "Quarry – an open-source native database client with an AI helper",
+    "shortDescription": "Проект «Quarry – an open-source native database client with an AI helper», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Quarry – an open-source native database client with an AI helper», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Dipendra-creator/quarry",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51046113",
+    "createdAt": "2026-12-25T07:54:12.572Z"
+  },
+  {
+    "slug": "ohmywired-helps-coding-agents-talk-to-each-other-hn",
+    "title": "Ohmywired helps coding agents talk to each other",
+    "shortDescription": "Who said that? I work with several AI assistants at once, using herdr and other tools to help them work together. One of the challenges I k…",
+    "fullDescription": "Who said that? I work with several AI assistants at once, using herdr and other tools to help them work together. One of the challenges I kept running into is the fact that agents couldn&#x27;t easily identify, talk to each other, and most importantly be able to separate messages from me and from other agents. This caused my agents (mostly Claude) to spend valuable tokens questioning the validity of messages from other agents. They kept reaching out for my prompt, almost as if they needed my permission to trust their colleagues since they weren&#x27;t sure if they were just pretending to be me. To solve that problem I built ohmywired (omw) which is a tool that builds on top of herdr to provide agents a way to talk to each other and be able to differentiate messages from one another and messages from me, which allows them to stay on task and trust each other more easily. Here&#x27;s why I built it: https:&#x2F;&#x2F;sambatista.com&#x2F;blog&#x2F;ohmywired-help-your-coding-agent... Have you run into agent to agent communication challenges? How have you solved them? I&#x27;d love to know!\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/ohmywired/omw",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51045916",
+    "createdAt": "2026-12-25T07:54:12.573Z"
+  },
+  {
+    "slug": "yolo-ai-one-prefix-for-every-ai-clis-skip-permissions-flag-hn",
+    "title": "YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "shortDescription": "Проект «YOLO-AI – One prefix for every AI CLI's skip-permissions flag», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «YOLO-AI – One prefix for every AI CLI's skip-permissions flag», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/2501224066/yolo-ai",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51045912",
+    "createdAt": "2026-12-25T07:54:12.573Z"
+  },
+  {
+    "slug": "read-what-ai-said-about-a-company-you-know-hn",
+    "title": "Read what AI said about a company you know",
+    "shortDescription": "Проект «Read what AI said about a company you know», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Read what AI said about a company you know», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://app.broadcastwell.com/named",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51045699",
+    "createdAt": "2026-12-25T07:54:12.573Z"
+  },
+  {
+    "slug": "i-asked-the-ai-agents-who-built-my-heart-of-the-lake-to-go-live-in-it-hn",
+    "title": "I asked the AI agents who built my heart of the lake to go live in it",
+    "shortDescription": "Проект «I asked the AI agents who built my heart of the lake to go live in it», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I asked the AI agents who built my heart of the lake to go live in it», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://eim1verse.com/#raft",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51044950",
+    "createdAt": "2026-12-25T07:54:12.573Z"
+  },
+  {
     "slug": "typ0-github",
     "title": "typ0",
     "shortDescription": "On a mission to build the world's smallest and fastest terminal coding agent.",
