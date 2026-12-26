@@ -1,5 +1,371 @@
 [
   {
+    "slug": "clickup-full-bajaren-github",
+    "title": "clickup-full-bajaren",
+    "shortDescription": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+    "fullDescription": "Connect AI assistants to ClickUp and call API operations through a local MCP server.\n\nАвтор: moysesinsan23. Найдено в GitHub Trending (AI-тематика). ⭐ 132 звёзд.",
+    "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "claude-code",
+      "claude-duet",
+      "clickup",
+      "clickup-api",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511547578",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "nexile-interior-ai-github",
+    "title": "nexile-interior-ai",
+    "shortDescription": "Open-source AI interior designer: a ReAct agent restyles a room photo while preserving its layout and returns real, purchasable products (p…",
+    "fullDescription": "Open-source AI interior designer: a ReAct agent restyles a room photo while preserving its layout and returns real, purchasable products (pgvector-matched). Spring Boot + Kotlin Multiplatform Android. AGPL-3.0.\n\nАвтор: PavelDemyanenko. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://github.com/PavelDemyanenko/nexile-interior-ai",
+    "category": "ai-tool",
+    "tags": [
+      "agpl-3-0",
+      "ai",
+      "android",
+      "compose-multiplatform",
+      "generative-ai",
+      "interior-design",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511547068",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "roblox-animation-github",
+    "title": "roblox-animation",
+    "shortDescription": "Recreated the viral Roblox animations entirely with code.",
+    "fullDescription": "Recreated the viral Roblox animations entirely with code.\n\nАвтор: Clara-Vale-Studio. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://claravale.studio/skills/roblox-animation",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "aiagent",
+      "open-source",
+      "skills",
+      "video",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510166110",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "limitdrasil-github",
+    "title": "limitdrasil",
+    "shortDescription": "Desktop widget for AI usage limits: Claude, Codex, Copilot, Antigravity, Cursor and more. Windows and Linux, 14 themes.",
+    "fullDescription": "Desktop widget for AI usage limits: Claude, Codex, Copilot, Antigravity, Cursor and more. Windows and Linux, 14 themes.\n\nАвтор: huseyinatasoy. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/huseyinatasoy/limitdrasil",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "claude",
+      "codex",
+      "copilot",
+      "desktop-widget",
+      "linux",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510110872",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "kinoform-github",
+    "title": "kinoform",
+    "shortDescription": "A time-aware linter for AI-written Three.js animations: finds what goes wrong over time and repairs the camera",
+    "fullDescription": "A time-aware linter for AI-written Three.js animations: finds what goes wrong over time and repairs the camera\n\nАвтор: nurikw3. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://nurikw3.github.io/kinoform/",
+    "category": "ai-tool",
+    "tags": [
+      "3d",
+      "ai",
+      "animation",
+      "claude-code",
+      "linter",
+      "mcp",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1509703284",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "pomboflow-github",
+    "title": "pomboflow",
+    "shortDescription": "CRM de e-mail grátis e de código aberto: caixa de entrada, funil, disparos, automações e IA no seu PC ou VPS. SMTP ou servidor próprio, com…",
+    "fullDescription": "CRM de e-mail grátis e de código aberto: caixa de entrada, funil, disparos, automações e IA no seu PC ou VPS. SMTP ou servidor próprio, com API e MCP.\n\nАвтор: matheusmongarde. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://github.com/matheusmongarde/pomboflow",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "automation",
+      "brasil",
+      "crm",
+      "email",
+      "email-marketing",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510568116",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "lembar-github",
+    "title": "lembar",
+    "shortDescription": "Lembar MD – a small, fast Markdown editor and notes app built with Rust (Tauri). Wiki links, graph view, AI context and MCP. macOS, Windows…",
+    "fullDescription": "Lembar MD – a small, fast Markdown editor and notes app built with Rust (Tauri). Wiki links, graph view, AI context and MCP. macOS, Windows, Linux, Android.\n\nАвтор: zidniryi. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/zidniryi/lembar",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "android",
+      "desktop-app",
+      "graph-view",
+      "knowledge-base",
+      "linux",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511706556",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "happywan-director-github",
+    "title": "happywan-director",
+    "shortDescription": "🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁…",
+    "fullDescription": "🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（不写剧本/不出图/不剪辑）· Pure storyboard & prompt director for HappyWan.\n\nАвтор: lixiaoxiao9888-create. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skill",
+      "ai",
+      "ai-video",
+      "filmmaking",
+      "happywan",
+      "llm",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511076658",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "ai-hot-desk-github",
+    "title": "ai-hot-desk",
+    "shortDescription": "Windows 桌面 AI 热点聚合助手：124 个 AI RSS + 微信公众号采集 + DeepSeek 精选摘要与每日日报。纯本地运行，仅标准库，提供单文件 exe。",
+    "fullDescription": "Windows 桌面 AI 热点聚合助手：124 个 AI RSS + 微信公众号采集 + DeepSeek 精选摘要与每日日报。纯本地运行，仅标准库，提供单文件 exe。\n\nАвтор: liyaoxin0324. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/liyaoxin0324/ai-hot-desk",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "deepseek",
+      "desktop-app",
+      "news-aggregator",
+      "rss",
+      "tkinter",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1509781308",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "devmindai-github",
+    "title": "devmindai",
+    "shortDescription": "🚀 AI Developer Toolkit — Your AI-powered engineering assistant. Understand code. Detect problems. Generate documentation. Improve architec…",
+    "fullDescription": "🚀 AI Developer Toolkit — Your AI-powered engineering assistant. Understand code. Detect problems. Generate documentation. Improve architecture. Build better software.\n\nАвтор: mscbuild. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/mscbuild/devmindai",
+    "category": "chatbot",
+    "tags": [
+      "agentic-ai",
+      "ai",
+      "assistant",
+      "automation",
+      "autonomous-agents",
+      "awesome",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510477051",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "manju-aigc-github",
+    "title": "manju-aigc",
+    "shortDescription": "屾哥AIGC：短剧 / 漫剧带货与电商内容生产的 AI 创作平台（PolyForm Noncommercial 1.0.0，仅限非商业使用）",
+    "fullDescription": "屾哥AIGC：短剧 / 漫剧带货与电商内容生产的 AI 创作平台（PolyForm Noncommercial 1.0.0，仅限非商业使用）\n\nАвтор: wangzibiao. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/wangzibiao/manju-aigc",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "aigc",
+      "ecommerce",
+      "nextjs",
+      "noncommercial",
+      "short-drama",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511261583",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "suflor-github",
+    "title": "suflor",
+    "shortDescription": "A teleprompter from the best version of you. Suflör hears the question in a live call, shows it in your language and brings up your answer.…",
+    "fullDescription": "A teleprompter from the best version of you. Suflör hears the question in a live call, shows it in your language and brings up your answer. Works directly with Claude, Codex or Gemini.\n\nАвтор: yamancan. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/yamancan/suflor",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "claude-code",
+      "macos",
+      "meetings",
+      "openrouter",
+      "swift",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510190573",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "neuronest-github",
+    "title": "NeuroNest",
+    "shortDescription": "Modern phones scatter your life across dozens of apps, PDFs, screenshots, emails, and bookmarks. NeuroNest brings everything together into…",
+    "fullDescription": "Modern phones scatter your life across dozens of apps, PDFs, screenshots, emails, and bookmarks. NeuroNest brings everything together into one fast, local-first Spotlight deck with bundled on-device AI\n\nАвтор: madhav-manchanda. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/madhav-manchanda/NeuroNest",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "android",
+      "android-app",
+      "android-application",
+      "memory",
+      "on-device-ai",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1510657557",
+    "createdAt": "2026-12-26T00:52:53.956Z"
+  },
+  {
+    "slug": "a-maptimeline-showing-people-groups-alive-at-the-same-time-hn",
+    "title": "A map/timeline showing people groups alive at the same time",
+    "shortDescription": "I&#x27;ve always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on th…",
+    "fullDescription": "I&#x27;ve always found it fascinating to think about timeline of the history of our species, especially as it relates to our movement on the world map, for example which civilizations existed at the same time, while likely being unaware of each other (in most cases). To help illustrate this, I created a free and open source map&#x2F;timeline where you can pick any year and see who was living where. No ads, no accounts, no tracking, just for education purposes. The Human Timeline Project is a world map of states and peoples with a year control, plus a timeline from 100,000 BC to today. Every country is drawn at its true size, and every entry has sources and citations. It runs as static files with no accounts and no tracking. It&#x27;s built with TypeScript, Vite, Canvas 2D and GSAP, with no framework. The code is MIT, and our own data is CC BY 4.0. Code: https:&#x2F;&#x2F;github.com&#x2F;jsabutis&#x2F;human-timeline-project An AI model read the sources and wrote the entries, so no real historian has reviewed them yet, but I&#x27;m hoping to change that. I&#x27;m looking for contribution from experts in the field, but also for collaborators. You don&#x27;t need to be a historian: tell me what&#x27;s missing from the part of the world you know, point me to a good source, or help with the code. If you do study history, I&#x27;d especially like you to check the entries in your area. Really appreciate any feedback on the tool, and I hope you have fun using it.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://humantimelineproject.pages.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51055504",
+    "createdAt": "2026-12-26T00:52:54.118Z"
+  },
+  {
+    "slug": "which-ai-builds-the-best-3d-models-hn",
+    "title": "Which AI builds the best 3D models?",
+    "shortDescription": "Проект «Which AI builds the best 3D models?», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Which AI builds the best 3D models?», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://rickshawbench.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51054664",
+    "createdAt": "2026-12-26T00:52:54.118Z"
+  },
+  {
+    "slug": "atlas-on-device-wikipedia-and-on-device-ai-hn",
+    "title": "Atlas: on-device Wikipedia and on-device AI",
+    "shortDescription": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipe…",
+    "fullDescription": "TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no account creation, no tracking, no in-app purchases Hey everyone! A few days ago I wondered what the current state of local models for the iPhone is. While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front. There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos. You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful. That&#x27;s why I built Atlas. It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images. Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images. The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article. The agent also has ability to evaluate JavaScript (e.g. for doing simple math). All that said: If you are used to agents powered by larger (and especially newer, larger) models: this is not like that. Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast. That said: it is very magical to have all of that working in your pocket, completely off-line. Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage. In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5. I also hope to see more activity in this space from other labs. This is not yet GPT-5 in your pocket. But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code. Looking forward to any feedback or thoughts you have!\n\nНайдено в разделе Show HN на Hacker News. 👍 6 баллов.",
+    "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51054102",
+    "createdAt": "2026-12-26T00:52:54.118Z"
+  },
+  {
+    "slug": "zr-ruby-compiler-written-in-ruby-hn",
+    "title": "Zr – Ruby compiler written in Ruby",
+    "shortDescription": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 asse…",
+    "fullDescription": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix. Merry Christmas!\n\nНайдено в разделе Show HN на Hacker News. 👍 14 баллов.",
+    "url": "https://github.com/ryanseys/zr",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51054032",
+    "createdAt": "2026-12-26T00:52:54.118Z"
+  },
+  {
+    "slug": "snow-simulator-hn",
+    "title": "Snow Simulator",
+    "shortDescription": "Проект «Snow Simulator», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Snow Simulator», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://claude.ai/artifact/2952JsybtbdwkHsB2iJmsM",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51053707",
+    "createdAt": "2026-12-26T00:52:54.118Z"
+  },
+  {
     "slug": "ai-self-portraits-in-svg-hn",
     "title": "AI Self Portraits in SVG",
     "shortDescription": "I find AI art interesting only when it says something about the underlying model. Here is my take. Enjoy and happy holidays!",
