@@ -1,5 +1,91 @@
 [
   {
+    "slug": "meeting-room-github",
+    "title": "meeting-room",
+    "shortDescription": "One meeting with Claude, Codex and Gemini in it. Ask once, get an answer from each, let them discuss and vote. Windows app, Arabic and Engl…",
+    "fullDescription": "One meeting with Claude, Codex and Gemini in it. Ask once, get an answer from each, let them discuss and vote. Windows app, Arabic and English.\n\nАвтор: donsinhat. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://github.com/donsinhat/meeting-room",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "arabic",
+      "claude-code",
+      "codex",
+      "gemini",
+      "rust",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512819594",
+    "createdAt": "2026-12-26T22:37:35.853Z"
+  },
+  {
+    "slug": "kite-single-binary-zig-kafka-cli-for-shell-pipelines-and-ai-agents-hn",
+    "title": "Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+    "shortDescription": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.",
+    "fullDescription": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a 1MB binary, no JVM.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/addisonhuddy/kite",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51067065",
+    "createdAt": "2026-12-26T22:37:35.704Z"
+  },
+  {
+    "slug": "grasp-extract-codebase-md-files-into-actionable-rules-hn",
+    "title": "Grasp – Extract codebase .md files into actionable rules",
+    "shortDescription": "Hi everyone, A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I…",
+    "fullDescription": "Hi everyone, A big issue I have with AI is markdown files. I often find that it can be difficult for AI to really follow the instructions I provide consistently. For agentic coding loops, this deteriorates into loops of AI slop code that gets worse and worse as the codebase grows. I built grasp ([ https:&#x2F;&#x2F;github.com ]( https:&#x2F;&#x2F;github.com )) which replaces the `.md` file with `.lp` files. This allows rules to be first-class citizens in the codebase and be actionable. For a bit of background, a rule looks something like this: ```prolog violation(&quot;no-direct-redis&quot;, File) :- imports(File, &quot;redis&quot;), File != &quot;app&#x2F;redis_store.py&quot;. ``` This is fairly simple to understand. It flags a violation if a file imports `redis` and that file isn&#x27;t `app&#x2F;redis_store.py`. Even better, `grasp` automatically infers rules like this from conventions your codebase already follows. This structure is used to build rules which can then be programmatically checked using grasp on your codebase to provide fast and verifiable feedback. (It&#x27;s also very fast!!) Right now I support TypeScript, JavaScript, Go, Rust, Python, and Bash, and I&#x27;m looking to expand, improve, and grow the project. If this sounds interesting, check it out!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/GidiGumDrop/grasp",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51065814",
+    "createdAt": "2026-12-26T22:37:35.704Z"
+  },
+  {
+    "slug": "control-an-obsbot-tiny-2-webcam-from-python-or-an-ai-agent-hn",
+    "title": "Control an OBSBOT Tiny 2 webcam from Python or an AI agent",
+    "shortDescription": "I&#x27;m building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats t…",
+    "fullDescription": "I&#x27;m building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically. The OBSBOT Tiny 2 Lite is relatively inexpensive at the moment, and has a motorized gimbal&#x2F;PTZ. I put this Python library together to aim it from code, CLI, MCP, etc. It&#x27;s kinda fun to let an agent control it. It doesn&#x27;t need a driver and doesn&#x27;t take over the camera, so you can still use the video stream in other programs while this controls it. More details: https:&#x2F;&#x2F;doug.sh&#x2F;posts&#x2F;obsbot-tiny2&#x2F; Docs: https:&#x2F;&#x2F;doug.sh&#x2F;docs&#x2F;obsbot-tiny2&#x2F;\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51065374",
+    "createdAt": "2026-12-26T22:37:35.704Z"
+  },
+  {
+    "slug": "i-made-a-little-time-machine-to-go-phone-shopping-in-2006-hn",
+    "title": "I made a little time machine to go phone shopping in 2006",
+    "shortDescription": "There&#x27;s a moment in the iPhone keynote where Steve shows how you can scroll with your finger and the crowd goes crazy, laughing and ch…",
+    "fullDescription": "There&#x27;s a moment in the iPhone keynote where Steve shows how you can scroll with your finger and the crowd goes crazy, laughing and cheering. I was thinking about how hard it is to appreciate the surprise of that moment, now that it&#x27;s become mundane. To try putting myself back in that context, I made a bit of immersive&#x2F;interactive history to imagine being back in Dec 2006, browsing holiday gift guides on Windows XP, going to the local mall and actually fiddling with the phones at the time. It&#x27;s satisfying to play with the slick flip of the Sidekick and the Motorola RAZR, and remember believing that the Palm Treo + stylus was the most advanced thing out there :) This was really fun to make - at some points I felt like I was directing a short film, at others making a game. More broadly, I&#x27;ve been mulling over this question a lot - how do we understand the context of an idea? For some ideas that seem obvious in hindsight, we lose the surprise and the controversy. For others, we forget that some ideas were &quot;in the air&quot;. There&#x27;s always a zeitgeist: What did we find important at the time? What did people believe would be the future? What was considered &quot;good&quot;? What was thought of as inevitable? By understanding this, can we tune our ability to recognize the ideas that last? X thread: https:&#x2F;&#x2F;x.com&#x2F;realJessyLin&#x2F;status&#x2F;2136897693196943612\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://labs.jessylin.com/iphone",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51065206",
+    "createdAt": "2026-12-26T22:37:35.704Z"
+  },
+  {
     "slug": "lodge-github",
     "title": "lodge",
     "shortDescription": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.",
