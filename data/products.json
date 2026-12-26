@@ -1,5 +1,145 @@
 [
   {
+    "slug": "lodge-github",
+    "title": "lodge",
+    "shortDescription": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.",
+    "fullDescription": "AI for the whole company. Open-source business-level infrastructure that people and AI agents build on.\n\nАвтор: lodge-data. Найдено в GitHub Trending (AI-тематика). ⭐ 7 звёзд.",
+    "url": "https://lodgelabs.ai",
+    "category": "ai-tool",
+    "tags": [
+      "agents",
+      "ai",
+      "mcp",
+      "ontology",
+      "open-core",
+      "operational-ai",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511708008",
+    "createdAt": "2026-12-26T18:45:22.221Z"
+  },
+  {
+    "slug": "agent-powersnvim-github",
+    "title": "agent-powers.nvim",
+    "shortDescription": "Production-grade AI agent workflows for Neovim",
+    "fullDescription": "Production-grade AI agent workflows for Neovim\n\nАвтор: pyman666. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://github.com/pyman666/agent-powers.nvim",
+    "category": "productivity",
+    "tags": [
+      "agent",
+      "ai",
+      "neovim",
+      "neovim-plugin",
+      "nvim",
+      "nvim-plugin",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511175778",
+    "createdAt": "2026-12-26T18:45:22.221Z"
+  },
+  {
+    "slug": "every-sign-counts-teaching-ai-to-recognize-indian-sign-language-hn",
+    "title": "Every Sign Counts: Teaching AI to Recognize Indian Sign Language",
+    "shortDescription": "Hello all, We have been working on collecting a large dataset for Indian Sign Language. It differs from existing works in that the signs ar…",
+    "fullDescription": "Hello all, We have been working on collecting a large dataset for Indian Sign Language. It differs from existing works in that the signs are co-articulated, meaning they reflect signing as it happens naturally in everyday signing. We have released datasets as well as some baselines.The hope is that if someone is working on ISL, they can measure how well their automatic translation works on us. Longer term, we want to create even larger open source datasets that enable models that actually work in practice. Please let us know if you find this interesting. Important Caveat: The project was conceived by hearing folks (us), even though we did collaborate with Deaf folks and their family members, and may reflect certain harmful biases. We sincerely hope they are minimal though.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://vrroom.github.io/everysigncounts/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51063868",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
+    "slug": "icarus-a-fast-cc-ide-for-windows-hn",
+    "title": "Icarus, a fast C/C++ IDE for Windows",
+    "shortDescription": "In 2024, I was using Visual Studio, which, at the time took an extremely stupid amount of RAM, was slow to start, made debugging painful an…",
+    "fullDescription": "In 2024, I was using Visual Studio, which, at the time took an extremely stupid amount of RAM, was slow to start, made debugging painful and had a lot of performance hiccups, so I started building (in C99, using what I learnt from Handmade Network and Handmade Hero, which I was following at the time, highly reccomended btw...) what started as my platform layer called Pivot, which I later used to build Icarus... Icarus is a Windows IDE for C and C++ written using Win32 API, Direct2D and DirectWrite (thanks to Martins Mozeiko for his c_d2d_dwrite repo, which allowed me to compile using those in C) (it used PURE GDI for over a YEAR) It is a single, self contained executable sized about 2MB, and sits around 40 MB of RAM with a project open. It has syntax highlighting, multi-caret, splits, vim mode, indexing with go to definition, completion and signature help, builds using your installed MSVC, Clang or GCC, and a debugger (breakpoints, call stack, variables, memory, registers, watch), a profiler, Git, a hex editor, rename-symbol and project templates. It launches instantly, in under a millisecond, even in large projects. Visual Studio 2026 for reference, takes about 5 seconds on an EMPTY project! I also tried cold launch, project creation and search on a 6.1 GB Chromium checkout (about 90k code files, over 500k total), you can check those benchmarks on my Twitter&#x2F;X account. It only runs on Windows 10&#x2F;11 x64, it only focuses on C and C++. It is written and maintained by one person, so don&#x27;t expect Visual Studio&#x27;s feature set (which, in my opinion, still doesn&#x27;t justify it&#x27;s slowness...). The demo is a free single exe download with no time limit. It is meant to test how the editor feels on a small project, the debugger, profiler, git, themes, find in files, code formatting, refactoring and template export are only in the full version. The full version is $49.99 once on Payhip, no subscription: https:&#x2F;&#x2F;payhip.com&#x2F;b&#x2F;beLBt I&#x27;ll leave this note given the current AI crisis: It is used in an extremely controlled and limited way, mainly for research (Win32 API details, docs lookups, bugs hunting) and for boilerplate - oh, and for the website... In 2025 I was fooled by the GREATS! I mistakenly thought agentic coding was for me, so I tried using it to write faster, and it really did more damage than anything good. I got code that looked like it worked (it didn&#x27;t, lol), did not fit how the rest of the program worked, there were bugs in places I was not watching, and I&#x27;m still paying the cost of it today. Since then the editor, indexing, debugger and profiler have been designed and written by me, and I read and test everything before it goes in. If you try it and something crashes or behaves badly, feel free to join the Discord linked on the site and I will look into it asap. Thank you for your attention, and happy holidays!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://icarus-ide.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51063362",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
+    "slug": "hench-a-crew-of-ai-bots-working-with-you-hn",
+    "title": "Hench, a crew of AI bots working with you",
+    "shortDescription": "Grok bot had a problem. I couldn&#x27;t do much after I hit my usage limit. I created my own agent, with a mac mini I already own as the se…",
+    "fullDescription": "Grok bot had a problem. I couldn&#x27;t do much after I hit my usage limit. I created my own agent, with a mac mini I already own as the server. I created Hench, a crew of little guys working alongside you, with you, for you. It can work while you are gone, it can work from multiple devices. With Hench, I code a lot with Claude code. Instead of having to SSH into my Mac Mini to run Claude, I use Hench to run Claude Code and tell me when it&#x27;s done. One of the annoying parts of Hench was that the Bots asked permissions for everything. Now they only stop and ask before buying, sending, deleting for good and a few risky stuff. Hench doesn&#x27;t have Voice yet and Hench isn&#x27;t checked by Apple. free and MIT licensed Windows, or a Mac with M1 or newer runs on a Claude or ChatGPT plan, an API key, or a local model\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "http://github.com/carbongotfound/hench",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51063163",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
+    "slug": "snmp-browser-for-windows-with-a-built-in-mcp-server-hn",
+    "title": "SNMP Browser for Windows with a built-in MCP server",
+    "shortDescription": "I added a built in MCP server to the SNMP Browser to allow hybrid access: you can work with your network devices manually through the deskt…",
+    "fullDescription": "I added a built in MCP server to the SNMP Browser to allow hybrid access: you can work with your network devices manually through the desktop interface, or through an AI agent that uses the same application, device profiles, and MIB files.\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51062844",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
+    "slug": "redactzero-local-screenshot-and-prompt-redactor-for-ai-chats-hn",
+    "title": "RedactZero – Local screenshot and prompt redactor for AI chats",
+    "shortDescription": "Проект «RedactZero – Local screenshot and prompt redactor for AI chats», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «RedactZero – Local screenshot and prompt redactor for AI chats», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://chromewebstore.google.com/detail/redactzero-%E2%80%94-hide-secrets/koaojgkkeaellfngaohbljmahchkjaap",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51062251",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
+    "slug": "abs-core-deny-ai-agent-actions-before-execution-signed-receipts-hn",
+    "title": "ABS Core – deny AI agent actions before execution, signed receipts",
+    "shortDescription": "Проект «ABS Core – deny AI agent actions before execution, signed receipts», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «ABS Core – deny AI agent actions before execution, signed receipts», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://docs.abscore.app",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51061547",
+    "createdAt": "2026-12-26T18:45:24.294Z"
+  },
+  {
     "slug": "lembar-github-2",
     "title": "lembar",
     "shortDescription": "Lembar MD – a small, fast Markdown editor and notes app built with Rust (Tauri). Wiki links, graph view, AI context and MCP. macOS, Windows…",
