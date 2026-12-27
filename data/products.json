@@ -1,5 +1,161 @@
 [
   {
+    "slug": "agent-powersnvim-github-2",
+    "title": "agent-powers.nvim",
+    "shortDescription": "Production-grade AI agent workflows for Neovim",
+    "fullDescription": "Production-grade AI agent workflows for Neovim\n\nАвтор: dusk1644. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://github.com/dusk1644/agent-powers.nvim",
+    "category": "productivity",
+    "tags": [
+      "agent",
+      "ai",
+      "neovim",
+      "neovim-plugin",
+      "nvim",
+      "nvim-plugin",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511175778",
+    "createdAt": "2026-12-27T09:11:29.598Z"
+  },
+  {
+    "slug": "nexus-studio-144-github",
+    "title": "nexus-studio-144",
+    "shortDescription": "Ryan Vo | Work in progress: nexus-studio-144",
+    "fullDescription": "Ryan Vo | Work in progress: nexus-studio-144\n\nАвтор: A220man. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/A220man/nexus-studio-144",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512452435",
+    "createdAt": "2026-12-27T09:11:29.598Z"
+  },
+  {
+    "slug": "dlp-in-miser-ai-gateway-hn",
+    "title": "DLP in Miser AI Gateway",
+    "shortDescription": "Проект «DLP in Miser AI Gateway», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «DLP in Miser AI Gateway», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://rajeev.me/writing/miser-dlp-ai-gateway",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51071562",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "pixel-perfect-pixel-art-games-using-openai-and-claude-code-ama-hn",
+    "title": "Pixel-perfect pixel art games using OpenAI and Claude Code – AMA",
+    "shortDescription": "Room builder &#x2F; sloppy game engine &#x2F; template repository to build similar stuff (all gotchas so far documented in AGENTS.md): http…",
+    "fullDescription": "Room builder &#x2F; sloppy game engine &#x2F; template repository to build similar stuff (all gotchas so far documented in AGENTS.md): https:&#x2F;&#x2F;github.com&#x2F;guiprav2&#x2F;tsukuru Music made by Claude Code with Sin: https:&#x2F;&#x2F;sin-music.netlify.app&#x2F; Development platform: https:&#x2F;&#x2F;www.webfoundry.app&#x2F; --- Since time immemorial I&#x27;ve wanted to make my own video-games. I could code all sorts of game engines complex enough for the projects I aimed at building, but artwork has always been a problem. When diffusion models came around, I was pleasantly surprised with their pixel art capabilities, but due to resolution and scaling issues I had never figured a way to make it actually work for me, until now. I won&#x27;t delve into how everything works, but I&#x27;ll say the most important take-away I found here: painting color-coded maps using the editor I built ( https:&#x2F;&#x2F;tsukuru-roulette.netlify.app&#x2F;room-builder.html ), then handing it off to OpenAI image editing API with a prompt that specifies what each color represents often produces close-enough results that Claude Code can then easily measure and nudge into place so you get full image maps (not real tilemaps made from tilesets) with pixel-perfect map element metadata which can be used for collision detection, determining what footstep sound to play (e.g. default&#x2F;wood&#x2F;grass&#x2F;etc), triggering game events, and so on. The entire workflow contained in the repository goes far beyond even that though, with Claude Code autonomously calling OpenAI image editing APIs when prompted for example to generate appropriate layers so sprites can render under things such as rooftops and pillars, make certain map elements change or disappear depending on state (e.g. open&#x2F;closed gates, left&#x2F;right pullable levers, etc), and even animate certain parts of the map. Results are often gorgeous, and the sky seems to be the limit. I tried Grok Build and it wasn&#x27;t able to measure and line up the rectangles post-generation the way Claude Code does. I haven&#x27;t tried Codex. It seems Claude is just formidably good at this job for some reason that&#x27;s not yet clear to me. If anyone has any ideas, lemme know, I&#x27;m curious. Other important game elements such as special effects can also be generated simply by asking ChatGPT to generate e.g. an RPG-like sword slash spritesheet on black background for additive blended rendering, so transparency isn&#x27;t a problem (which probably means Grok Imagine can also pull this one off). That said ChatGPT is also capable of generating appropriately transparent PNG images natively, so maybe that would work too, but usually additive blended effects look better in this case anyway. A demo of this can be seen at: https:&#x2F;&#x2F;tsukuru-roulette.netlify.app&#x2F;battle-demo.html As previously shown here as well, Claude Code with Sin is at times also a pretty competent musical composer for my tastes, so that checkbox gets ticked too. So really the only thing I lack nowadays to build complete 2D video-games are sound effects that require proper samples, such as sword slash, parry noises, and the like. Most sound effects can easily be made with Claude Code and Sin using the built-in synths, SoundFonts, and&#x2F;or MIDI output to DAWs with proper VSTs. It isn&#x27;t one-shot: it still takes retries, scripts that check the results, and a human noticing that a bench is drawn over the hero. The lessons go into AGENTS.md, so the next map goes better. But it doesn&#x27;t take infinite prompting to get very decent results either. That&#x27;s how I&#x27;ve been working the past few days. For a brief sloppy WIP demo that I already feel like abandoning in lieu of the new shiny isometric maps like that chapel I&#x27;ve been building, check out: https:&#x2F;&#x2F;tsukuru-roulette.netlify.app&#x2F;play.html (warning: very sloppy, buggy, and likely soon-to-be-abandoned; still worth sharing I think). AMA!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+    "category": "image-video",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51071418",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "deeptrainer-an-open-source-framework-for-experimental-ai-research-hn",
+    "title": "DeepTrainer – An open-source framework for experimental AI research",
+    "shortDescription": "Проект «DeepTrainer – An open-source framework for experimental AI research», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «DeepTrainer – An open-source framework for experimental AI research», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://deeptrainer.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51071341",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "prburn-client-side-auditor-for-ai-pr-slop-thrash-and-ci-burn-hn",
+    "title": "PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn",
+    "shortDescription": "Проект «PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://prburn.pages.dev/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51070856",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "coevon-zero-llm-repo-map-and-scope-guard-for-ai-coding-agents-hn",
+    "title": "Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+    "shortDescription": "Проект «Coevon – Zero-LLM repo map and scope guard for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Coevon – Zero-LLM repo map and scope guard for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/rockpunkgod/coevon",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51070732",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "unitysvc-a-marketplace-for-services-too-small-for-a-subscription-hn",
+    "title": "UnitySvc – A marketplace for services too small for a subscription",
+    "shortDescription": "I have been building software for 20+ years, and lately I have found myself competing with a lot of &quot;vibe-coded&quot; projects and see…",
+    "fullDescription": "I have been building software for 20+ years, and lately I have found myself competing with a lot of &quot;vibe-coded&quot; projects and seemingly omniscient (and free) personal AI agents like Muse. Fortunately, there&#x27;s still something AI agents can&#x27;t do: individuals and businesses have access to information that isn&#x27;t readily available to them, and can provide in-depth analysis and take actions in the real world, like a plumber squeezing you in tomorrow. For example, an AI agent can remind you to take out the trash every Monday, but it would not know that a garbage truck broke down and your pickup has been postponed. It wouldn&#x27;t have access to embargoed publications or know that a neighbor is giving away a piece of furniture that you&#x27;ve been looking for. The question is, how can we make it economically practical for individuals and businesses to offer such small, personalized services? That question motivated me to develop https:&#x2F;&#x2F;unitysvc.com , an app platform and marketplace that makes it easier for anyone to publish, deliver, and charge for personalized services. It provides http, smtp, and s3 gateways, a compute cloud, built-in chat rooms and related billing services. One particular feature is that customers can grant apps access to their profile (location, ORCID ID, etc.), AI agent, and notification and email services so that apps can use their existing LLM resources and receive personalized notifications through Discord, ntfy.sh, etc. Customers can use multiple services with a single API key and receive a single statement, while service providers receive aggregated payouts. I wrote a tutorial that builds a trash pickup alert service https:&#x2F;&#x2F;unitysvc.com&#x2F;blog&#x2F;seven-ways-trash-pickup-days . It shows how a waste management company can deliver personalized alerts to HOAs, cities, or individual customers. With fewer than 10 lines of application code, a service can send alerts through each customer&#x27;s preferred notification channel. At $0.01 per alert, customers pay $0.52 per year for weekly alerts, and the provider keeps 80%, about $4,160 per year at 10k customers. I&#x27;m curious whether any of you have built, or considered building, something that people would find useful but that you couldn&#x27;t justify charging a subscription for. Would a platform like this make a difference?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://unitysvc.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51070240",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
+    "slug": "sagasu-ask-your-own-questions-about-what-a-site-visitor-will-do-next-hn",
+    "title": "Sagasu – Ask your own questions about what a site visitor will do next",
+    "shortDescription": "Проект «Sagasu – Ask your own questions about what a site visitor will do next», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Sagasu – Ask your own questions about what a site visitor will do next», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://sagasu.ai/demo",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51069967",
+    "createdAt": "2026-12-27T09:11:29.564Z"
+  },
+  {
     "slug": "system-prompts-ai-tools-github",
     "title": "system-prompts-ai-tools",
     "shortDescription": "What is this archive?",
