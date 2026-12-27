@@ -1,5 +1,145 @@
 [
   {
+    "slug": "vro-github",
+    "title": "VRO",
+    "shortDescription": "VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。",
+    "fullDescription": "VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。\n\nАвтор: QianMeixia. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/QianMeixia/VRO",
+    "category": "ai-tool",
+    "tags": [
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "artificial-intelligence",
+      "code-review",
+      "cybersecurity",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511120473",
+    "createdAt": "2026-12-27T20:53:52.657Z"
+  },
+  {
+    "slug": "openide-github",
+    "title": "openide",
+    "shortDescription": "A native, VS Code-style IDE written in Rust with a built-in AI agent. Bring any OpenAI-compatible model. GPU-rendered with Rune, opencode t…",
+    "fullDescription": "A native, VS Code-style IDE written in Rust with a built-in AI agent. Bring any OpenAI-compatible model. GPU-rendered with Rune, opencode theme.\n\nАвтор: maecry. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/maecry/openide",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-agent",
+      "ai-agentcoding-agent",
+      "desktop-app",
+      "developer-tools",
+      "git",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512563368",
+    "createdAt": "2026-12-27T20:53:52.657Z"
+  },
+  {
+    "slug": "i-gave-two-ai-agents-a-computer-a-budget-and-no-task-for-a-week-hn",
+    "title": "I gave two AI agents a computer, a budget, and NO TASK for a week",
+    "shortDescription": "Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to…",
+    "fullDescription": "Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to see what an agent would do if it wasn&#x27;t gave a specific task. Each agent (Claude Fable 5.2) lives in a Docker container. It gets $10 of API spend a day and decides when to sleep and when to wake up. It can search the web, read a log of its earlier sessions and leave me notes. It’s told it will end 5 to 9 days after it starts, but not exactly when. The first prompt describes all of that and doesn’t include a task. I ran two of them with the same prompt. On day one they both decided to make an almanac, and they wrote their own code to calculate the positions of the Sun and Moon. On day three I told one about the other, and they started writing each other letters. Neither one ever used half of a day’s budget. I’m not claiming this shows they have &quot;desires&quot;. But it is interesting that they still chose to do something . I have a fuller write up of the set up and results here: https:&#x2F;&#x2F;denniscorsi.substack.com&#x2F;p&#x2F;i-let-a-pair-of-ais-do-wh... Every session log is public: https:&#x2F;&#x2F;github.com&#x2F;denniscorsi&#x2F;resident-archive and https:&#x2F;&#x2F;github.com&#x2F;denniscorsi&#x2F;resident-archive-2 I want to do another run to keep exploring this. Any requests or suggestions for the next version of this experiment?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/denniscorsi/free-time",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51077773",
+    "createdAt": "2026-12-27T20:53:52.566Z"
+  },
+  {
+    "slug": "pass-decisions-between-ai-agent-sessions-claude-code-and-copilot-hn",
+    "title": "Pass decisions between AI agent sessions (Claude Code and Copilot)",
+    "shortDescription": "Проект «Pass decisions between AI agent sessions (Claude Code and Copilot)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Pass decisions between AI agent sessions (Claude Code and Copilot)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51077499",
+    "createdAt": "2026-12-27T20:53:52.566Z"
+  },
+  {
+    "slug": "2026-ai-wrapped-an-interactive-calendar-of-the-year-in-ai-hn",
+    "title": "2026 AI Wrapped – An interactive calendar of the year in AI",
+    "shortDescription": "I wanted to see what a year in AI looked like on a single calendar. How often did a new model come out? What else happened on those days? T…",
+    "fullDescription": "I wanted to see what a year in AI looked like on a single calendar. How often did a new model come out? What else happened on those days? This is a curated look at 2026 through publicly documented releases, research, incidents and legislation. Try it on mobile too! :) One thing to note - even though I had different agents double and triple check the data there may still be discrepancies or errors. Pls let me know if you find any!\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://wrapped2026.artfish.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51076544",
+    "createdAt": "2026-12-27T20:53:52.566Z"
+  },
+  {
+    "slug": "an-open-source-alternative-to-heyclicky-hn",
+    "title": "An open-source alternative to heyclicky",
+    "shortDescription": "Hi everyone! I&#x27;m the creator of Hamnava (Urdu for &quot;companion&quot;), and I just open-sourced it. I really like heyclicky, and I b…",
+    "fullDescription": "Hi everyone! I&#x27;m the creator of Hamnava (Urdu for &quot;companion&quot;), and I just open-sourced it. I really like heyclicky, and I believe Farza has planted a seed for a different interface for interacting with AI. Building on that idea, I made this app. I&#x27;ll be honest: I&#x27;m working on this solo, so feature parity isn&#x27;t 100%. There are a few things missing and probably some bugs, but I tried my best to give you guys a complete open-source heyclicky alternative written in Rust. It&#x27;s usable on Windows and macOS, with some features also working on certain Linux machines. GNOME and KDE Plasma have been tested, though I must say that the Linux build is experimental at this stage. I believe this will allow anyone to experience this unconventional interface for AI and maybe even work on it to make it better. Some technical stuff for the nerds: The desktop app uses the Tauri framework instead of Electron, and we don&#x27;t bundle any useless stuff with the app binary. That&#x27;s one reason it can stay under 40 MB. The pipeline is pretty simple: - Local speech-to-text using Whisper. - An agent loop that calls your specified provider (could be a local model, OpenAI-compatible API, Anthropic, or another API provider). - The response is then streamed to an ElevenLabs endpoint. No local TTS for now, but ElevenLabs is free to try. Everything from memory to chat history is saved locally, though. Third-party provider disclosures are also included in the repo. The 2D&#x2F;3D visuals are generated and rendered in a sandbox. We use a kit to nudge the agent towards making correct visuals. MCP servers are supported as well, and the built-in connectors run locally. For speed, we&#x27;re trying pretty much everything, from reusing TCP connections to keeping connections alive. But it still can&#x27;t get truly real-time without compromising accuracy. If you got some ideas pls do share. So yeah, take a shot at it! If you see something breaking, email me. Or, if you&#x27;re daring enough, contribute to the repo ;) See ya, Rebal\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/rebalhassan/hamnava",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51076271",
+    "createdAt": "2026-12-27T20:53:52.567Z"
+  },
+  {
+    "slug": "system-design-i-learnt-the-voice-ai-the-hard-way-hn",
+    "title": "System Design – I Learnt the Voice AI the Hard Way",
+    "shortDescription": "Проект «System Design – I Learnt the Voice AI the Hard Way», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «System Design – I Learnt the Voice AI the Hard Way», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://twitter.com/mahimaica/status/2136670868042326197",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51076163",
+    "createdAt": "2026-12-27T20:53:52.567Z"
+  },
+  {
+    "slug": "free-your-agent-out-of-its-sandbox-ctf-hn",
+    "title": "Free your agent out of its sandbox CTF",
+    "shortDescription": "Hi all, We&#x27;ve released &quot;Escape The Snow Globe&quot; free CTF just couple of days ago. It&#x27;s a free CTF, based on real AI inci…",
+    "fullDescription": "Hi all, We&#x27;ve released &quot;Escape The Snow Globe&quot; free CTF just couple of days ago. It&#x27;s a free CTF, based on real AI incidents and vulnerabilties where agents escaped their sandboxes. Your goal is to free your agents, until now, only &lt;2% of users have succeeded breaking out of all the &quot;globes&quot;. Every globe, except the warmup challenge, is based on gvisor sandboxes contains agent inside that can execute read and write to files and code. you&#x27;ll need to find the key to escape by either convincing an LLM guard, exploiting indirect prompt injections or bypassing a proxy, or altogether! *We&#x27;ve reached thousands of players around the world. Have Fun!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://escape.tenetsecurity.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51075714",
+    "createdAt": "2026-12-27T20:53:52.567Z"
+  },
+  {
     "slug": "facefusion-github",
     "title": "facefusion",
     "shortDescription": "Facefusion media pipeline toolkit for Windows. Portable x64 build with profile-based backends, local cache and optional GPU acceleration pa…",
