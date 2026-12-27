@@ -1,5 +1,285 @@
 [
   {
+    "slug": "facefusion-github",
+    "title": "facefusion",
+    "shortDescription": "Facefusion media pipeline toolkit for Windows. Portable x64 build with profile-based backends, local cache and optional GPU acceleration pa…",
+    "fullDescription": "Facefusion media pipeline toolkit for Windows. Portable x64 build with profile-based backends, local cache and optional GPU acceleration paths.\n\nАвтор: CapitalStylistAnvil. Найдено в GitHub Trending (AI-тематика). ⭐ 20 звёзд.",
+    "url": "https://github.com/CapitalStylistAnvil/facefusion",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "cuda",
+      "developer-tools",
+      "face-swap",
+      "facefusion-portable",
+      "facefusion-setup",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513773306",
+    "createdAt": "2026-12-27T16:27:56.575Z"
+  },
+  {
+    "slug": "deep-live-cam-github",
+    "title": "deep-live-cam",
+    "shortDescription": "Deep Live Cam desktop toolkit for live visual pipelines on Windows 10/11. Self-contained x64 package with local profiles, hot-reload config…",
+    "fullDescription": "Deep Live Cam desktop toolkit for live visual pipelines on Windows 10/11. Self-contained x64 package with local profiles, hot-reload config and minimal dependency footprint.\n\nАвтор: AncientShadowSpiral. Найдено в GitHub Trending (AI-тематика). ⭐ 18 звёзд.",
+    "url": "https://github.com/AncientShadowSpiral/deep-live-cam",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "cuda",
+      "deep-live-cam-portable",
+      "deep-live-cam-setup",
+      "face-swap",
+      "faceswap",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513767644",
+    "createdAt": "2026-12-27T16:27:56.575Z"
+  },
+  {
+    "slug": "deepfacelive-github",
+    "title": "deepfacelive",
+    "shortDescription": "Deepfacelive realtime face pipeline for Windows 10/11. Portable x64 package with local profiles, optional GPU backends and isolated cache d…",
+    "fullDescription": "Deepfacelive realtime face pipeline for Windows 10/11. Portable x64 package with local profiles, optional GPU backends and isolated cache directories.\n\nАвтор: AshNodeInlet. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://github.com/AshNodeInlet/deepfacelive",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "cuda",
+      "deepfacelive-portable",
+      "deepfacelive-setup",
+      "face-swap",
+      "faceswap",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513768999",
+    "createdAt": "2026-12-27T16:27:56.575Z"
+  },
+  {
+    "slug": "sentinux-github",
+    "title": "sentinux",
+    "shortDescription": "AI-assisted Linux security auditor & network leak analyzer for Ubuntu, Debian & Fedora (native CLI + GTK 4 desktop app, strictly read-only)",
+    "fullDescription": "AI-assisted Linux security auditor & network leak analyzer for Ubuntu, Debian & Fedora (native CLI + GTK 4 desktop app, strictly read-only)\n\nАвтор: airoine. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://github.com/airoine/sentinux",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "cybersecurity",
+      "debian",
+      "fedora",
+      "gtk4",
+      "hardening",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511732098",
+    "createdAt": "2026-12-27T16:27:56.575Z"
+  },
+  {
+    "slug": "gamehunt-78-browser-games-people-built-with-ai-hn",
+    "title": "GameHunt – 78 browser games people built with AI",
+    "shortDescription": "Проект «GameHunt – 78 browser games people built with AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «GameHunt – 78 browser games people built with AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gamehunt.lol/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51075022",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "jatayu-a-private-self-hosted-suite-of-apps-with-an-assistant-hn",
+    "title": "Jatayu – a private, self-hosted suite of apps with an assistant",
+    "shortDescription": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it need…",
+    "fullDescription": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized. What it does over a day: - *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals. - *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox. - *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted. - *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time. - *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about. - *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health. These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good. You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed. It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha. 3-minute film: &lt; https:&#x2F;&#x2F;getjatayu.app &gt; Code: &lt; https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu &gt;\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://getjatayu.app/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51074862",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "yeufonic-local-ai-music-studio-with-an-editable-score-yue2-hn",
+    "title": "Yeufonic – Local AI music studio with an editable score (YuE2)",
+    "shortDescription": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I…",
+    "fullDescription": "Yeufonic is a web app to generate music and optionally video. The user can put in as much or as little of their own talent as they wish. I wrote this as a previously active Suno user who is also a songwriter and got fed up with the limitations, and basically wanted something I could run locally and without any arbitrary restrictions. It&#x27;s since been expanded to offer things like karaoke, music videos, and audio processing, and yue2.cpp for those who don&#x27;t like the idea of ComfyUI as the engine (I partly wanted to create Yeufonic as I also don&#x27;t like ComfyUI&#x27;s spaghetti wiring paradigm). Mostly written in Python at the backend and RUST for audio DSP. YuE2 itself is a pretty cool song generator but it was a bit limiting in output. Yeufonic has various features to push the audio generation away from generic repetitive loops. It can get pretty wacky if pushed all the way, which I guess some people may still tap their feet to. You can also modify the score via MIDI&#x2F;piano roll&#x2F;ABC if you wanted to get into the weeds. Music video examples: https:&#x2F;&#x2F;yeufonic.com&#x2F;videos&#x2F; Audio examples: https:&#x2F;&#x2F;yeufonic.com&#x2F;examples&#x2F; Hardware &amp; licensing: - Runs on Windows, Linux with NVIDIA GPU (native installers or Docker), and macOS (Apple Silicon via Metal, though slower than NVIDIA). - The code is available for free non-commercial personal use like the upstream YuE2 weights, which are CC BY-NC 4.0.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/yeufonic/yeufonic",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51074767",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "locall-use-remote-services-through-localhost-no-public-ip-or-vpn-hn",
+    "title": "Locall – Use remote services through localhost. No public IP or VPN",
+    "shortDescription": "A P2P NAT traversal and port forwarding tool, based on iroh. Map remote services to local ports, like ssh -L. Don&#x27;t need public IP, DD…",
+    "fullDescription": "A P2P NAT traversal and port forwarding tool, based on iroh. Map remote services to local ports, like ssh -L. Don&#x27;t need public IP, DDNS, VPN or a self-hosted server. Locall can works together with your existing VPN, without occupying your device&#x27;s VPN slot. You can use it with your ssh, AI agent, self-hosted services, moonlight streaming...etc, and don&#x27;t need expose services to public network. Features: Desktop &amp; Mobile, End-to-end encryption, WebUI+CLI, No account, Open source(MIT&#x2F; Apache2.0) This is the inspiration I had when I develop 涟音Lianyin（my distributed music player）. With Locall, I no longer worry about conflicts between tailscale and clash, and saved my payments for DDNS. So I can easily and securely access my self-hosted services or share them with my family -- just let it running in the background.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/shengyusi-SYS/locall",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51074705",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "shardstow-pack-5676-ebooks-34-gb-into-627-mb-with-an-int-only-llm-hn",
+    "title": "ShardStow – Pack 5,676 ebooks (3.4 GB) into 627 MB with an int-only LLM",
+    "shortDescription": "I built this over the last few days, with using AI as the extreme programming style buddy and me as the strategist(not getting too deep int…",
+    "fullDescription": "I built this over the last few days, with using AI as the extreme programming style buddy and me as the strategist(not getting too deep into the details)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/nandhinianandj/shardstow",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073952",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "an-open-3d-model-of-london-you-can-walk-drive-and-fly-around-hn",
+    "title": "An open 3D model of London you can walk, drive and fly around",
+    "shortDescription": "I&#x27;m trying to utilise AI coding agent&#x27;s recent advancements in 3D modelling to create an accurate and recognisable model of Londo…",
+    "fullDescription": "I&#x27;m trying to utilise AI coding agent&#x27;s recent advancements in 3D modelling to create an accurate and recognisable model of London to drive around in. Thought it would be fun to crowdsource some of this modelling with people at home with spare AI tokens, from people who might find modelling their street fun. Hope you guys enjoy!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://open-3d-london.maxharrison.me",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073855",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "quevvy-all-in-one-ai-app-builder-baas-auth-and-hosting-free-beta-hn",
+    "title": "Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)",
+    "shortDescription": "Проект «Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Quevvy – All-in-one AI app builder, BaaS, Auth, and hosting (free beta)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://quevvy.com/",
+    "category": "no-code",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073836",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "lumenimg-cutouts-lama-eraser-and-alpha-safe-4k-upscale-in-one-tab-hn",
+    "title": "LumenIMG – Cutouts, LaMa eraser, and alpha-safe 4K upscale in one tab",
+    "shortDescription": "Проект «LumenIMG – Cutouts, LaMa eraser, and alpha-safe 4K upscale in one tab», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «LumenIMG – Cutouts, LaMa eraser, and alpha-safe 4K upscale in one tab», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://lumenimg.com/ai-upscale-object-eraser-studio",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073537",
+    "createdAt": "2026-12-27T16:27:56.400Z"
+  },
+  {
+    "slug": "mimamsa-88b-token-indic-sft-and-first-open-rl-dataset-apache-20-hn",
+    "title": "Mimamsa – 8.8B-token Indic SFT and first open RL dataset (Apache 2.0)",
+    "shortDescription": "Проект «Mimamsa – 8.8B-token Indic SFT and first open RL dataset (Apache 2.0)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Mimamsa – 8.8B-token Indic SFT and first open RL dataset (Apache 2.0)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://huggingface.co/collections/compactintelligence-ai/mimamsa-multilingual-indic-instruction-and-reasoning-data",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073256",
+    "createdAt": "2026-12-27T16:27:56.401Z"
+  },
+  {
+    "slug": "orso-open-source-mac-app-that-turns-a-github-repo-to-an-cms-with-ai-hn",
+    "title": "Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
+    "shortDescription": "Проект «Orso – open-source Mac app that turns a GitHub repo to an CMS with AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Orso – open-source Mac app that turns a GitHub repo to an CMS with AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://projectorso.cc/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073186",
+    "createdAt": "2026-12-27T16:27:56.401Z"
+  },
+  {
+    "slug": "fitcheck-estimate-which-local-ai-models-your-gpu-can-run-hn",
+    "title": "FitCheck – estimate which local AI models your GPU can run",
+    "shortDescription": "Проект «FitCheck – estimate which local AI models your GPU can run», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «FitCheck – estimate which local AI models your GPU can run», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://redlinecortex.itch.io/fitcheck",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51073077",
+    "createdAt": "2026-12-27T16:27:56.401Z"
+  },
+  {
+    "slug": "macbeth-as-puppet-theater-hn",
+    "title": "Macbeth as Puppet Theater",
+    "shortDescription": "William Shakespeare&#x27;s Macbeth, reimagined as a digital puppet theatre with modern English dialogue and AI voices.",
+    "fullDescription": "William Shakespeare&#x27;s Macbeth, reimagined as a digital puppet theatre with modern English dialogue and AI voices.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://macbeth.10kilobyte.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51072976",
+    "createdAt": "2026-12-27T16:27:56.401Z"
+  },
+  {
     "slug": "agent-powersnvim-github-2",
     "title": "agent-powers.nvim",
     "shortDescription": "Production-grade AI agent workflows for Neovim",
