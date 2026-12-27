@@ -1,5 +1,177 @@
 [
   {
+    "slug": "system-prompts-ai-tools-github",
+    "title": "system-prompts-ai-tools",
+    "shortDescription": "What is this archive?",
+    "fullDescription": "What is this archive?\n\nАвтор: joranemla. Найдено в GitHub Trending (AI-тематика). ⭐ 11 звёзд.",
+    "url": "https://joranemla.github.io/system-prompts-ai-tools/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "archive",
+      "dataset",
+      "llm",
+      "prompt",
+      "system-prompts",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512985839",
+    "createdAt": "2026-12-27T02:14:19.105Z"
+  },
+  {
+    "slug": "palmforge-github",
+    "title": "PalmForge",
+    "shortDescription": "PalmForge (AI Env) is an open-source, lightweight Android app that turns your phone into a personal AI operating environment. It combines u…",
+    "fullDescription": "PalmForge (AI Env) is an open-source, lightweight Android app that turns your phone into a personal AI operating environment. It combines unified native AI chat, the OpenCode coding agent running through Termux, cloud model providers, project workspaces with Git and build tools, a local-first memory engine, MCP integrations with per-app permissions\n\nАвтор: Prince-Sahani137. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/Prince-Sahani137/PalmForge",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "andriod",
+      "free-ai",
+      "jetpack-compose",
+      "kotlin",
+      "local-ai",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511517993",
+    "createdAt": "2026-12-27T02:14:19.105Z"
+  },
+  {
+    "slug": "prismation-lens-github",
+    "title": "prismation-lens",
+    "shortDescription": "Бесплатный переводчик для игр: учите английский, не выходя из игры. Слово на экране объяснит ваш Gemini | Free screen translator for PC gam…",
+    "fullDescription": "Бесплатный переводчик для игр: учите английский, не выходя из игры. Слово на экране объяснит ваш Gemini | Free screen translator for PC games: learn English while you play, with your own Gemini chat, no API key\n\nАвтор: 404diavol-dotcom. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/404diavol-dotcom/prismation-lens",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "csharp",
+      "dictionary",
+      "english-learning",
+      "english-russian",
+      "game-translator",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512703707",
+    "createdAt": "2026-12-27T02:14:19.105Z"
+  },
+  {
+    "slug": "tensor-hub-144-github",
+    "title": "tensor-hub-144",
+    "shortDescription": "Alan Vo | Work in progress: tensor-hub-144",
+    "fullDescription": "Alan Vo | Work in progress: tensor-hub-144\n\nАвтор: ALANDVO. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/ALANDVO/tensor-hub-144",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511182741",
+    "createdAt": "2026-12-27T02:14:19.105Z"
+  },
+  {
+    "slug": "stellaris-memory-architecture-github",
+    "title": "Stellaris-Memory-Architecture",
+    "shortDescription": "> How can an AI Agent manage what it remembers, how it understands its past, and what it carries into its future? -> Agent-directed Memory…",
+    "fullDescription": "> How can an AI Agent manage what it remembers, how it understands its past, and what it carries into its future? -> Agent-directed Memory and Context Governance Architecture\n\nАвтор: AI-Team-Team. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/AI-Team-Team/Stellaris-Memory-Architecture",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-agent",
+      "ai-memory",
+      "ai-memory-system",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1511572155",
+    "createdAt": "2026-12-27T02:14:19.105Z"
+  },
+  {
+    "slug": "startscreen-share-your-vibe-coded-games-hn",
+    "title": "StartScreen – share your vibe coded games",
+    "shortDescription": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of…",
+    "fullDescription": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of us are playing each other&#x27;s games because publishing a game is still too much of a hassle. No more: point your coding agent to StartScreen&#x27;s llms.txt and it will publish your game for you WITHOUT YOU HAVING TO DO ANYTHING! (client and client + server games! Rust&#x2F;Golang&#x2F;Node.js server? With DB? No problem at all!) Creators: earn money with your vibe coded games, get a fair rev share of the player&#x27;s subscription and use it to fund more coding and asset subs to keep developing your games! Players: explore an infinite collection (soon TM) of awesome games on a fixed subscription (4.99 or 9.99&#x2F;month) or play any of the free games without a sub! Note: this is a labor of love side project next to my day job, the subs are a way to give creatives a way to build out their games without having to subsidize it themselves and the costs cover server costs of hosting the free games. For players it is a way to discover the universe of awesome creativity unlocked through AI game development.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://startscreen.gg/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51068497",
+    "createdAt": "2026-12-27T02:14:18.945Z"
+  },
+  {
+    "slug": "bunchaai-ai-router-built-for-self-hosted-ai-with-sharing-hn",
+    "title": "Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+    "shortDescription": "Hey all, I have something cool to share back to the community. I&#x27;m all in on local AI, and I&#x27;ve been working on an AI router for…",
+    "fullDescription": "Hey all, I have something cool to share back to the community. I&#x27;m all in on local AI, and I&#x27;ve been working on an AI router for my brother and friends. It allows us to share our servers and models, assign priorities to tasks, and make better use of our mix of hardware. It’s built for self hosted AI first, which means I’ve tried to solve some of the problems I experience with a local mish-mash of servers. Some of the features are: - Any inference engine: llama.cpp, oMLX, Strata, Basalt - Up to 6× faster multi-agent workflows on single-concurrency servers - Multi-user: pool and share servers and models with friends - Key Priorities: background jobs don&#x27;t starve your agents or chat bots - API compatibility: OpenAI &amp; Anthropic - Supports text, images, audio, decision models - Virtual models: pool models and servers under one name so apps go to whatever is available - Powerful web UI: configure it all, usage analytics, leaderboards and more - User management: signup controls, invite codes, admin approval - Configure it with agents: a REST API and an MCP server - Owner Priority: your servers serve you first, you only share idle capacity - Open Source project - AGPL I hope you find it useful. https:&#x2F;&#x2F;github.com&#x2F;boristsr&#x2F;buncha.ai https:&#x2F;&#x2F;buncha.ai\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/boristsr/buncha.ai",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51068182",
+    "createdAt": "2026-12-27T02:14:18.945Z"
+  },
+  {
+    "slug": "prompt-search-in-the-browser-with-a-4-mb-embedding-model-hn",
+    "title": "Prompt search in the browser with a 4 MB embedding model",
+    "shortDescription": "There are lots of prompt lists on GitHub, which I find exhausting. So I made a tool where you enter your own prompt and get 5 similar ones…",
+    "fullDescription": "There are lots of prompt lists on GitHub, which I find exhausting. So I made a tool where you enter your own prompt and get 5 similar ones back. There are 3,000+ in there right now. Your search runs entirely in the browser. The model is potion-base-4M from MinishLab, a lookup table of word-piece vectors, ~4MB as a static file. It works by turning your prompt into a vector and then comparing it with every prompt in the set. I think it works pretty well, considering. Most of the prompts come from GitHub repos with MIT, CC0 or CC BY licenses, and 109 are from the linked site (also mine). Each GitHub result credits the source and links to it. Analytics: standard Google Analytics, nothing custom. Your search text isn&#x27;t sent. I built it with a lot of AI help. Please try it and let me know which searches worked for you and which ones could be improved.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://promptdatabased.com/prompt-finder",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51067972",
+    "createdAt": "2026-12-27T02:14:18.946Z"
+  },
+  {
+    "slug": "hill-raisers-an-open-world-dirt-bike-game-set-in-san-francisco-hn",
+    "title": "Hill Raisers, an open-world dirt bike game set in San Francisco",
+    "shortDescription": "I&#x27;ve always loved driving games and wanted to build a dirt bike game set in San Francisco. I&#x27;m not an engineer by training, but I…",
+    "fullDescription": "I&#x27;ve always loved driving games and wanted to build a dirt bike game set in San Francisco. I&#x27;m not an engineer by training, but I&#x27;ve loved using AI tools to bring my ideas to life. The current generation of models make anything feel possible, which is a heady and sometimes scary feeling. I started with Ride Around SF, an open-source repo by @asadbek ( https:&#x2F;&#x2F;x.com&#x2F;asadbek ). He used Opus 5.6 to build a 1:1 replica of San Francisco, complete with hills, traffic and working stoplights. I used Astra 6.3 to build the entire gameplay, e.g. bike handling, jumps and crashes, then added a crew to ride with and police to outrun in Hooligan Mode. There&#x27;s also a Free Roam mode available if you prefer to just drive around. I&#x27;ve open sourced Hill Raisers too. The repo isn&#x27;t pretty, but it works. If you build something on top of it, I&#x27;d love to see it. https:&#x2F;&#x2F;github.com&#x2F;milespember&#x2F;hillraisers You&#x27;ll need a desktop browser and a keyboard to play. I posted a one-minute gameplay demo on X here: https:&#x2F;&#x2F;x.com&#x2F;MilesPember&#x2F;status&#x2F;2136952921887834175\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://hillraisers.milespember.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51067716",
+    "createdAt": "2026-12-27T02:14:18.946Z"
+  },
+  {
     "slug": "meeting-room-github",
     "title": "meeting-room",
     "shortDescription": "One meeting with Claude, Codex and Gemini in it. Ask once, get an answer from each, let them discuss and vote. Windows app, Arabic and Engl…",
