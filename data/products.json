@@ -1,5 +1,145 @@
 [
   {
+    "slug": "resume-optimizer-github",
+    "title": "resume-optimizer",
+    "shortDescription": "AI 简历优化 Skill | 支持 STAR 项目经历重写、JD 岗位匹配、简历精简、成果量化、真实性审查及 Word/PDF 文档优化。",
+    "fullDescription": "AI 简历优化 Skill | 支持 STAR 项目经历重写、JD 岗位匹配、简历精简、成果量化、真实性审查及 Word/PDF 文档优化。\n\nАвтор: axbbbbbbb. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://github.com/axbbbbbbb/resume-optimizer",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "career",
+      "codex",
+      "job-search",
+      "prompt-engineering",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512462199",
+    "createdAt": "2026-12-28T07:42:26.093Z"
+  },
+  {
+    "slug": "trato-fino-github",
+    "title": "trato-fino",
+    "shortDescription": "O fim do design genérico. 2.452 designs prontos para mandar para a sua IA: veja ao vivo em um site pronto, baixe o .zip e cole a mensagem.…",
+    "fullDescription": "O fim do design genérico. 2.452 designs prontos para mandar para a sua IA: veja ao vivo em um site pronto, baixe o .zip e cole a mensagem. Grátis e de código aberto.\n\nАвтор: ailsonjrf. Найдено в GitHub Trending (AI-тематика). ⭐ 15 звёзд.",
+    "url": "https://ailsonjrf.github.io/trato-fino/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "brasil",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "design-md",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1514440558",
+    "createdAt": "2026-12-28T07:42:26.093Z"
+  },
+  {
+    "slug": "referry-mcp-zero-auth-remote-mcp-server-for-1440-live-remote-jobs-hn",
+    "title": "Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs",
+    "shortDescription": "Проект «Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://referry.io/ai-connector",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51082990",
+    "createdAt": "2026-12-28T07:42:25.832Z"
+  },
+  {
+    "slug": "agentpath-catch-ai-agents-weakening-playwright-tests-to-pass-ci-hn",
+    "title": "AgentPath- catch AI agents weakening Playwright tests to pass CI",
+    "shortDescription": "Проект «AgentPath- catch AI agents weakening Playwright tests to pass CI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AgentPath- catch AI agents weakening Playwright tests to pass CI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/dhruv-j11/agentpath",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51082842",
+    "createdAt": "2026-12-28T07:42:25.833Z"
+  },
+  {
+    "slug": "zero-dep-python-ats-resume-linter-ai-fact-diff-and-19-mit-templates-hn",
+    "title": "Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
+    "shortDescription": "Проект «Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/poetsc/ats-resume-templates",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51082708",
+    "createdAt": "2026-12-28T07:42:25.833Z"
+  },
+  {
+    "slug": "sloppy-vibez-ios-local-model-and-agent-in-ish-sandbox-hn",
+    "title": "Sloppy vibez: iOS local model and agent in iSH sandbox",
+    "shortDescription": "Happy vibez! Or not, if this aint your thing :) tl:dr; an iOS&#x2F;iPadOS app that lets you run a small MLX model on device, with a harness…",
+    "fullDescription": "Happy vibez! Or not, if this aint your thing :) tl:dr; an iOS&#x2F;iPadOS app that lets you run a small MLX model on device, with a harness to iSH Alpine Linux shell sandbox, also running on the device. TestFlight: https:&#x2F;&#x2F;testflight.apple.com&#x2F;join&#x2F;YeaVAtQS I&#x27;ve been vibing some macOS apps for my personal quality of life and have found some of them quite useful as my daily drivers; A custom chat app to OpenAI API inference engines. A custom docker&#x2F;apple container manager GUI. A custom tart GUI for VM management. And a combination of the above into a macOS Swift native agent harness app that combines DSH, codex and other ideas with things that I wanted to do with local models. So then I thought the harness would be a neat toy to vibe convert to iOS, on a smaller scale. And it worked! Tried it with Qwen 3.5 4B 4bit, it was able to do some basic things. I laughed and thought I&#x27;d share it. :)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/alex0com/AgentiSH",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51081559",
+    "createdAt": "2026-12-28T07:42:25.833Z"
+  },
+  {
+    "slug": "multiplayer-ade-for-teams-alignment-hn",
+    "title": "Multiplayer ADE for Teams Alignment",
+    "shortDescription": "I recently built Chord [ https:&#x2F;&#x2F;chord.xerus.ai&#x2F; ], its a multiplayer ADE for teams to get first aligned before agent builds…",
+    "fullDescription": "I recently built Chord [ https:&#x2F;&#x2F;chord.xerus.ai&#x2F; ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don&#x27;t mind a co-founder but I wasn&#x27;t able to find a suitable match in my circle. I want tips on how to get my first customer and possible feedback on the app.\n\nНайдено в разделе Show HN на Hacker News. 👍 13 баллов.",
+    "url": "https://chord.xerus.ai",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51081274",
+    "createdAt": "2026-12-28T07:42:25.833Z"
+  },
+  {
+    "slug": "study1central-offline-first-study-workspace-byok-ai-or-ollama-hn",
+    "title": "Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+    "shortDescription": "Проект «Study1Central – Offline-first study workspace (BYOK AI or Ollama)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Study1Central – Offline-first study workspace (BYOK AI or Ollama)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://study1central.pages.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51080183",
+    "createdAt": "2026-12-28T07:42:25.833Z"
+  },
+  {
     "slug": "kicad-agent-github",
     "title": "kicad-agent",
     "shortDescription": "Local LLM agent that turns a board description into a KiCad schematic and routed PCB",
