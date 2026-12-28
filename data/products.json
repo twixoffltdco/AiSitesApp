@@ -1,5 +1,257 @@
 [
   {
+    "slug": "music-cover-github",
+    "title": "music-cover",
+    "shortDescription": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays…",
+    "fullDescription": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays on your device.\n\nАвтор: Naiteiy. Найдено в GitHub Trending (AI-тематика). ⭐ 23 звёзд.",
+    "url": "https://github.com/Naiteiy/music-cover/releases/latest",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "audio-processing",
+      "cover",
+      "desktop-app",
+      "electron",
+      "local-first",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513639745",
+    "createdAt": "2026-12-28T18:31:22.872Z"
+  },
+  {
+    "slug": "muninn-github",
+    "title": "muninn",
+    "shortDescription": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts",
+    "fullDescription": "Muninn — 24/7 AI cybersecurity job scout with 30+ sources, SQLite memory, strict remote filtering, and Discord alerts\n\nАвтор: Muhammad-Iqbal-Latif. Найдено в GitHub Trending (AI-тематика). ⭐ 17 звёзд.",
+    "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "asyncio",
+      "automation",
+      "cybersecurity",
+      "discord-webhook",
+      "gemini",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1514133484",
+    "createdAt": "2026-12-28T18:31:22.872Z"
+  },
+  {
+    "slug": "kivwick-floating-ai-desktop-assistant-for-windows-hn",
+    "title": "Kivwick – Floating AI desktop assistant for Windows",
+    "shortDescription": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely,…",
+    "fullDescription": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc. Kivwick opens on top of the screen and does not appear while sharing your screen. Its icon does not appear on the taskbar, and it does not change the focus. It offers adjustable transparency, BYOK, and modes specially designed for DSA, live interviews, and system design. Most importantly, it has ChatGPT, Gemini, and Claude in the same window that stays on top with the same opacity and shortcuts. It gives instant answers depending on the model you have chosen. It also has local Whisper and Ollama integration. Currently, it is in free public beta. It is available for Windows only as of now. Please share what you think about the features it provides with the BYOK concept.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://kivwick.in/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51091520",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "7mex-trading-system-for-ai-agents-zig-agentic-trading-hn",
+    "title": "7MEX – trading system for AI agents (Zig, Agentic trading)",
+    "shortDescription": "Проект «7MEX – trading system for AI agents (Zig, Agentic trading)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «7MEX – trading system for AI agents (Zig, Agentic trading)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://7mex.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51091177",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "pyrus-review-ai-planmd-files-with-inline-notes-and-live-diff-hn",
+    "title": "Pyrus – Review AI plan.md files with inline notes and live diff",
+    "shortDescription": "Проект «Pyrus – Review AI plan.md files with inline notes and live diff», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Pyrus – Review AI plan.md files with inline notes and live diff», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Insight4Core/markdown_reader",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51090504",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "webnerd-reader-classic-rss-hn",
+    "title": "Webnerd Reader (Classic RSS)",
+    "shortDescription": "Classic RSS reader with curated bundles, sharing, integration with Bluesky and retro themes (BeOS, Slashdot, Netscape, Win, Mac, etc)",
+    "fullDescription": "Classic RSS reader with curated bundles, sharing, integration with Bluesky and retro themes (BeOS, Slashdot, Netscape, Win, Mac, etc)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://webnerd.ai/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51090404",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "i-built-an-mcp-that-finds-jobs-before-google-and-linkedin-hn",
+    "title": "I built an MCP that finds jobs before Google and LinkedIn",
+    "shortDescription": "After I was laid off in feb 2023, I struggled to find a job. I had spent 14+ years at an elearning software company. I had no network on li…",
+    "fullDescription": "After I was laid off in feb 2023, I struggled to find a job. I had spent 14+ years at an elearning software company. I had no network on linkedin because I had every intention on retiring there. Since I had worked in multiple areas from qa to project management to engineering management, I figured I would get a job quickly. The market humbled me. After spending anywhere from 50 to 60 hours a week applying for jobs, I noticed a pattern: If the job was recently posted, I was getting interviews. If the job had been posted more than 72 hours, I wasn&#x27;t getting any callbacks. So, I built a tool in notion that enabled me to more quickly find jobs via a boolean search on google. It was still a tedious process, but it worked. I got a job from that process that I held for about 3 years. I eventually turned that process into a free website called Brian&#x27;s Job Search. You may have heard of it. It gets around 50,000 visitors a month. After my second layoff a few months ago, I decided to take the core idea of Brian&#x27;s Job Search and turn it into something that AI could use. I wanted to be able to tell claude or codex that I wanted a qa job, in the united states where I can work remotely with a salary of X. But....I wanted to do it in a way that found jobs before Google or Indeed found them. I needed to figure out how to use existing API&#x27;s or ATS&#x27;s to query for jobs. I also wanted a way to catalog known employers so that I didn&#x27;t need to requery them. So, I created briansjobsearch-mcp. It&#x27;s a free tool you can use via github repo or an npm package to find your next job. You can do a &quot;full sweep&quot; that takes HOURS to check every source it possibly can to find jobs that haven&#x27;t been unearthed by search engines. It&#x27;s basically like have a full search engine that runs locally on your machine dedicated to only finding jobs. Please check it out and let me know what you think. I used it find my current job and I think it&#x27;ll compliment your current job search workflows.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/elearningplugins/briansjobsearch-mcp",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51089748",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "lanzaudio-free-ai-narrated-history-classics-and-sleep-stories-hn",
+    "title": "LanzAudio – Free AI-narrated history, classics and sleep stories",
+    "shortDescription": "Проект «LanzAudio – Free AI-narrated history, classics and sleep stories», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «LanzAudio – Free AI-narrated history, classics and sleep stories», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://lanzaudio.app/library",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51088907",
+    "createdAt": "2026-12-28T18:31:22.981Z"
+  },
+  {
+    "slug": "water-marbling-in-the-browser-open-source-hn",
+    "title": "Water Marbling in the Browser (open source)",
+    "shortDescription": "Water marbling is a printmaking technique where you float drops of ink on a thickened water bath and swirl it around to create intricate pa…",
+    "fullDescription": "Water marbling is a printmaking technique where you float drops of ink on a thickened water bath and swirl it around to create intricate patterns, before transferring it onto paper. I (and by &quot;I&quot;, I unfortunately mean mostly claude and gemini) created a small webapp that lets you play with different types of simulations, ink drops, and tools such as freezing elements, changing the viscosity of the bath, and repeating patterns. There&#x27;s also a full scripting language that lets you programmatically play with the bath and record videos. I&#x27;ve been playing around with it for a month or two and wanted to share. Two of the models are derived from work by Aubrey Jaffer and Amanda Ghassaei (links at the end), with lots of tweaks and improvements. I also added a different model I call Marangoni, which uses 2D navier-stokes solved with FFTs (and webgl support!) plus a drag term to mimic the depth of the tank (the floor of the tank creates more drag and less swirling) Thanks again to Amanda Ghassaei&#x27;s note in a 2022 post, I use some aspects of BiMocq² characteristic maps to track ink movement and keep borders between ink colors sharp. BiMocq² lets you track ink flow instead of repeatedly resampling. Marangoni keeps only the backward half of BiMoc², chains those maps together as they get distorted, and redraws the ink itself only when needed. I haven&#x27;t been using a lot of math at work in the past 5 or so years and needed something new. Seeing Aubrey Jaffer&#x27;s work piqued my interest and sent me down a rabbit hole researching everything from books from the 1800&#x27;s to cell biology and thin film mechanics. High level &quot;how it works&quot;: https:&#x2F;&#x2F;marbler.corporateshill.com&#x2F;how-it-works#simulators And finally, since a lot of the math and physics were new to me, there&#x27;s some (again, AI generated) math tutorials that help explain how everything works and helped me be a tad more conversant. https:&#x2F;&#x2F;marbler.corporateshill.com&#x2F;learn&#x2F; And the 3 biggest influences https:&#x2F;&#x2F;blog.amandaghassaei.com&#x2F;2022&#x2F;10&#x2F;25&#x2F;digital-marbling&#x2F; https:&#x2F;&#x2F;people.csail.mit.edu&#x2F;jaffer&#x2F;Marbling&#x2F; https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;wholeartofmarbli00wool&#x2F;page&#x2F;n7&#x2F;m...\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://marbler.corporateshill.com/welcome",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51088408",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "i-built-an-ai-editor-that-finds-the-hook-inside-your-own-reel-hn",
+    "title": "I Built an AI Editor That Finds the Hook Inside Your Own Reel",
+    "shortDescription": "Проект «I Built an AI Editor That Finds the Hook Inside Your Own Reel», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I Built an AI Editor That Finds the Hook Inside Your Own Reel», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51087994",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "do-you-feel-free-using-ai-hn",
+    "title": "Do you feel free using AI?",
+    "shortDescription": "I just wanted to know if people feel free or limited when using AI. I made a simple website that asks one question. Source code: https:&#x2…",
+    "fullDescription": "I just wanted to know if people feel free or limited when using AI. I made a simple website that asks one question. Source code: https:&#x2F;&#x2F;github.com&#x2F;alperugurca&#x2F;you-pay-who-decides\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://youpaywhodecides.alperugurcan.workers.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51087663",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "browser-local-pre-fab-pcb-physics-checker-for-kicad-and-gerber-files-hn",
+    "title": "Browser-local pre-fab PCB physics checker for KiCad and Gerber files",
+    "shortDescription": "Проект «Browser-local pre-fab PCB physics checker for KiCad and Gerber files», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Browser-local pre-fab PCB physics checker for KiCad and Gerber files», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aihwlab.com/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51087482",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "a-flight-simulator-in-the-browser-with-agent-support-hn",
+    "title": "A flight simulator in the browser with agent support",
+    "shortDescription": "Hi HN! i&#x27;m an aviation geek, but MSFS unfortunately doesn&#x27;t run on my machine, so I made a lite-version of it in the browser :) f…",
+    "fullDescription": "Hi HN! i&#x27;m an aviation geek, but MSFS unfortunately doesn&#x27;t run on my machine, so I made a lite-version of it in the browser :) functional MCAS, TCAS, live flight tracking and weather, autopilot and alarm systems and flying challenges if you&#x27;re up for it I have a good feeling about the look of the planes and interiors, the physics, plane handling and terrain generation. Lots of preset cities that look quite good, with elevation across the globe consistent with real-world data and 3d buildings, and any airport you could land and depart from irl, you can use here. the stack is plain JavaScript, three.js and WebGL. if you wanna go crazy you can connect an agent to it via mcp and challenge it to a race :D you&#x27;d be surprised how good some models are at flying. been working on this for about 5 weeks and could really use some feedback, especially if you fly for real. have fun and let me know what you think!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://flights.iskan.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51087312",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "46-of-big-us-retailers-block-ai-agents-vs-4-on-shopify-593-stores-hn",
+    "title": "46% of big US retailers block AI agents vs. 4% on Shopify (593 stores)",
+    "shortDescription": "Проект «46% of big US retailers block AI agents vs. 4% on Shopify (593 stores)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «46% of big US retailers block AI agents vs. 4% on Shopify (593 stores)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://botfleamarket.com/reports/stores-blocking-ai-agents",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51086961",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
+    "slug": "rewind-iphone-app-that-turns-your-photos-into-films-stories-and-maps-hn",
+    "title": "Rewind – iPhone app that turns your photos into films, stories and maps",
+    "shortDescription": "I have thousands of photos and videos in my camera roll, but finding the best footage to share takes too much time. So I built Rewind, an i…",
+    "fullDescription": "I have thousands of photos and videos in my camera roll, but finding the best footage to share takes too much time. So I built Rewind, an iPhone app that does this for me. It analyzes your camera roll and picks the best shots to produce recap stories, maps, and a film to the beat of a song. All photos are kept private and are analyzed directly on your iPhone. To find the best footage, it divides your photos into time and location based moments. Instead of analyzing every photo individually, it uses the photo frequency and location to try to decide the importance of each moment. For the top moments, it uses Apple-provided labels to obtain information about what is in the photos, and on device AI to analyze videos for the best clips. It&#x27;s free to make, edit, watch, and share stories and films. Advanced features require a Pro purchase. Rewind offers recaps of trips, holidays, and your year. I suggest starting with your 2026 recap, just in time for the new year. 30-second trailer: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=ZShUddngxLk I&#x27;d love to hear what you think. What other features do you want to see?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51086939",
+    "createdAt": "2026-12-28T18:31:22.982Z"
+  },
+  {
     "slug": "resume-optimizer-github",
     "title": "resume-optimizer",
     "shortDescription": "AI 简历优化 Skill | 支持 STAR 项目经历重写、JD 岗位匹配、简历精简、成果量化、真实性审查及 Word/PDF 文档优化。",
