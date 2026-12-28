@@ -1,5 +1,191 @@
 [
   {
+    "slug": "kicad-agent-github",
+    "title": "kicad-agent",
+    "shortDescription": "Local LLM agent that turns a board description into a KiCad schematic and routed PCB",
+    "fullDescription": "Local LLM agent that turns a board description into a KiCad schematic and routed PCB\n\nАвтор: cfscewed. Найдено в GitHub Trending (AI-тематика). ⭐ 4 звёзд.",
+    "url": "https://github.com/cfscewed/kicad-agent",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "eda",
+      "hardware",
+      "kicad",
+      "kicad-library",
+      "kicad-pcb",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513615753",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "vigna-github",
+    "title": "VIGNA",
+    "shortDescription": "Build AI-powered workflows visually. Turn plain-English prompts into automations, connect your tools, and trace each run in real time.",
+    "fullDescription": "Build AI-powered workflows visually. Turn plain-English prompts into automations, connect your tools, and trace each run in real time.\n\nАвтор: loshithnaidu. Найдено в GitHub Trending (AI-тематика). ⭐ 3 звёзд.",
+    "url": "https://github.com/loshithnaidu/VIGNA",
+    "category": "productivity",
+    "tags": [
+      "ai",
+      "nodejs",
+      "ollama",
+      "react",
+      "self-hosted",
+      "typescript",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512884642",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "unbreak-github",
+    "title": "Unbreak",
+    "shortDescription": "The open-source safety layer for AI coding agents. Detect regressions, protect critical files, and verify code changes locally.",
+    "fullDescription": "The open-source safety layer for AI coding agents. Detect regressions, protect critical files, and verify code changes locally.\n\nАвтор: VijayKun. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://unbreakcli.pages.dev",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "ai-agents",
+      "ai-coding",
+      "cli",
+      "code-quality",
+      "coding-agents",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1512080552",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "nexus-hub-146-github",
+    "title": "nexus-hub-146",
+    "shortDescription": "Ryan Vo | Work in progress: nexus-hub-146",
+    "fullDescription": "Ryan Vo | Work in progress: nexus-hub-146\n\nАвтор: A220man. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/A220man/nexus-hub-146",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513624101",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "beacon-engine-145-github",
+    "title": "beacon-engine-145",
+    "shortDescription": "Alan Vo | Work in progress: beacon-engine-145",
+    "fullDescription": "Alan Vo | Work in progress: beacon-engine-145\n\nАвтор: ALANDVO. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/ALANDVO/beacon-engine-145",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513972765",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "atlas-engine-144-github",
+    "title": "atlas-engine-144",
+    "shortDescription": "Ryan Vo | Work in progress: atlas-engine-144",
+    "fullDescription": "Ryan Vo | Work in progress: atlas-engine-144\n\nАвтор: A220man. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/A220man/atlas-engine-144",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513768362",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "axiom-foundry-145-github",
+    "title": "axiom-foundry-145",
+    "shortDescription": "Alan Vo | Work in progress: axiom-foundry-145",
+    "fullDescription": "Alan Vo | Work in progress: axiom-foundry-145\n\nАвтор: ALANDVO. Найдено в GitHub Trending (AI-тематика). ⭐ 2 звёзд.",
+    "url": "https://github.com/ALANDVO/axiom-foundry-145",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "artificial-intelligence",
+      "fastapi",
+      "machine-learning",
+      "python",
+      "react",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513797895",
+    "createdAt": "2026-12-28T00:33:34.568Z"
+  },
+  {
+    "slug": "versyxdesk-remote-desktop-built-for-humans-and-ai-hn",
+    "title": "VersyxDesk – Remote desktop, built for humans and AI",
+    "shortDescription": "Проект «VersyxDesk – Remote desktop, built for humans and AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «VersyxDesk – Remote desktop, built for humans and AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://versyx.digital/versyxdesk/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51079527",
+    "createdAt": "2026-12-28T00:33:34.355Z"
+  },
+  {
+    "slug": "ahaonair-chrome-extension-bilingual-subs-for-watch-live-streams-hn",
+    "title": "AhaOnAir – Chrome extension bilingual subs for watch live streams",
+    "shortDescription": "Проект «AhaOnAir – Chrome extension bilingual subs for watch live streams», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AhaOnAir – Chrome extension bilingual subs for watch live streams», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ahaonair.kizuna.ai/en/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51079105",
+    "createdAt": "2026-12-28T00:33:34.355Z"
+  },
+  {
     "slug": "vro-github",
     "title": "VRO",
     "shortDescription": "VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。",
