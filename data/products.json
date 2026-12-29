@@ -1,5 +1,193 @@
 [
   {
+    "slug": "latice-github",
+    "title": "latice",
+    "shortDescription": "A local-first EPUB & PDF reader with handwritten notes and WebDAV sync. · 离线阅读、原页手写与跨设备续读。",
+    "fullDescription": "A local-first EPUB & PDF reader with handwritten notes and WebDAV sync. · 离线阅读、原页手写与跨设备续读。\n\nАвтор: Haosen-Yang. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/Haosen-Yang/latice",
+    "category": "chatbot",
+    "tags": [
+      "ai",
+      "ai-assistant",
+      "ai-reading",
+      "aiforreading",
+      "android",
+      "chat-with-pdf",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1513990559",
+    "createdAt": "2026-12-29T02:08:49.643Z"
+  },
+  {
+    "slug": "stormbreaker-github",
+    "title": "stormbreaker",
+    "shortDescription": "Anti-obfuscation agent skill: recover real logic from protected code by execution, coverage and differential proof. Authorized artifacts on…",
+    "fullDescription": "Anti-obfuscation agent skill: recover real logic from protected code by execution, coverage and differential proof. Authorized artifacts only.\n\nАвтор: x64vbhv. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/x64vbhv/stormbreaker",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-coding-agent",
+      "android",
+      "anti-obfuscation",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1514360086",
+    "createdAt": "2026-12-29T02:08:49.643Z"
+  },
+  {
+    "slug": "uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser-hn",
+    "title": "Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "shortDescription": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small mo…",
+    "fullDescription": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched. You can try it with WebGPU in your browser -- it&#x27;s pretty quick even on a phone. There&#x27;s a lot of variety in crack patterns and this model doesn&#x27;t work universally. If you find a painting where it doesn&#x27;t do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.\n\nНайдено в разделе Show HN на Hacker News. 👍 8 баллов.",
+    "url": "https://omalled.com/projects/apps/uncraq/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51096951",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "projects-first-agent-skillscryptographic-hitl-gates-for-ai-agents-hn",
+    "title": "Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+    "shortDescription": "Проект «Projects First Agent Skills–Cryptographic HITL Gates for AI Agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Projects First Agent Skills–Cryptographic HITL Gates for AI Agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51096889",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "captcha-building-competition-website-hn",
+    "title": "CAPTCHA building competition website",
+    "shortDescription": "Hi! A few months ago I became a little obsessed with the idea of finding something that humans can intuitively understand in a few seconds…",
+    "fullDescription": "Hi! A few months ago I became a little obsessed with the idea of finding something that humans can intuitively understand in a few seconds that AI and conventional programming struggle with. I ended up building a website called SetOfEyes where developers compete to create these types of CAPTCHAs, and other developers compete to automate them. I initially built five myself, and created a bot that solved 4 of them. Last week I offered $20 to anyone who could automate my last one “Crossed Wires” and 2 days later someone cracked it. So I started a week-long competition to see what other developers could come up with. You can build pretty much anything using the JavaScript SDK, including interactive mini-games, animations and spatial puzzles. You can also develop solvers locally against randomized samples.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://setofeyes.io/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51096493",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "live-airport-traffic-in-3d-in-the-browser-hn",
+    "title": "Live Airport Traffic in 3D, in the browser",
+    "shortDescription": "As an aviation enthusiast based in the SFO area, I started this project in early Nov and built a 3D real-time in-browser flight tracker bas…",
+    "fullDescription": "As an aviation enthusiast based in the SFO area, I started this project in early Nov and built a 3D real-time in-browser flight tracker based on free ADS-B data (kudos to adsb.fi &amp; FlyItalyADSB.com) as well as FAA SWIM data. The site also reflects the time-of-day and local weather based on real-time data. Airport lighting were built based on FAA specs. Gate &amp; departure&#x2F;arrival information is acquired from the airports&#x27; APIs where applicable, or calculated for locations without data access. 132 aircrafts were modeled and 249 liveries were created from real photos. Over the past 2 months I&#x27;ve expanded the coverage to 46 airports globally, added sound simulation, and having more enhancement to come. Now you can have a more realistic experience to identify the plane that&#x27;s flying by your house or simply leaving it on the screen to do plane spotting from the comfort of your living room.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://livefly.net/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51095813",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "weight-space-pruning-llm-agents-prune-models-by-editing-weights-hn",
+    "title": "Weight-space pruning - LLM agents prune models by editing weights",
+    "shortDescription": "Проект «Weight-space pruning - LLM agents prune models by editing weights», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Weight-space pruning - LLM agents prune models by editing weights», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51093726",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "hen-modern-safe-system-programming-language-hn",
+    "title": "Hen – Modern, Safe, System Programming Language",
+    "shortDescription": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language tha…",
+    "fullDescription": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety. Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings. Some features: - Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error. - Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this. - Any code can run at compile time with # run. No preprocessor like C, macros are part of the language. - Anything you can do in C, you can do in Hen and more. Front-end: The parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F; . You can check this out too if interested Backend: LLVM. AI Use and Policy: I designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach. It&#x27;s early: syntax can still change, there&#x27;s no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language . There are other indirect projects open sourced at https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language. Thanks, Alrick\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://henlang.github.io/Manual/",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51093337",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "an-open-radio-for-all-esp-32-hn",
+    "title": "An Open Radio for all ESP-32",
+    "shortDescription": "Hi! been a big fan of ESP32s since I learned bluetooth back in 2022. It was always pico, esp32, and nordic chips that I would play around f…",
+    "fullDescription": "Hi! been a big fan of ESP32s since I learned bluetooth back in 2022. It was always pico, esp32, and nordic chips that I would play around for bluetooth and wifi for my projects. But one of these are NOT like the other. While nordic and rasberry pi show their full controller basebands and give the user the look at the hardware you buy. Espressif does not. Well I changed that, This is ESP-Open-Radio. This is an AI native project, so feel free to slop away. It was created to get the end goal done and the means is justifying the ends. I am looking for contributers and anyone that wants to help on this so that we can basically free the last part of esp32 that is hidden. I don&#x27;t have the necessary PHY analog things to efficiently reverse the PHY part of the blob, so I settled for the link layer as a start. All feedback is welcome. This is lightly tested with s3 -&gt; c3, c3 -&gt; s3 and using my iphone and macbook. The matrix of coverage to make an open radio work is huge. I want to aggregate this here and also help maintain what the radio stack will be doing. ESP for the holidays :p\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/simantic-dev/esp-open-radio",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51092429",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "run-deepseek-harness-ai-agent-locally-in-a-browser-tab-hn",
+    "title": "Run DeepSeek Harness (AI agent) locally in a browser tab",
+    "shortDescription": "Проект «Run DeepSeek Harness (AI agent) locally in a browser tab», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Run DeepSeek Harness (AI agent) locally in a browser tab», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://miuagent.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51092221",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
+    "slug": "an-http-back-end-with-no-app-code-in-the-request-path-hn",
+    "title": "An HTTP back end with no app code in the request path",
+    "shortDescription": "If a swarm of AI agents attack static backend around the clock, I think it is only a matter of time before it finds a weak spot. Rules and…",
+    "fullDescription": "If a swarm of AI agents attack static backend around the clock, I think it is only a matter of time before it finds a weak spot. Rules and rate limits end up being static and eventually an SRE team has to step in to assess and defend. rHTTP is my attempt to build a backend that directly runs on an AI agent -- each HTTP request goes to a model that sees the visitor&#x27;s recent behavior, the state of the app, then decides what to do. It can answer, refuse, or even return misleading responses. The model can generate and execute sandboxed code, directly execute DB queries, look at logs, and intelligently defend the backend at the granularity of each request. I&#x27;m seeing around 3-8 sec latency for each request which feels like using a site on a slow internet connection. I&#x27;m sure some of this can be optimized by fine-tuning a model specifically for this to make it faster as well as cheaper. Would love your thoughts on how to approach this!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://rhttp.vercel.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51092200",
+    "createdAt": "2026-12-29T02:08:49.557Z"
+  },
+  {
     "slug": "music-cover-github",
     "title": "music-cover",
     "shortDescription": "MusicCover Studio — 本地 AI 翻唱工作台（Electron 桌面应用）：原唱分离、去混响/多人声、RVC 换声/训练/导入模型、Logic 风格混音与导出；全程本地处理，音频不上传云端。Local AI cover studio; audio stays…",
