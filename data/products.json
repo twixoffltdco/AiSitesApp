@@ -1,5 +1,149 @@
 [
   {
+    "slug": "delivrie-email-api-with-spending-limits-and-approvals-for-ai-agents-hn",
+    "title": "Delivrie – email API with spending limits and approvals for AI agents",
+    "shortDescription": "Проект «Delivrie – email API with spending limits and approvals for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Delivrie – email API with spending limits and approvals for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://delivrie.io/docs/mcp",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51101346",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "relay-route-each-ai-agent-task-to-the-right-model-hn",
+    "title": "Relay - Route each AI agent task to the right model",
+    "shortDescription": "Проект «Relay - Route each AI agent task to the right model», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Relay - Route each AI agent task to the right model», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://trynavix.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51100203",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "the-climb-a-benchmark-for-autonomous-ai-research-hn",
+    "title": "The Climb, a benchmark for autonomous AI research",
+    "shortDescription": "Проект «The Climb, a benchmark for autonomous AI research», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «The Climb, a benchmark for autonomous AI research», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://the-climb-bench.ai/#/blog",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51099847",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "japan-ai-list-an-automatic-tracker-and-directory-of-japans-ai-market-hn",
+    "title": "Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+    "shortDescription": "Ive been working in the AI&#x2F;Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth…",
+    "fullDescription": "Ive been working in the AI&#x2F;Tech space in Tokyo for more than 10 years. I felt that there is a big difference in the quality and depth of information about local companies&#x2F;products in Japanese media versus what ends up in english news and trackers like Crunchbase etc, especially about smaller and less-known companies working in certain niches. This may somewhat contribute to Japanese local tech being less competitive versus global offerings in some areas. The information itself is easily available and well organized on PR Sites, News and company pages themselves, so I built a weekly pipeline that tracks these sources, passes information to an LLM , extracts updated fields&#x2F;values, compares it with the existing data by checking multiple sources and updates what is new. The pipeline also adds new companies and products to the list, and automatically checks and updates stale entries. Since the data is mostly machine-extracted, the model is required to store and cite it&#x27;s sources so each value, this helps to reduce hallucinations, but still some wrong information goes though. What helps the most is keeping the original sources high quality, and the companies own pages as well as Press Release sites tend to be the most reliable. I wrote about the detailed methodology here: https:&#x2F;&#x2F;www.japanailist.com&#x2F;methodology.html The data itself is free to browse as a public resource and I hope it helps people doing market research or planning to launch an AI-related product in Japan. I am also exploring a data licensing model for enterprises and consultancy, and figuring out a good pricing strategy. I&#x27;d like to hear where my approach might be wrong, what you&#x27;d want to filter by, and how you&#x27;d handle provenance differently.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://www.japanailist.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51099805",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "efimera-i-wrote-an-os-to-run-python-hn",
+    "title": "Efimera – I wrote an OS to run Python",
+    "shortDescription": "Hello folks, Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in mo…",
+    "fullDescription": "Hello folks, Since 2020 I&#x27;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it. It&#x27;s an attempt to become an &quot;entrepreneur&quot;. In other words, being able to write some code for a living and live with less bureaucracy. AI has been helping me with the API&#x2F;Website&#x2F;Tooling things and some emotional support, irony is that I started this because of it :-D. The idea is basically: API receives code in the HTTP body payload, it boots Firecracker&#x2F;KVM + Efimera, executes the payload and shutsdown. The API&#x2F;CPython is currently very limited: only the standard library without networking. Efimera implements virtio-net but it seems a bit dangerous (and expensive) to enable it at this time. :-) CPython is linked directly into Efimera, no Linux inside the guest. Efimera runs isolated in a jailed Firecracker, each API request is a completely new VM. It is deployed in East US, so you should experience better latency than me in Brazil. https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F; https:&#x2F;&#x2F;utilitar.io&#x2F;efimera&#x2F;docs&#x2F; Thank you for your time.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://utilitar.io/efimera",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51099096",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "bringing-aaa-style-htn-and-utility-ai-to-a-20-year-old-wow-emulator-hn",
+    "title": "Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator",
+    "shortDescription": "Проект «Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/HearthCraft-Dev/hearthcraft",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51099059",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "distributed-ai-inference-hn",
+    "title": "Distributed AI Inference",
+    "shortDescription": "I&#x27;ve been working on this since earlier this year (2026) starting from the OpenClaw days when we weren&#x27;t sure if Claude would con…",
+    "fullDescription": "I&#x27;ve been working on this since earlier this year (2026) starting from the OpenClaw days when we weren&#x27;t sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I&#x27;ve since acquired 6+ 512gb ram mac studios amongst many other lesser ram mac machines and added 200+ company machines to a Private Inference Network (PIN) where teale powers our company&#x27;s token use with our own machines that are underutilized or &quot;sleeping&quot; (the humans are asleep but other humans are working due to time zone differences) the bet is that open models will get better and better and yet also smaller and smaller (or require less hardware resources to fit on less and less powerful devices) while token demand will continue growing exponentially as more and more of the world adopts ai for all digital work. eventually intelligence will plateau and the cost for serving that intelligence will get close to the cost of electricity+data+device (device likely having no attributed cost as people&#x27;s multi-use devices like smartphones and laptops can also serve inference). anyways, everything is open source and i hope my contribution of a 5 letter domain to the cause helps open source win in the end.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://teale.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51098925",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "antitox-code-vs-code-extension-is-live-ai-coding-agents-in-your-editor-hn",
+    "title": "AntiTox Code VS Code extension is live: AI coding agents in your editor",
+    "shortDescription": "AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS…",
+    "fullDescription": "AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS Code with a real Linux terminal, phone connect to continue chats live, Windows&#x2F;Mac&#x2F;Linux, free and open source. Website: https:&#x2F;&#x2F;antitox-code.pages.dev\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51098777",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
+    "slug": "chorus-review-multimodal-review-to-solve-the-code-review-bottleneck-hn",
+    "title": "Chorus Review – multimodal review to solve the code review bottleneck",
+    "shortDescription": "Hi HN - I&#x27;m Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers us…",
+    "fullDescription": "Hi HN - I&#x27;m Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck. I think the answer is multi-modal review at different levels of abstraction. Some changes require clicking around a live preview. Others require understanding an architecture diagram and reviewing a few key spec files. Still others require actually going through code walkthroughs and program structure changes. I also think verification (not the formal kind, but the &quot;show me&quot; kind), including tests, live previews, and performance profiles, takes a lot of cognitive load off of review and moves the focus from &#x27;does it work&#x27; to &#x27;is it designed well&#x27;. Chorus Review is an app designed to make it as easy as possible to review agent-written code. Its core feature is the change request, which contextualizes agent-drafted changes with specs, architecture diagrams, design canvases, user journey maps, prototypes, live previews, performance profiles, playwright traces, screenshots, and code walkthroughs. We also support comment overlays on all reference artifacts to make it easy to deliver feedback to both humans and agents. Its free to try and I made a demo environment accessible with a sample change ( https:&#x2F;&#x2F;buildwithchorus.com&#x2F;app&#x2F;share&#x2F;s8GQtLq8yjf4NVywVqX695... ). I&#x27;ll be here to answer any questions and reply to all feedback. Thanks for taking a look!\n\nНайдено в разделе Show HN на Hacker News. 👍 9 баллов.",
+    "url": "https://buildwithchorus.com/review",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51098368",
+    "createdAt": "2026-12-29T09:51:22.096Z"
+  },
+  {
     "slug": "latice-github",
     "title": "latice",
     "shortDescription": "A local-first EPUB & PDF reader with handwritten notes and WebDAV sync. · 离线阅读、原页手写与跨设备续读。",
