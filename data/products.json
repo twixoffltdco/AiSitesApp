@@ -1,5 +1,251 @@
 [
   {
+    "slug": "atelier-canvas-github",
+    "title": "Atelier-Canvas",
+    "shortDescription": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+    "fullDescription": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包\n\nАвтор: zhengxinlan1995-code. Найдено в GitHub Trending (AI-тематика). ⭐ 66 звёзд.",
+    "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "canvas",
+      "creative-tools",
+      "image-generation",
+      "infinite-canvas",
+      "mcp",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1516714118",
+    "createdAt": "2026-12-29T17:42:26.229Z"
+  },
+  {
+    "slug": "aperture-a-zero-llm-gate-for-ai-agent-prs-catches-weakened-tests-hn",
+    "title": "Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
+    "shortDescription": "Проект «Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Hankaws/aperture",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51106859",
+    "createdAt": "2026-12-29T17:42:26.436Z"
+  },
+  {
+    "slug": "an-ai-plays-the-wizard-in-wizard-of-oz-ux-prototyping-hn",
+    "title": "An AI plays the wizard in Wizard of Oz UX prototyping",
+    "shortDescription": "Hey HN! I&#x27;m Zel, the human part behind UXWoz. When I was active in the Lean Startup community, the common suggestions for early feedba…",
+    "fullDescription": "Hey HN! I&#x27;m Zel, the human part behind UXWoz. When I was active in the Lean Startup community, the common suggestions for early feedback were paper prototypes and the Wizard of Oz method ( https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Wizard_of_Oz_experiment ). Startup founders mostly ignored that advice and built the full app anyway. I think it now matters more than ever: with AI, building is not the problem, finding what to build is . So I built a UX prototyping app where cheap models draw screens as you click, usually &lt;10 sec per screen. Free to try, no account: https:&#x2F;&#x2F;app.uxwoz.com&#x2F; You start from the usual app patterns, then state only the differences from the standard mockup . That way, the app spec stays short and human-readable. Intended use cases: - Ultrafast app prototyping, for example during a themed AI hackathon. - Sitting with a customer or domain expert and getting immediate feedback on each screen. - Sending it to non-technical friends who have &quot;a great app idea&quot; but no clue how to manage coding agents. UXWoz is open source (MIT) and on GitHub: https:&#x2F;&#x2F;github.com&#x2F;ZSvedic&#x2F;uxwoz How does it work internally? To draw a screen, the model gets a prompt, the home screen, the screen you clicked from, a list of possible screens, and a list of rules the app should follow. You can fork the repo and add a local model if you want. What do you think? Any feedback is welcome.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://app.uxwoz.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51106691",
+    "createdAt": "2026-12-29T17:42:26.436Z"
+  },
+  {
+    "slug": "the-galway-2664-or-can-a-computer-program-make-a-grown-man-cry-hn",
+    "title": "The Galway 2664; or, can a computer program make a grown man cry?",
+    "shortDescription": "It worked in two shots. I&#x27;d tried doing something with Martin Galway&#x27;s asm files, published earlier in 2026 on GitHub, before, bu…",
+    "fullDescription": "It worked in two shots. I&#x27;d tried doing something with Martin Galway&#x27;s asm files, published earlier in 2026 on GitHub, before, but never got anywhere. He&#x27;d posted his old custom Ocean assembly from the 1980s in the hope that hackers, as we do, will make something fun with it. Or just learn from it. His files are an important and beautiful historical artefact worth time spent with. Google had released Argon and I had one of their AI Pro accounts on a deal, so I thought this could be the ideal test of DeepMind&#x27;s latest. I don&#x27;t remember the prompt. The thing that got spat out didn&#x27;t make any noise. One more prompt guided the model to fixing a strangely small omission that prevented the music from playing. Then it worked. Wizball&#x27;s iconic opening note bend vibrated the air into my astonished head. The music washed over me. I closed my eyes and, in my mind&#x27;s eye, a Minecraft Jimmy Page came down from a voxel sky on a voxel cloud and jammed Galway&#x27;s SID masterpiece for me. Noised I had not heard in nearly 40 years. Right then, unexpectedly, I welled up. My computer had excavated something so wonderful and unexpected it touched my soul, and I actually welled up. Maybe it&#x27;s because I&#x27;d been made redundant in March. Maybe I&#x27;d just been feeling emotional and lost all year. Maybe it&#x27;s because this moment lit something new in me I&#x27;d not felt for a long time - not since the earliest days of my long career. But there it was. A robot making 80s software in my browser that played music I&#x27;d not heard since I was 13. Sometimes strange, wonderful things happen on computers. Anyway, I thought I&#x27;d share. The full story of what this is and how it is built is in the repo and the UI. It&#x27;s basically a custom assembler and emulator running in the browser with WebAssembly, plus a vanilla JS UI built with web standards. Minimal dependencies. No frameworks or existing code, aside from Martin&#x27;s source and the corpus of knowledge inside the LLM&#x27;s memory. Biggest challenge was trying to get it to run without pops and crackles in Firefox on my wretched Samsung A16 (worst phone ever?). Turns out, Firefox doesn&#x27;t respect latencyHint (buffering, basically) which led down a whole rabbit hole of performance profiling and hacking that led to the impressive Stats for Nerds dashboard. I&#x27;ll leave the rest for you to explore. Hope you like it.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/charlesroper/C64_music",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51105467",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "spillover-an-app-for-music-source-separation-based-on-stem-fission-hn",
+    "title": "Spillover, an app for music source separation based on Stem Fission",
+    "shortDescription": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F…",
+    "fullDescription": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and easy to use. The app is open-source, MIT and runs on Windows, macOS and Linux. It&#x27;s a full Rust rewrite of the original ( https:&#x2F;&#x2F;github.com&#x2F;facebookresearch&#x2F;stem-fission ) inference engine that works on the CPU, Vulkan and Metal. With the small model, a 3 minute song takes about 15 seconds on an RTX 3090, 2.5 minutes on an M4 MacBook Air and 4.5 minutes on a GTX 970. There is also an egui-based UI where you can see the actual guesses the neural network makes, as well as a CLI version for those that don&#x27;t need it :P I&#x27;d love to know how well it works for you on your hardware. Also, please share your thoughts on the UX and UI!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://spillover.igerman.cc/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51105296",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "policy-feed-zero-js-zero-ai-cpscfda-recall-screener-7477-recalls-hn",
+    "title": "Policy Feed – Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)",
+    "shortDescription": "Проект «Policy Feed – Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Policy Feed – Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://policyfeed.dev/check",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51105051",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "open-source-rubric-and-mcp-index-auditing-1473-apis-for-ai-agents-hn",
+    "title": "Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+    "shortDescription": "Проект «Open-source rubric and MCP index auditing 1,473 APIs for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open-source rubric and MCP index auditing 1,473 APIs for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://agentnativeregistry.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51105024",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "gridcheck-test-ai-models-on-power-grid-and-circuit-design-tasks-hn",
+    "title": "GridCheck – Test AI models on power grid and circuit design tasks",
+    "shortDescription": "Проект «GridCheck – Test AI models on power grid and circuit design tasks», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «GridCheck – Test AI models on power grid and circuit design tasks», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://gridcheck.ai/#try",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51104812",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "rupert-proactive-ai-agents-for-my-work-health-family-and-home-hn",
+    "title": "Rupert. Proactive AI agents for my work, health, family, and home",
+    "shortDescription": "Проект «Rupert. Proactive AI agents for my work, health, family, and home», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Rupert. Proactive AI agents for my work, health, family, and home», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/inspectorSlap/Rupert",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51104510",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "a-malleable-browser-gpui-shell-powers-a-new-era-of-desktop-apps-hn",
+    "title": "A malleable browser. GPUI-shell powers a new era of desktop apps",
+    "shortDescription": "Malleable software - A malleable piece of software is able to be moulded around a user’s specific preferences rather than being built for m…",
+    "fullDescription": "Malleable software - A malleable piece of software is able to be moulded around a user’s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it has zero malleability. You get what you get. Then think about Notion, you can make it what you want it to be if you spend enough time learning how to customize it. We’re seeing more and more people vibe coding software for their own niche interestes&#x2F;preferences. It is a big change from the pre-AI world where we typically left software to big teams and didn’t build it ourself unless we really had a lot of motivation or need. While it’s great to be able to build nich software so quickly, there are problems for us as consumers: We see so often people vibe coding “I made a clone of &lt;X&gt; but better”. I think this stems from people having a few small grievences with something: e.g. “my browser doesn’t collapse the sidebar in the exact way I want&quot;, and thinking “if I copy everything except these few things it’ll be better and everyone will use this instead!”. And, for their own use case maybe they’re right! but, they share it to reddit exepcing everyone to have the same problems. they often don’t. and that’s fine. It’s hard for us as consumers to sort the slop from the well designed. A possible future: I think the future (especially of open-source) is malleable. An experienced team provides you with a robust, well tested, reliable core set of functionality, then users can edit what’s on top of that core set of functionality themselves (probably using AI). A vibe coder with an AI subscription can be trusted to work in low-risk areas, like some simple UI. But, they cannot be trusted with anything involving system design, security, or performance. I’ve been experimenting building software with a separation between core and vibes: 1. Core - this should be well tested and no user should be able to change it. A clear interface is designed by the author who should be a domain expert 2. The vibes - For the low-risk stuff (the stuff where if there’s a bug, it’s probably just annoying rather than devastating): In a browser this looks like the UI for tabs, what happens when you close a tab, what happens when you refresh. Most stuff the user sees like this are low-risk and can be entrusted to an AI. This is the approach I took to building Describe browser. I want people to be able to customize this browser any way they want and share their creations. While keeping the core of the browser robust and not based on vibes. Interested in other peoples thoughts on this approach of separating Core from Vibes.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/MorganDavid/describe-browser",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51104149",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "nyocoder-agentic-ai-for-visual-studio-2005-2026-windows-xp-hn",
+    "title": "NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+    "shortDescription": "I&#x27;ve been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I&#x27;d share it here. This e…",
+    "fullDescription": "I&#x27;ve been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I&#x27;d share it here. This extension brings AI-driven agentic development to Visual Studio 2005-2026. The software is written in .NET 4 (the 2005-2008 build is written in .NET 3.5) and runs on Windows XP or above. The agent can edit files, run commands and web searches, assist with debugging operations, and plenty more. I&#x27;m primarily targeting users of local models and use it myself with a Lemonade server at home running Mistral&#x27;s new NemoChonk Nano model. The OpenAI-compatible Chat Completions and Responses APIs are supported. I&#x27;ve been able to add a few much-needed features as of late, such as - MCP Support - Firecrawl and SearXNG support for web crawling - ChatGPT (Plus&#x2F;Pro) sign-in Thank you for taking a look. If you have any questions or comments, please let me know. Also, if anyone makes anything cool with it, I would really like to see.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/randomNinja64/NyoCoder",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51104060",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "redactlatch-local-zero-network-secret-redactor-for-ai-chats-hn",
+    "title": "RedactLatch – Local, zero-network secret redactor for AI chats",
+    "shortDescription": "Проект «RedactLatch – Local, zero-network secret redactor for AI chats», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «RedactLatch – Local, zero-network secret redactor for AI chats», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://redactlatch.llmcosthub.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51103731",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "yamori-stop-ai-slop-see-your-codebase-as-a-plain-language-map-hn",
+    "title": "Yamori – Stop AI slop, see your codebase as a plain-language map",
+    "shortDescription": "Проект «Yamori – Stop AI slop, see your codebase as a plain-language map», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Yamori – Stop AI slop, see your codebase as a plain-language map», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://try-yamori.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51103723",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "free-security-skills-for-ai-agents-mit-open-source-hn",
+    "title": "Free security skills for AI agents (MIT, open source)",
+    "shortDescription": "Проект «Free security skills for AI agents (MIT, open source)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Free security skills for AI agents (MIT, open source)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51103706",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
+    "slug": "vaultnote-v11-offline-multi-speaker-transcription-on-iphone-swift-6-hn",
+    "title": "VaultNote v1.1, offline multi-speaker transcription on iPhone (Swift 6)",
+    "shortDescription": "Проект «VaultNote v1.1, offline multi-speaker transcription on iPhone (Swift 6)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «VaultNote v1.1, offline multi-speaker transcription on iPhone (Swift 6)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://vaultnoteapp.com/offline-transcription-iphone-airplane-mode/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51103460",
+    "createdAt": "2026-12-29T17:42:26.437Z"
+  },
+  {
     "slug": "delivrie-email-api-with-spending-limits-and-approvals-for-ai-agents-hn",
     "title": "Delivrie – email API with spending limits and approvals for AI agents",
     "shortDescription": "Проект «Delivrie – email API with spending limits and approvals for AI agents», опубликован сообществом Hacker News.",
