@@ -1,5 +1,165 @@
 [
   {
+    "slug": "free-practice-tool-with-visual-song-maps-and-an-instrument-mixer-hn",
+    "title": "Free practice tool with visual song maps and an instrument mixer",
+    "shortDescription": "Hey HN! I&#x27;m a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during r…",
+    "fullDescription": "Hey HN! I&#x27;m a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehearsals :D It&#x27;s a free tool that lets you: - Visually map song structures (intro, verse, chorus, etc) - Upload recordings and control individual instrument volumes using AI stem separation - Loop tricky sections with a synchronized metronome - Add text and voice cues - Share song maps with bandmates I originally built it for myself as a drummer, but eventually the whole band started using it to practice their individual parts. Now we come to rehearsals better prepared, everyone follows the same song structure, and whenever we write something new, we just map it out. No more spending half a rehearsal trying to remember what we agreed on last time. It&#x27;s free, you can try the demo without signing up. Would love to hear feedback some feedback! https:&#x2F;&#x2F;song-map.com\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://song-map.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51117057",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "neulume-proxy-estimate-traffic-and-bandwidth-for-regional-site-checks-hn",
+    "title": "NeuLume Proxy – estimate traffic and bandwidth for regional site checks",
+    "shortDescription": "Проект «NeuLume Proxy – estimate traffic and bandwidth for regional site checks», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «NeuLume Proxy – estimate traffic and bandwidth for regional site checks», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://proxy.neulume.ai/en/guide/bandwidth-planner/",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51116855",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "pawbar-a-status-bar-made-of-kitty-windows-hn",
+    "title": "Pawbar, a status bar made of kitty windows",
+    "shortDescription": "Hello, umm so this is pawbar ( https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;pawbar ), a status bar made completely of kitty windows (yes t…",
+    "fullDescription": "Hello, umm so this is pawbar ( https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;pawbar ), a status bar made completely of kitty windows (yes the terminal) I have been working on this for the past 2 years along with a friend of mine. This started with a useless thought that said, &quot;what if everything was terminal&quot;, well now its true. This has been featured by Kovid Goyal in kitty&#x27;s documentation ( https:&#x2F;&#x2F;sw.kovidgoyal.net&#x2F;kitty&#x2F;integrations&#x2F; ), and an old video by jdanks ( https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=iCnMyGSyfWk ) (I had no clue this existed until recently, thanks jdanks) I recreated Kovid&#x27;s bar (as featured in the kitty demo video) in pawbar as a tribute: https:&#x2F;&#x2F;pawbar.codelif.in&#x2F;docs&#x2F;examples#kovid Many problems were fun to solve, like single binary re-exec (copied it from docker), menus (gosh I hate dbusmenus), complex scripts like Devanagari, each one was super fun and I learned a lot. A lot of supporting libraries also spawned from this project, such as katnip ( https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;katnip ), pawxis ( https:&#x2F;&#x2F;github.com&#x2F;nekorg&#x2F;pawxis ), shmstream ( https:&#x2F;&#x2F;github.com&#x2F;codelif&#x2F;shmstream ), xdgicons ( https:&#x2F;&#x2F;github.com&#x2F;codelif&#x2F;xdgicons ) and outputs ( https:&#x2F;&#x2F;github.com&#x2F;codelif&#x2F;outputs ). I feel like each deserves its own post, but that would be too much sadly, maybe a blog post in future. Loved writing wayland protocols by hand, f*** the whole xdg icons spec, figured out what a ring buffer is (and why not to build it by hand) (did it anyway), ahhh I won&#x27;t make this any longer. We had a lot of fun making this, and we actually coded it by hand, with no AI support (they were really bad back then) for 1.5 years, from this June I have used AI, to accelerate development, I have made full efforts to not let my baby rot to slop, but if you still wanna call it that, its a free world.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://pawbar.codelif.in",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51116836",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "a-small-image-compressor-that-guesses-and-stores-only-its-mistakes-hn",
+    "title": "A small image compressor that guesses and stores only its mistakes",
+    "shortDescription": "Image commpression and image generation has a lot in common, the later is cheap to test, I wanted to test a divide and conquare algorithm s…",
+    "fullDescription": "Image commpression and image generation has a lot in common, the later is cheap to test, I wanted to test a divide and conquare algorithm so I started with compression: Start with one square average colour of the whole photo and cuts it into four, again and again, down to single pixels. Before every cut it guesses the result from the squares around it, and saves only the mistake. What surprised me is how good simple guesses are: in my example photo, the last step has 75% of all the numbers, but only 4.7% of them have to be saved. On 24 Kodak photos, at the same SSIMULACRA2 score, the files are 24% smaller than normal JPEG (libjpeg-turbo), 12% smaller than mozjpeg and 13% smaller than WebP. AVIF and JPEG XL are still better. It is also slow to open (13 ms against 1.4 ms for JPEG) and bad with text and screenshots. The method is fixed formulas, no AI. The code was written mostly with Claude. The idea and the main decisions are mine. To try it: pip install blocks-and-guessing I would like to know: how would you make opening faster?\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/eran-str/blocks-and-guessing",
+    "category": "image-video",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51116731",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "i-spent-89-having-17-ai-llms-vote-on-the-best-of-2026-hn",
+    "title": "I spent $89 having 17 AI LLMs vote on the best of 2026",
+    "shortDescription": "Проект «I spent $89 having 17 AI LLMs vote on the best of 2026», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I spent $89 having 17 AI LLMs vote on the best of 2026», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/aiwarded",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51116362",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "i-built-an-app-that-locks-me-out-of-mt5-at-my-daily-limit-hn",
+    "title": "I built an app that locks me out of MT5 at my daily limit",
+    "shortDescription": "Проект «I built an app that locks me out of MT5 at my daily limit», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «I built an app that locks me out of MT5 at my daily limit», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tradelog.ai/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51116199",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "earn-cash-for-seeding-our-ai-music-hn",
+    "title": "Earn cash for seeding our AI music",
+    "shortDescription": "Проект «Earn cash for seeding our AI music», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Earn cash for seeding our AI music», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://bittorrented.com/free-music/seed",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51114995",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "turn-normal-english-into-instructions-for-ai-code-writing-software-hn",
+    "title": "Turn normal English into instructions for AI code-writing software",
+    "shortDescription": "The issue around needing technical terms when talking to coders. 143 languages and 9 different skill sets. Support for plain English and Hi…",
+    "fullDescription": "The issue around needing technical terms when talking to coders. 143 languages and 9 different skill sets. Support for plain English and Hinglish. Uses markdown based architecture with no extra servers or API keys. Works with Claude Code, Codex, Cursor and OpenCode. Would love some technical feedback and contribution.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/OpenComets/velocity-skills",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51114684",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "gpu-pipeline-a-shared-local-ai-inference-scheduler-for-apple-silicon-hn",
+    "title": "GPU Pipeline – A shared local AI inference scheduler for Apple Silicon",
+    "shortDescription": "Проект «GPU Pipeline – A shared local AI inference scheduler for Apple Silicon», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «GPU Pipeline – A shared local AI inference scheduler for Apple Silicon», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/allengeer/gpupipeline",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51114539",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
+    "slug": "fincept-open-source-finance-terminal-operated-by-ai-agents-hn",
+    "title": "Fincept – open-source finance terminal operated by AI agents",
+    "shortDescription": "Fincept Terminal is not a new project. I have been running it for the last 2 years. The main reason for sharing the project again is that w…",
+    "fullDescription": "Fincept Terminal is not a new project. I have been running it for the last 2 years. The main reason for sharing the project again is that when I started, the frontier models were not very good at operating the terminal through chat, but in recent times everything has changed, and now the terminal is fully agentic, operated by natural language, and even with voice, it works. There are tons of features like equity research, backtesting, portfolio management, algo trading, news monitoring, geopolitics and supply chain analysis, AI chat directly from the terminal with data-backed answers, running code inside the terminal, Excel and other utility tabs, mergers and acquisitions, workflow automation, AI agents running all over the terminal, quant research. For a free product, this is an insane value proposition. Anyone interested in finance can give it a try, and the project is a very good starting point for students in finance courses. Any feedback and criticism are welcome on the project. It helps us to keep improving and going. Thanks for all the love and support from Hacker News!!\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51114328",
+    "createdAt": "2026-12-30T11:32:14.047Z"
+  },
+  {
     "slug": "cursor-pro-unlocker-github",
     "title": "cursor-pro-unlocker",
     "shortDescription": "Cursor Pro Unlocker 2026 – Free Trial Reset for Windows 10/11 — Cursor Pro Unlocker resets the Cursor Pro trial on Windows 10/11 so you can…",
