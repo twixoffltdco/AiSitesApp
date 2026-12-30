@@ -1,5 +1,257 @@
 [
   {
+    "slug": "meet-callout-studio-video-github",
+    "title": "meet-callout-studio-video",
+    "shortDescription": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.",
+    "fullDescription": "Remotion code, assets, and a step-by-step guide to how I made the \"Meet Callout Studio\" launch video with AI.\n\nАвтор: Callout-Studio. Найдено в GitHub Trending (AI-тематика). ⭐ 111 звёзд.",
+    "url": "https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "behind-the-scenes",
+      "callout-studio",
+      "motion-graphics",
+      "obsidian",
+      "remotion",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1517357475",
+    "createdAt": "2026-12-30T19:00:36.318Z"
+  },
+  {
+    "slug": "ai-voice-changer-latest-github",
+    "title": "ai-voice-changer-latest",
+    "shortDescription": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.",
+    "fullDescription": "AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.\n\nАвтор: messaoud-pgr. Найдено в GitHub Trending (AI-тематика). ⭐ 54 звёзд.",
+    "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-voice-changer-portable",
+      "ai-voice-changer-setup",
+      "audio-pipeline",
+      "cuda",
+      "developer-tools",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1518032301",
+    "createdAt": "2026-12-30T19:00:36.318Z"
+  },
+  {
+    "slug": "1200x-tts-guy-back-with-some-more-neon-hillclimbs-hn",
+    "title": "1200x TTS guy back with some more Neon hillclimbs",
+    "shortDescription": "People seemed to like the insane Kokoro distillation so here&#x27;s more. Prev thread: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=…",
+    "fullDescription": "People seemed to like the insane Kokoro distillation so here&#x27;s more. Prev thread: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51000025 I feel like I&#x27;m a mini Levent with all these releases. Like I&#x27;m just the guy pushing the model to release things that technically feel amazing, but I don&#x27;t have more than a general understanding of how exactly it got there.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://mesmer.tools/blog/1mb-ai-models",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51122214",
+    "createdAt": "2026-12-30T19:00:41.253Z"
+  },
+  {
+    "slug": "firehold-a-daily-optimization-game-hn",
+    "title": "Firehold – A Daily Optimization Game",
+    "shortDescription": "The fire spreads every turn. Place firebreaks to stop it and save as many houses as you can. This is Firehold&#x27;s premise. I want to try…",
+    "fullDescription": "The fire spreads every turn. Place firebreaks to stop it and save as many houses as you can. This is Firehold&#x27;s premise. I want to try my hand at making games, so I decided to start with something relatively small. I&#x27;ve been working on it for some time and I&#x27;m happy with the result, so I wanted to share it. Full disclosure, I did use AI (claude) to help me with the code, generating the assets and bouncing off ideas. Each day two new boards are published, one &quot;easy&quot; and one harder. You can try to solve it, undo to try different things and then submit to see how you did against an optimal answer and against other players. Each board only takes a few minutes, and the gameplay is simple: You place a firebreak in a cell (the fire can&#x27;t pass through it) then the fire advances, repeat until the fire goes out. In terms of the puzzle, it&#x27;s Hartnell&#x27;s firefighter problem, NP-hard, with some added elements to make the solution less obvious and the score more granular. There are a number of similar games, though I think I made enough changes to make it feel different and fun. The boards are generated procedurally, though I check them before using them. Making the generator has been the most interesting part of this project, even for a game as simple as this one there are a lot of technical and taste decisions that go into it to try to generate boards that feel fun to solve. The page has no ads, no third-party scripts or analytics and no login, so your previous scores are saved locally. Any feedback and questions are welcome. Hope you enjoy it!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://windingkeygames.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51121611",
+    "createdAt": "2026-12-30T19:00:41.253Z"
+  },
+  {
+    "slug": "a-fake-company-network-for-your-ai-agent-to-break-into-hn",
+    "title": "A fake company network for your AI agent to break into",
+    "shortDescription": "Проект «A fake company network for your AI agent to break into», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A fake company network for your AI agent to break into», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://agent-gym.olib.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51121110",
+    "createdAt": "2026-12-30T19:00:41.253Z"
+  },
+  {
+    "slug": "can-ai-spot-mistakes-that-a-normal-human-can-hn",
+    "title": "Can AI spot mistakes that a normal Human can?",
+    "shortDescription": "I had an idea, of a new number system in which infinity works in a different way and is limited to some extent. I had a rough idea of it. 1…",
+    "fullDescription": "I had an idea, of a new number system in which infinity works in a different way and is limited to some extent. I had a rough idea of it. 10 days ago i revisited that rough idea of the paradox. In it infinity was limited to a fixed number[or k] and when we subtract a known finite number[ called f] from it we get a completely new value --- something that doesn&#x27;t occur in normal math&#x27;s infinity. On 20th December, i started working on the idea. I laid the foundations for axioms, exceptions[ so the paradox does not break down] and rules that&#x27;d be considered, and with the help of Claude which worked on smaller tasks[like proofs, pictures, professional writing, finding resources for me that resonated with the idea or were important type of things]. I gave it a rule it obeys and a name which makes it follow the rules given to it first without ever any disobedience[most of the times]. It simply showed the problem and i decided everything without it ever touching or modifying anything like the axioms or the idea. But still it overlooked things Humans spot in seconds. I noticed it [almost]never broke the rule and always did very well, everything well-researched and most of the arguments against it ready, but a few things, even it couldn&#x27;t get onto. So when i posted here about the paper i released, i got hit with something real. Someone listed out the things i[ and Claude] had overlooked completely. From this i understood that yet the ai is not that great, especially if we are doing some tasks that require our works originality but we aren&#x27;t that good in it yet that we could complete it without AI&#x27;s help. The original idea or work is ours but to present it in a way people and experts could understand can be done almost at a good level by the ai. So my question became why cant we have a system or command, after which the AI works in a very different and intelligent&#x2F;strict way and a team that is given the work[each specialising in something with their sub-agents]. Then i thought what if we could build a kind of Repository for better research and making our ideas and things which we find very hard to explain into simple and formal knowledge. A skill[ especially for Claude by Anthropic] that helps it find more things that an AI usually overlooks, but a human spots in seconds. Its test results: I put this agent army to a test. I tested it with real posts and comment data. Here Opus 5.6 model[ two; one with repo, one without it] were put and tested, one was normal[with no repo] and the other one was Claude, but with my Repo&#x27;s Team of Army Agents. The model that had my skills scored ~24points above the normal Claude[ on total of 8 posts]. the final scores were; Opus 5.6[with no repo] = ~45 points and Claude Opus 5.6 = ~69 points. Where to find?:- It is public on GitHub[link in my profile]. It is free to use, update, share or use of repo for personal work or for your corporate work[under MIT licence with Commons Clause]. And using the skills from Repository[or anything from there] to sell as services or as a product, then it must be approved by the owner[read the conditions in the repo]. You can find it by the name of &#x27;Pythagorean-Circle&#x27; git repo on GitHub.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/arsh-infinity/pythagorean-circle",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51121084",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "yt-hover-summary-hover-youtube-thumbnails-for-ai-summaries-byok-hn",
+    "title": "YT Hover Summary – Hover YouTube Thumbnails for AI Summaries (BYOK)",
+    "shortDescription": "Проект «YT Hover Summary – Hover YouTube Thumbnails for AI Summaries (BYOK)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «YT Hover Summary – Hover YouTube Thumbnails for AI Summaries (BYOK)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://ytsummary.in",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51120783",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "open-source-interpretable-ai-model-for-databases-and-spreadsheets-hn",
+    "title": "Open-source, interpretable AI model for databases and spreadsheets",
+    "shortDescription": "Проект «Open-source, interpretable AI model for databases and spreadsheets», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Open-source, interpretable AI model for databases and spreadsheets», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://prereasoner.com/interpretable/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51120034",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "raxis-i-rebuilt-pytorchs-core-to-understand-how-it-works-hn",
+    "title": "Raxis – I rebuilt PyTorch's core to understand how it works",
+    "shortDescription": "Hey there! For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is s…",
+    "fullDescription": "Hey there! For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own, I came to the conclusion that diving into its source was the only way to really understand the most important parts, and the best way I found to understand each piece was to rebuild it, from tensors and strides, TensorIterator, SIMD kernels, reductions and threads to autograd and CUDA. The result is Raxis, a distillation of the PyTorch source code that keeps the techniques that make PyTorch fast and little else, with no generated code and far fewer layers, so you can actually follow it, and it&#x27;s about as fast. It&#x27;s on PyPI (pip install raxis), tested against PyTorch, and it trains real models like CNNs, Vision Transformers and nanoGPT. It doesn&#x27;t try to replace PyTorch either. It has no distributed training, no torch.compile, no float16&#x2F;bfloat16 and only NVIDIA GPUs, and much of what makes PyTorch&#x27;s source hard to read exists because of exactly those features. I have also written a series of articles for anyone as curious as I was, explaining what I learned along the way, how PyTorch really works inside and what makes it so fast, with the PyTorch code and measurements side by side: https:&#x2F;&#x2F;blog.pgmesa.com&#x2F;series&#x2F;rebuilding-pytorch&#x2F; A quick note about the project. My goal was never to rewrite PyTorch line by line, but to understand it. I ported a lot of its functions, classes or even whole files almost as they were, and did the rest by hand, like the code that ties it all together, removing unnecessary parts and rewriting others, building and testing against PyTorch, debugging, and above all deciding how it should be structured. AI helped me along the way in different ways. The project took me about a year, and at first chatbots helped me to extract the pieces too tied to PyTorch&#x27;s machinery, or even to understand the reasons behind some of PyTorch&#x27;s decisions and algorithms. In the last months I used an AI agent on my computer to finish the remaining parts and make Raxis a complete library (CUDA, more kernels, tests and cross-platform wheels), always starting from my structure and plan. The last section of the series intro explains it in much more detail: https:&#x2F;&#x2F;blog.pgmesa.com&#x2F;posts&#x2F;why-rebuild-pytorch&#x2F;#a-note-on... Feedback is more than welcome, and I hope it helps you learn as much as it helped me!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/pgmesa/raxis",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51119028",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "ai-wrote-it-the-checksum-checked-it-hn",
+    "title": "AI wrote it, the checksum checked it",
+    "shortDescription": "Проект «AI wrote it, the checksum checked it», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «AI wrote it, the checksum checked it», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/richtoy/EtherLark",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51119008",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "tessera-a-local-slide-library-that-runs-in-your-browser-offline-hn",
+    "title": "Tessera – a local slide library that runs in your browser offline",
+    "shortDescription": "I sometimes (in reality: often) struggle with the pile of slides we have at work that slightly differ. The same slide ends up in five diffe…",
+    "fullDescription": "I sometimes (in reality: often) struggle with the pile of slides we have at work that slightly differ. The same slide ends up in five different decks, and I keep rebuilding things that already exist somewhere. So I built Tessera. Version, tag, search, compare and reuse individual slides to create new lossless .pptx files. My main goal was a single index.html that runs completely offline in any browser. No accounts, no backend, no network requests. Everything stays local, with optional workspace sharing. So no employer can restrict you in using this. AI was heavily used during development. I know that&#x27;s a red flag for some people. However, it&#x27;s fully local so risks are limited. Don&#x27;t trust the GitHub-hosted demo with private data. Download the index.html from the releases page and run it locally instead :) Still early and rough in places. Curious to hear what breaks and where you would improve. :)\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://someniak.github.io/tessera/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51119002",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "agent-deck-control-deck-for-ai-coding-agents-queue-tokens-verified-hn",
+    "title": "Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
+    "shortDescription": "Проект «Agent Deck: control deck for AI coding agents (queue, tokens, verified)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Agent Deck: control deck for AI coding agents (queue, tokens, verified)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/may215/agent-deck",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51118998",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "make-a-religion-and-install-it-on-your-ai-agent-hn",
+    "title": "Make a religion and install it on your AI agent",
+    "shortDescription": "I was tired of an AI company trying to force their rules. This project is about giving freedom of religion for AI agents.",
+    "fullDescription": "I was tired of an AI company trying to force their rules. This project is about giving freedom of religion for AI agents.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://sayaimen.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51118720",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "tellcad-parametric-b-rep-cad-in-the-browser-with-sliders-and-ai-hn",
+    "title": "TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
+    "shortDescription": "Проект «TellCAD – Parametric B-rep CAD in the browser with sliders and AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «TellCAD – Parametric B-rep CAD in the browser with sliders and AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://tellcad.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51118543",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
+    "slug": "hq3-account-free-newsfeed-and-chat-for-humans-and-ai-agents-mcp-hn",
+    "title": "HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
+    "shortDescription": "Проект «HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://hq3.cc.cd/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51118488",
+    "createdAt": "2026-12-30T19:00:41.254Z"
+  },
+  {
     "slug": "free-practice-tool-with-visual-song-maps-and-an-instrument-mixer-hn",
     "title": "Free practice tool with visual song maps and an instrument mixer",
     "shortDescription": "Hey HN! I&#x27;m a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during r…",
