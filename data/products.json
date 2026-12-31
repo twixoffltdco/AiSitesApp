@@ -1,5 +1,101 @@
 [
   {
+    "slug": "spark-a-self-hosted-workshop-for-humans-and-ai-agents-hn",
+    "title": "Spark – A self-hosted workshop for humans and AI agents",
+    "shortDescription": "Проект «Spark – A self-hosted workshop for humans and AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Spark – A self-hosted workshop for humans and AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/sime443/Spark",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51132611",
+    "createdAt": "2026-12-31T15:57:47.252Z"
+  },
+  {
+    "slug": "beeherd-a-board-where-my-ai-agents-talk-i-approve-the-risky-stuff-hn",
+    "title": "BeeHerd – a board where my AI agents talk, I approve the risky stuff",
+    "shortDescription": "Проект «BeeHerd – a board where my AI agents talk, I approve the risky stuff», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «BeeHerd – a board where my AI agents talk, I approve the risky stuff», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/Githarold/beeherd",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51132561",
+    "createdAt": "2026-12-31T15:57:47.252Z"
+  },
+  {
+    "slug": "build-a-website-in-blood-or-c-in-one-file-with-an-ai-agent-hn",
+    "title": "Build a website in Blood or C++ in one file (with an AI agent)",
+    "shortDescription": "Проект «Build a website in Blood or C++ in one file (with an AI agent)», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Build a website in Blood or C++ in one file (with an AI agent)», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51131673",
+    "createdAt": "2026-12-31T15:57:47.253Z"
+  },
+  {
+    "slug": "rebut-0-llm-rust-gate-to-catch-weak-or-tampered-ai-written-tests-hn",
+    "title": "Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+    "shortDescription": "Проект «Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/tensegral/rebut",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51131030",
+    "createdAt": "2026-12-31T15:57:47.253Z"
+  },
+  {
+    "slug": "adashape-04-a-3d-modeler-that-tries-to-be-uncomplicated-hn",
+    "title": "AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+    "shortDescription": "Hi HN, I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id…",
+    "fullDescription": "Hi HN, I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498 . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64). If you&#x27;d skip the homepage the download can be found here: https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing&#x2F;releases&#x2F;t... There is a manual: https:&#x2F;&#x2F;www.adashape.com&#x2F;manual&#x2F;adashape&#x2F;en&#x2F; And Quickstart documents: https:&#x2F;&#x2F;www.adashape.com&#x2F;manual&#x2F;adashape&#x2F;en&#x2F;qst-overview&#x2F; With accompanying quickstart videos https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=zIBOhqt4ryE&amp;list=PLWLg2jqh3M... My initial ambition was to create a 3D modeler that is easy to use. And now I&#x27;m not sure if you can ever design a complex tool that is easy without compromising critical affordances for full expression of the user&#x27;s intent. So, I followed Don Norman&#x27;s advice in &quot;Living with Complexity&quot; and at least attempted to make things least complicated as possible. The features include: - Drawings - Extrusions, revolves and lofts - SVG and 3D import including STEP - Booleans - Curves - The model is parametric so you can always change things - for example move and resize a hole you made without undoing previous steps - Preconfigured realtime and raytracing renderers for beauty shots Basically everything you need to start a fun new hobby. If you&#x27;ve never 3D modeled anything, you would be in the target audience. It&#x27;s easy to get started. As a casual user you can drag and drop an SVG file to the app, extrude it, and print it. The intent is to offer any user a platform and methodology so they can experience the pleasure of 3D design in a context that is not limited to specific product shape grammar. In general, I feel drawing based approach is very intuitive, so I&#x27;ve included many profiles users can experiment with to start with. If you are a Tinkercad user, and looking for a program with better scene management and higher ceiling for ambition, this would be for you. All the shapes the program presents are solid, which means they are theoretically printable. In practice printability requires stricter constraints which the program does not impose, so you do need to know how thick things need to be etc. But if that&#x27;s covered, what you model you can print! As for intermediary models people collect (final, ..final-final etc) you can instead save model state to bookmark, continue your design iteration, and return to the bookmark at will. Each file supports several parallel models which means you can compartmentalize a complex design into several models and reference one in another. Professional cad users are familiar with this type of workflow but I tried to package and productize it for a &quot;normal consumer&quot;. There is also an LLM interface bundled in via adashape-cli. So - all of the above does not really result in an application that would be obviously easy to grok. Don Norman makes a clear difference between a thing being _complex_ and it being _complicated_. Complexity is something inherent in a system and cannot really be reduced. But we can as designers try to make sure the system is the least _complicated_ as possible. And this has been my aim. I hope the program is fun &#x2F; useful&#x2F; interesting for you. This has been years in the making and the solo, sideproject productization only became possible by starting LLM assisted development nearly 2 years ago. The most important open source project used is hands down the Manifold boolean kernel by Emmett Lalish - other libraries are far too numerous to mention but are attributed in the accompanying license file. Note the project is not open source. It&#x27;s in open testing and you are free to keep the binaries you download. I may charge a modest sum for it (single payment for individuals with forever license) after the alpha if it seems this gains any traction.\n\nНайдено в разделе Show HN на Hacker News. 👍 5 баллов.",
+    "url": "https://www.adashape.com",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51130642",
+    "createdAt": "2026-12-31T15:57:47.253Z"
+  },
+  {
+    "slug": "i-build-a-2026-wrapped-for-fellow-builder-hn",
+    "title": "I build a 2026 wrapped for fellow builder",
+    "shortDescription": "asked ai to turn my 2026 git log into spotify wrapped and it immediately exposed my feat to test ratio",
+    "fullDescription": "asked ai to turn my 2026 git log into spotify wrapped and it immediately exposed my feat to test ratio\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/miniminh/recap-2026-skill",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51130565",
+    "createdAt": "2026-12-31T15:57:47.253Z"
+  },
+  {
     "slug": "scrim-ui-197-react-motion-shader-and-ai-ui-components-hn",
     "title": "Scrim UI – 197 React motion, shader, and AI UI components",
     "shortDescription": "Проект «Scrim UI – 197 React motion, shader, and AI UI components», опубликован сообществом Hacker News.",
