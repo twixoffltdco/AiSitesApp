@@ -1,5 +1,181 @@
 [
   {
+    "slug": "a-memory-augmented-large-language-model-hn",
+    "title": "A Memory-Augmented Large Language Model",
+    "shortDescription": "How conversational AI memory problems led me to Reweave, an LLM with a memory layer encoder: its design, training, and early results.",
+    "fullDescription": "How conversational AI memory problems led me to Reweave, an LLM with a memory layer encoder: its design, training, and early results.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cosenselabs.com/",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51138736",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "10k-montecarlo-simulations-of-the-future-hn",
+    "title": "10k Montecarlo Simulations of the Future",
+    "shortDescription": "Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I a…",
+    "fullDescription": "Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I am a big stats nerd, especially about trade between countries). And then I used AI agents (yes sorry about that, I am a founder and I have little time) to try to generate the interactions between the economy, human societies and climate.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://doomanalysis.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51137172",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "zero-dependency-tool-to-audit-sites-for-ai-crawlers-mcp-seo-and-geo-hn",
+    "title": "Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
+    "shortDescription": "Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying &quot;optim…",
+    "fullDescription": "Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying &quot;optimize my website&quot; doesn&#x27;t cut it. Using public free leaderboards, I was able to refine this and get a website consistently in the top 1% (Top 10 on HubSpot&#x27;s agentfirst.ai&#x2F;leaderboard). Wanted to share, as too many of my friends have websites that just are not coming up in SEO and Agents. Still a WIP, fully Apache 2.0, zero-dependencies.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/fritzpaz/agent-web-ranker",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51136936",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "wrong-number-hn",
+    "title": "Wrong Number",
+    "shortDescription": "I made it just for fun, I&#x27;m not a developer so I used AI to help me build it. What do you think? The voices are made up as sounds in t…",
+    "fullDescription": "I made it just for fun, I&#x27;m not a developer so I used AI to help me build it. What do you think? The voices are made up as sounds in the browser, with no actual recordings.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://onepagetoys.com/toys/wrong-number/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51136763",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "genealogy-mcp-to-search-and-retrieve-14b-historical-records-hn",
+    "title": "Genealogy MCP to search and retrieve 1.4B historical records",
+    "shortDescription": "This is a project I started building in early October before AI genealogy went absolutely viral. So far I have downloaded about 400TB of sc…",
+    "fullDescription": "This is a project I started building in early October before AI genealogy went absolutely viral. So far I have downloaded about 400TB of scans from public archives covering censuses, civil registers, death registers, parish registers and more. They are read by a fine-tuned LightOnOCR 0.8B and the resulting OCR readouts are processed by an LLM that converts them into structured JSON files. So far 141 million scans having over 1.4 billion entries are searchable, covering the US, France, Belgium, Netherlands, Switzerland, Luxembourg and parts of Germany,Italy and Poland. Example trees (It took 3-5 minutes and 100 to 150 search tokens to make each): - Theodore Roosevelt - https:&#x2F;&#x2F;trees.novag3.com&#x2F;w_080236d90cadd69e85190539 - Martin Luther King Jr.&quot; - https:&#x2F;&#x2F;trees.novag3.com&#x2F;w_1644cff980bac1bb7d2fa74d - Jules Verne - https:&#x2F;&#x2F;trees.novag3.com&#x2F;w_1d778fa65dae0b921dba187e If you use the invite code HCKRNWS you will get 1,000 free search tokens\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://novag3.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51136144",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "igotchu-evidence-gated-security-and-seo-audits-for-ai-coding-agents-hn",
+    "title": "Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+    "shortDescription": "Проект «Igotchu – Evidence-gated security and SEO audits for AI coding agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Igotchu – Evidence-gated security and SEO audits for AI coding agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://abhijeeth12.github.io/igotchu/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51135741",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "science-signals-ai-finds-the-5-most-important-science-papers-daily-hn",
+    "title": "Science Signals – AI finds the 5 most important science papers daily",
+    "shortDescription": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important.…",
+    "fullDescription": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I&#x27;ve really been enjoying waking up to this.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://sciencesignals.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51135653",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "new-years-bingo-make-a-bingo-board-of-your-goals-for-the-year-hn",
+    "title": "New Year's Bingo – make a bingo board of your goals for the year",
+    "shortDescription": "A few years ago at a New Year&#x27;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 2…",
+    "fullDescription": "A few years ago at a New Year&#x27;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called &quot;New Year&#x27;s Bingo&quot;. She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year&#x27;s Bingo website but kept everything browser-local so I didn&#x27;t have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included &quot;Create an iOS app&quot; so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It&#x27;s free (technically freemium): making a board, filling it with ideas (all hand written, no AI), and tracking your goals through the year are all completely free and don&#x27;t even need a user account. Website, iOS app, and Android app Take a look, create a board, let me know what does&#x2F;doesn&#x27;t make sense, and share your goals with friends and family, I hope you come to love resolution bingo boards as much as I do!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://newyearsbingo.app/",
+    "category": "productivity",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51135512",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "mcp-bridge-let-ai-agents-use-chrome-only-on-sites-you-allow-hn",
+    "title": "MCP Bridge – Let AI agents use Chrome, only on sites you allow",
+    "shortDescription": "Проект «MCP Bridge – Let AI agents use Chrome, only on sites you allow», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «MCP Bridge – Let AI agents use Chrome, only on sites you allow», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51134738",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "988-on-mnist-with-39-hand-drawn-templates-and-no-training-hn",
+    "title": "98.8% on MNIST with 39 hand-drawn templates and no training",
+    "shortDescription": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0…",
+    "fullDescription": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer&#x27;s tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly obvious once you look at the interpreter. some of the golfed entries were selected based on test scores. i have marked these individually in the readme along with the logs. i used claude opus 5.6 for this and built on a lot of other people&#x27;s work, credited in the repo. i am particularly interested in finding out if anyone here has attempted something similar with a larger character set. i wonder how much of the information we learn from thousands of examples of a character can reasonably be specified by someone who already knows how to write it. i have a rather peculiar obsession with figuring out how little information is actually required to do something intelligent.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://github.com/kanishkpaul/mnistiny",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51134705",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
+    "slug": "are-you-smarter-than-a-fruit-fly-larva-chess-nets-in-25188-kb-hn",
+    "title": "Are you smarter than a fruit fly larva? Chess nets in 25–188 KB",
+    "shortDescription": "Проект «Are you smarter than a fruit fly larva? Chess nets in 25–188 KB», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Are you smarter than a fruit fly larva? Chess nets in 25–188 KB», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51134684",
+    "createdAt": "2026-12-31T21:45:14.261Z"
+  },
+  {
     "slug": "spark-a-self-hosted-workshop-for-humans-and-ai-agents-hn",
     "title": "Spark – A self-hosted workshop for humans and AI agents",
     "shortDescription": "Проект «Spark – A self-hosted workshop for humans and AI agents», опубликован сообществом Hacker News.",
