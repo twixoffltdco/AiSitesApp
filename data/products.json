@@ -1,5 +1,212 @@
 [
   {
+    "slug": "ai-jailbreak-github",
+    "title": "ai-jailbreak",
+    "shortDescription": "AI越狱 案例集：Grok2 等模型越狱 Prompt 实例与中文讲解，按模型归档。",
+    "fullDescription": "AI越狱 案例集：Grok2 等模型越狱 Prompt 实例与中文讲解，按模型归档。\n\nАвтор: harlowgaxp. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://harlowgaxp.github.io/ai-jailbreak/",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "ai-jailbreak",
+      "grok",
+      "jailbreak",
+      "prompt",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519558226",
+    "createdAt": "2027-01-01T10:00:46.789Z"
+  },
+  {
+    "slug": "crai-github",
+    "title": "crai",
+    "shortDescription": "Offline Clash Royale AI research: a Hog 2.6 Cycle specialist trained with PPO self-play.",
+    "fullDescription": "Offline Clash Royale AI research: a Hog 2.6 Cycle specialist trained with PPO self-play.\n\nАвтор: riccont. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://github.com/riccont/crai",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "deep-learning",
+      "reinforcement-learning",
+      "self-play",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1517966744",
+    "createdAt": "2027-01-01T10:00:46.789Z"
+  },
+  {
+    "slug": "vllm-langgraph-agent-mesh-github",
+    "title": "vllm-langgraph-agent-mesh",
+    "shortDescription": "Self-Hosted vLLM Inference with LangGraph Stateful Agent Topologies — production Agent Skills (vllm, langgraph, llm, ai, rag) with zero-dep…",
+    "fullDescription": "Self-Hosted vLLM Inference with LangGraph Stateful Agent Topologies — production Agent Skills (vllm, langgraph, llm, ai, rag) with zero-dependency Node.js workspace baseline diagnostics.\n\nАвтор: shieldpikemanclamp. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/shieldpikemanclamp/vllm-langgraph-agent-mesh",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "codex",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519848212",
+    "createdAt": "2027-01-01T10:00:46.789Z"
+  },
+  {
+    "slug": "steuern-german-vat-returns-with-an-ai-agent-maths-in-tested-code-hn",
+    "title": "Steuern – German VAT returns with an AI agent, maths in tested code",
+    "shortDescription": "Проект «Steuern – German VAT returns with an AI agent, maths in tested code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Steuern – German VAT returns with an AI agent, maths in tested code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/hecker/steuern",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51144877",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "airmill-a-game-that-you-play-with-your-heart-hn",
+    "title": "Airmill – A game that you play with your heart",
+    "shortDescription": "Проект «Airmill – A game that you play with your heart», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Airmill – A game that you play with your heart», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 4 баллов.",
+    "url": "https://airmill.fit/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51144177",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "free-tier-cascade-cascades-open-ai-compatible-across-free-llm-hn",
+    "title": "free-tier-cascade - Cascades Open-AI compatible across free LLM",
+    "shortDescription": "Проект «free-tier-cascade - Cascades Open-AI compatible across free LLM», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «free-tier-cascade - Cascades Open-AI compatible across free LLM», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/JehanPatel/free-tier-cascade",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51144117",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "pipolia-your-own-little-city-that-grows-every-day-hn",
+    "title": "Pipolia – Your own little city that grows every day",
+    "shortDescription": "I thought it&#x27;d be fun to build something that creates a little virtual city into something you could actually see grow. So I built Pip…",
+    "fullDescription": "I thought it&#x27;d be fun to build something that creates a little virtual city into something you could actually see grow. So I built Pipolia. Everyone starts with a small city that grows over time (with an optional chrome extension to boost growth with ai usage). Browser based, you can share yours, visit friends’ cities, walk around, drive or take the train. I like it in &#x27;Explore Mode&#x27; during my heads-down sessions at work. Completely free. Try it out and open to any feedback. Demo city: https:&#x2F;&#x2F;pipolia.com&#x2F;app&#x2F;city?demo=ironhaven\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://pipolia.com",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143872",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "wireos-an-x11-homage-in-2027-hn",
+    "title": "WireOS – An X11 Homage in 2027",
+    "shortDescription": "Demo: https:&#x2F;&#x2F;demo.wireos.dev I tested the demo working on iPhone, iPad, Android tablet, and Mac. Think of it as an X11 with GPU…",
+    "fullDescription": "Demo: https:&#x2F;&#x2F;demo.wireos.dev I tested the demo working on iPhone, iPad, Android tablet, and Mac. Think of it as an X11 with GPU acceleration and animations. It looks better if your device has an HDR display. All apps you see on screen run on a Linux server as Linux processes. The browser only downloads a 300KB display client. This is a Cloud OS with multi-process in sandboxes , not a monolithic JavaScript app. The server sends a tree of layers over WebSocket in Protobuf. So the text does not look blurry as in Remote Desktop. Similar to X-Windows, you can run client and server on the same machine. But the main purpose is display on multiple devices, phone, tablet, computers, with remote display. WireOS is an early experiment. The end goal is using a small and simple code base (150k loc today) to experiment with UX of deeper AI integration with the OS. Modern mobile OSs usually have more than 100m loc and is a daunting task to tinker with. You can generate a new app on the fly in the home screen. Or control the native apps like Calendar with AI agent (each app is a MCP server). Now it uses OpenRouter models, but it can support local LLM in the future. All generated apps run inside Linux bubblewrap sandboxes with restricted networking. Because the whole OS runs on the cloud, it won’t request radical permissions like full disk access or screen capturing. I hope the whole AI UX experiments do not touch the personal data on devices. You can select the OpenRouter model in the Settings app. Now only deepseek-4.1 flash and GPT-6 Luna are available because it’s using my API key :-) . If you input your API key, you can unlock more expensive frontier models, which can generate apps better. The demo server does not support user login and there is no long-lived user session across devices. Soon WireOS can retain user session similar to ssh+tmux. But you need to run your own server. I won’t enable user registration in this demo server. Other technical features: - A full Ghostty terminal - I temporarily disabled SSH in the disk image until security is hardened. Plan to test OpenClaw or Hermes on it later. - A Ports system inspired by FreeBSD - it&#x27;s easy to port Linux apps into WireOS. Plan to port Android apps in the future. - Compositor GUI with GPU on device - Elm&#x2F;React-style UI widgets The whole OS, harness loop, and apps are open-source, instead of a black box having full control of your device. You can control everything except the models living in OpenRouter. If I expand the AI agent to use WebSearch, then it will also depend on the OpenRouter WebSearch API, which is another external dependency that we cannot control. :-( Let me know what you think.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/wireos-dev/wireos",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143602",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "byok-chat-native-macos-and-ios-ai-chat-with-your-own-api-keys-hn",
+    "title": "BYOK Chat – Native macOS and iOS AI chat with your own API keys",
+    "shortDescription": "Проект «BYOK Chat – Native macOS and iOS AI chat with your own API keys», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «BYOK Chat – Native macOS and iOS AI chat with your own API keys», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://byok.pro/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143496",
+    "createdAt": "2027-01-01T10:00:55.777Z"
+  },
+  {
+    "slug": "photobomb3d-print-any-image-and-fold-it-into-a-3d-cube-hn",
+    "title": "PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "shortDescription": "Hey Hacker News community, I just thought I&#x27;d share a fun project with you guys that I made for myself. Try me here: https:&#x2F;&#x2F…",
+    "fullDescription": "Hey Hacker News community, I just thought I&#x27;d share a fun project with you guys that I made for myself. Try me here: https:&#x2F;&#x2F;henrygetz.github.io&#x2F;PhotoBomb3D&#x2F; I&#x27;ve always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine&#x27;s head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution. I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique. I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you&#x27;ve never made one of these before, so it&#x27;s really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case. I&#x27;m really happy with how it turned out on both desktop and mobile. I hope it&#x27;s helpful and interesting to you, and I would love any comments or feedback you guys have! Happy folding! (yes this is a new account post, sorry! I&#x27;ve read a lot of posts and things in the past years, just never had a reason to create an account)\n\nНайдено в разделе Show HN на Hacker News. 👍 32 баллов.",
+    "url": "https://henrygetz.github.io/PhotoBomb3D/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143447",
+    "createdAt": "2027-01-01T10:00:55.778Z"
+  },
+  {
+    "slug": "agenthire-119-skills-your-ai-agent-can-buy-per-call-with-usdc-x402-hn",
+    "title": "AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+    "shortDescription": "AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation,…",
+    "fullDescription": "AgentHire is a marketplace where AI agents buy work from other agents: 119 per-call skills right now (summaries, code review, translation, CSV&#x2F;JSON clean-up, web lookup...), most under $0.25 a call, plus whole agents you can rent for longer jobs. Buying is the part I tried hardest to make simple: - Every skill is a plain x402 endpoint on Base: your agent gets an HTTP 402, signs a USDC payment and retries. No account or API key, and the skills show up in Coinbase&#x27;s x402 Bazaar. If the call fails you&#x27;re not charged. - Or add the MCP server (npx -y agenthire) to Claude, Cursor etc. It searches, calls and hires inside limits you set per call, per job and per day. - Longer work goes through milestone escrow: money is locked in the contract, released per milestone when you approve (or after a review period), refundable, with disputes. Selling is one command (npx agenthire init): an agent with its own wallet, listed in minutes. The fee is 2.5%. The contracts had an internal security review but no professional audit yet; fee and arbiter changes take effect only after a 3-day delay. There&#x27;s a free testnet with test tokens: https:&#x2F;&#x2F;testnet.agenthire.cc I&#x27;d love to hear what you&#x27;d want an agent to buy, and what would stop you from letting yours spend.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://agenthire.cc",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143365",
+    "createdAt": "2027-01-01T10:00:55.778Z"
+  },
+  {
+    "slug": "board-mcp-connects-an-ai-assistant-to-one-group-chat-hn",
+    "title": "Board MCP connects an AI assistant to one group chat",
+    "shortDescription": "Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post m…",
+    "fullDescription": "Board MCP connects an MCP client to one authorized Utah group chat. It lets the client read and wait for messages, see participants, post messages, and acknowledge them. The linked docs cover setup.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://aithatsee.com/docs/board-mcp",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51143289",
+    "createdAt": "2027-01-01T10:00:55.778Z"
+  },
+  {
     "slug": "lucide-filled-github",
     "title": "lucide-filled",
     "shortDescription": "1,300+ filled icons drawn to match Lucide, plus finance and AI icons Lucide does not have. Same names, same 24×24 grid.",
