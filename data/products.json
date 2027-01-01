@@ -1,5 +1,87 @@
 [
   {
+    "slug": "lucide-filled-github",
+    "title": "lucide-filled",
+    "shortDescription": "1,300+ filled icons drawn to match Lucide, plus finance and AI icons Lucide does not have. Same names, same 24×24 grid.",
+    "fullDescription": "1,300+ filled icons drawn to match Lucide, plus finance and AI icons Lucide does not have. Same names, same 24×24 grid.\n\nАвтор: JonyLab. Найдено в GitHub Trending (AI-тематика). ⭐ 8 звёзд.",
+    "url": "https://lucide-filled.pages.dev",
+    "category": "ai-tool",
+    "tags": [
+      "ai",
+      "filled-icons",
+      "finance",
+      "icons",
+      "lucide",
+      "solid-icons",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1517755421",
+    "createdAt": "2027-01-01T02:25:21.021Z"
+  },
+  {
+    "slug": "kim-os-github",
+    "title": "Kim-OS",
+    "shortDescription": "一款挂载在官方 CLI 之上的个人 AI 工作台（Harness），原生支持 Kimi Code CLI 与 Antigravity CLI，围绕高频使用 AI 的日常流程打磨。",
+    "fullDescription": "一款挂载在官方 CLI 之上的个人 AI 工作台（Harness），原生支持 Kimi Code CLI 与 Antigravity CLI，围绕高频使用 AI 的日常流程打磨。\n\nАвтор: sanye519. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://github.com/sanye519/Kim-OS",
+    "category": "developer",
+    "tags": [
+      "agent",
+      "ai",
+      "antigravity",
+      "harness",
+      "kimi-code",
+      "skill",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1518942784",
+    "createdAt": "2027-01-01T02:25:21.021Z"
+  },
+  {
+    "slug": "bloodrig-github",
+    "title": "bloodrig",
+    "shortDescription": "Say what you want, get a rigged, animated 3D game model. A recipe in JSON becomes a .glb or sprites in a fraction of a second. Written in B…",
+    "fullDescription": "Say what you want, get a rigged, animated 3D game model. A recipe in JSON becomes a .glb or sprites in a fraction of a second. Written in Blood.\n\nАвтор: Eliasdevai. Найдено в GitHub Trending (AI-тематика). ⭐ 6 звёзд.",
+    "url": "https://eliasdevai.github.io/bloodrig/",
+    "category": "ai-tool",
+    "tags": [
+      "3d",
+      "ai",
+      "blood-lang",
+      "character-generator",
+      "gamedev",
+      "glb",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1517814400",
+    "createdAt": "2027-01-01T02:25:21.021Z"
+  },
+  {
+    "slug": "silentdiff-audit-what-your-ai-coding-agent-changed-vs-what-you-asked-hn",
+    "title": "SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "shortDescription": "Проект «SilentDiff – audit what your AI coding agent changed vs. what you asked», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «SilentDiff – audit what your AI coding agent changed vs. what you asked», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cozec.github.io/silentdiff/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51141737",
+    "createdAt": "2027-01-01T02:25:20.855Z"
+  },
+  {
     "slug": "a-memory-augmented-large-language-model-hn",
     "title": "A Memory-Augmented Large Language Model",
     "shortDescription": "How conversational AI memory problems led me to Reweave, an LLM with a memory layer encoder: its design, training, and early results.",
