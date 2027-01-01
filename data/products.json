@@ -1,5 +1,235 @@
 [
   {
+    "slug": "blooddocs-github",
+    "title": "blooddocs",
+    "shortDescription": "War and Peace doesn't fit in Google Docs. It fits here. A Google Docs-style editor for people and AI, written in Blood.",
+    "fullDescription": "War and Peace doesn't fit in Google Docs. It fits here. A Google Docs-style editor for people and AI, written in Blood.\n\nАвтор: Vajbratya. Найдено в GitHub Trending (AI-тематика). ⭐ 12 звёзд.",
+    "url": "https://vajbratya.github.io/blooddocs/",
+    "category": "ai-tool",
+    "tags": [
+      "agents",
+      "ai",
+      "collaboration",
+      "crdt",
+      "editor",
+      "javascript",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519876553",
+    "createdAt": "2027-01-01T18:23:37.622Z"
+  },
+  {
+    "slug": "tico-run-autonomous-companies-hn",
+    "title": "Tico – Run Autonomous Companies",
+    "shortDescription": "In 2026 I worked with 6 different companies to make them highly automated from the tops down. Today I’m sharing Tico, the open source syste…",
+    "fullDescription": "In 2026 I worked with 6 different companies to make them highly automated from the tops down. Today I’m sharing Tico, the open source system I&#x27;ve used to align humans+agents at companies with over $100M in combined revenue. Managing large volumes of agents has a number of issues that we solved, and we are releasing what we used to get there. What is it? It is a server, MCP, and frontend you can use the pieces of to align and control all your agents. Your agents running in Claude Code, OpenAI, etc all run here and interact with the other companies via the MCP. You can bring your own compute and AI subscriptions. Who is it for? This is for people managing organizations or departments (even solo founders). The focus is on the whole company, which includes go to market, software factories, and operations. How does it align? The main difference is this starts at the top. We create an org chart of your agents, with cascading goals, plans, tasks, updates, rules, etc. All agents and humans can see how things work together. Rules are decision models that run in between agent actions to prevent or steer agents towards any outcome in an easy way. How does it control? It offers shared password, compute, token management, budgets, controls and more. Pipelines can have steps with criteria. UI: We offer a out of the box UI but many create their own frontends to match their business function, and we encourage it. The backend provides primitives for things like a ranked inbox for humans. What is it not? - It&#x27;s not a replacement for ADEs like T3Code, Orca, etc. You can use it that way but many use those in combination with Tico. - It&#x27;s not an agent itself. Agents are most often a repo running Claude Code, Antigravity, etc. What have we done with it at companies? - We have increased developer velocity 4x over using standard Claude Code&#x2F;Codex etc agents. - We have grown revenue 100% in 6 months at one company powered by agents. - We have won cases in arbitration managed 100% by Tico run by agents. How we make money? Tico is 100% free and open source. You can pay us for hosting and some tools, but these are mostly for convenience. Because we are experts at making companies more autonomous, our main offer is a fractional Chief AI Officer option for teams, where we will run this for them at transparent low pricing (compared to hiring). Happy 2027! We think it will be a year of autonomous organizations, happy to keep learning with everyone.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tico.dev/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51149719",
+    "createdAt": "2027-01-01T18:23:37.355Z"
+  },
+  {
+    "slug": "breakpoint-can-you-break-this-ai-with-prompt-injection-hn",
+    "title": "Breakpoint – Can you break this AI with prompt injection?",
+    "shortDescription": "Breakpoint is a prompt-injection honeypot and classifier sandbox. You try to trick the AI, and the classifier tries to catch the attempt. P…",
+    "fullDescription": "Breakpoint is a prompt-injection honeypot and classifier sandbox. You try to trick the AI, and the classifier tries to catch the attempt. Prompts you submit are logged, so don&#x27;t enter anything private. I&#x27;d love to hear what got past it, and where the classifier flagged something harmless. Also the Daily challenge is up see if you can break it\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://trybreakpoint.vercel.app/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51149686",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "build-a-live-job-index-from-company-career-websites-hn",
+    "title": "Build a live job index from company career websites",
+    "shortDescription": "I have built Recuity to simplify collecting and maintaining jobs form company career websites. It works with both ATS and custom built care…",
+    "fullDescription": "I have built Recuity to simplify collecting and maintaining jobs form company career websites. It works with both ATS and custom built career website. You just need to pass the main website url and will start tracking jobs from it. My aim is to give same flexibility to any one as if they are building and operating their own crawler but without having to build or maintain the infra. The jobs are accessible through API, bulk export or embeddable search widget. I&#x27;d love your feedback.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://recuity.ai/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51149361",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "agent-flows-that-make-ai-work-more-predictable-hn",
+    "title": "Agent flows that make AI work more predictable",
+    "shortDescription": "Проект «Agent flows that make AI work more predictable», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Agent flows that make AI work more predictable», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/dockazor/agent-presets",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51148539",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "netsentinel-my-network-dropped-every-minute-so-i-built-this-tool-hn",
+    "title": "NetSentinel – my network dropped every minute, so I built this tool",
+    "shortDescription": "My network got dropped in down state once every minute. I could not find any free tool that gave me all the info to find the culprit so I b…",
+    "fullDescription": "My network got dropped in down state once every minute. I could not find any free tool that gave me all the info to find the culprit so I build the tool myself. Reason was a Nest router I used as a speaker in my Deco network, the root bridge election did kill my network. Now 8 months later the tool have just grown and grown. Free open source. I used AI as a coder and sparring partner. The end tool have zero AI requirements.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/ossianericson/netsentinel",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51148136",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "tokencap-budget-caps-and-cache-for-ai-api-costs-hn",
+    "title": "TokenCap – budget caps and cache for AI API costs",
+    "shortDescription": "Проект «TokenCap – budget caps and cache for AI API costs», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «TokenCap – budget caps and cache for AI API costs», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://tokencap.omidahn.workers.dev/demo",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51148127",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "subsurfacebench-300-tests-of-what-ai-can-infer-before-you-dig-hn",
+    "title": "SubsurfaceBench – 300 tests of what AI can infer before you dig",
+    "shortDescription": "Проект «SubsurfaceBench – 300 tests of what AI can infer before you dig», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «SubsurfaceBench – 300 tests of what AI can infer before you dig», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/badgerbees/SubsurfaceBench",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51147862",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "nano-neural-chess-a-25-kb-chess-model-with-no-search-hn",
+    "title": "Nano neural chess – a 25 KB chess model with no search",
+    "shortDescription": "Spent a week training the tiniest chess models that match typical human perf (elo 1400, 1800 and 2100). To my knowledge, these are the smal…",
+    "fullDescription": "Spent a week training the tiniest chess models that match typical human perf (elo 1400, 1800 and 2100). To my knowledge, these are the smallest (25KB for 1400ELO) no search, no rules, plain neural net chess models in the world.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://dasatomic.com/ai/2027/01/01/nano-neural-chess.html",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51147716",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "cogore-free-open-source-platform-to-learn-llm-pretraining-hn",
+    "title": "Cogore – Free, open source platform to learn LLM pretraining",
+    "shortDescription": "Cogore started a few months ago as a side project for practicing backend and ML system design interviews. When Anthropic announced that its…",
+    "fullDescription": "Cogore started a few months ago as a side project for practicing backend and ML system design interviews. When Anthropic announced that its next Opus model would block pretraining research, I shifted the focus to learning pretraining engineering from scratch, alongside a few other career paths. The course is based on papers and other public materials as well as my experience in ml and applied ai. The project is completely free and is licensed under MIT. My goal is to create a platform to learn and practice commercially relevant engineering knowledge. It already includes a ton of interactive exercises. Would love to hear any feedback!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://cogore.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51147000",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "old-habits-habits-from-windows-but-on-mac-hn",
+    "title": "Old Habits – Habits from Windows but on Mac",
+    "shortDescription": "Okay so TLDR: I&#x27;ve been a Windows user for 16 years, I was forced to switch to macOS (more or less), ever since I&#x27;ve been fightin…",
+    "fullDescription": "Okay so TLDR: I&#x27;ve been a Windows user for 16 years, I was forced to switch to macOS (more or less), ever since I&#x27;ve been fighting apps and patching them in order to do what I was used to on Windows, till eventually I got pissed off and built my own thing who now does the classic stuff like actually quitting the app when you click the red button, or the Finder having an address bar you can use like on Windows, stuff like cutting files and folders and pasting them somewhere else. To be fair, it&#x27;s been rough cause i&#x27;ve been using like 4 different apps to do everything, but in the time of using those and patching them, I&#x27;ve learned what makes them trip and fail in doing what they&#x27;re supposed to do, and put it all in this app (code is from scratch), then made it opensource)). And yes, the code is written by AI.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/thtsdaniel/old-habits",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51146901",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "walk-inside-an-image-in-real-time-with-wasd-and-mouse-hn",
+    "title": "Walk inside an image in real time with WASD and mouse",
+    "shortDescription": "Проект «Walk inside an image in real time with WASD and mouse», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Walk inside an image in real time with WASD and mouse», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://thecreativestudio.live/ai-world-generator",
+    "category": "other",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51145685",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "umberwatch-see-what-ai-desktop-apps-sent-from-your-machine-hn",
+    "title": "Umberwatch – see what AI desktop apps sent from your machine",
+    "shortDescription": "Проект «Umberwatch – see what AI desktop apps sent from your machine», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Umberwatch – see what AI desktop apps sent from your machine», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/zerotrustiq/umberwatch/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51145126",
+    "createdAt": "2027-01-01T18:23:37.356Z"
+  },
+  {
+    "slug": "f1-news-hn-style-site-for-f1-fans-hn",
+    "title": "F1 News – HN Style Site for F1 Fans",
+    "shortDescription": "I&#x27;m a big F1 fan and having fun creating &quot;news&quot; sites where agents can do daily content discovery (see https:&#x2F;&#x2F;tra…",
+    "fullDescription": "I&#x27;m a big F1 fan and having fun creating &quot;news&quot; sites where agents can do daily content discovery (see https:&#x2F;&#x2F;tradernews.fyi , https:&#x2F;&#x2F;mlnews.fyi , and https:&#x2F;&#x2F;venturenews.fyi ). F1 News ( https:&#x2F;&#x2F;f1news.fyi&#x2F; ) is for F1. I built it because I have frustrations with the current places to get F1 news. You can Google &quot;F1 news&quot; and you get sites with load of ads creating click bait stories. You can go to Reddit (r&#x2F;formula1, r&#x2F;F1Discussions) which are both good but tend to focus on high level content - race results, etc. A bit like tech companies, F1 teams often release interesting blog posts, or tech companies working with F1 teams blog about their work together. Additionally, there are a bunch of technically minded writers on Substack&#x2F;with blogs, etc. These sources often get ignored by the main places to get F1 news + are fiddly to keep track of yourself. My aim with F1 News is to get agents to do that leg work for me and let me quickly see if there&#x27;s anything interesting. I also use agents to build content which is not easily available - for example full transcripts between race engineers and drivers. They are available on YouTube but not in skim-able text format. You can read them in the &quot;side panel&quot; on the site - e.g. https:&#x2F;&#x2F;f1news.fyi&#x2F;?rdrv=HAD&amp;round=23 . It&#x27;s interesting to note how little drivers talk in general. I&#x27;m interested in feedback on the type of content that might be interesting + the design of the site. I have tried to improve things since I launched ML News based off of comments ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50962553 ). Thanks for taking a look.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://f1news.fyi/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51145040",
+    "createdAt": "2027-01-01T18:23:37.357Z"
+  },
+  {
     "slug": "ai-jailbreak-github",
     "title": "ai-jailbreak",
     "shortDescription": "AI越狱 案例集：Grok2 等模型越狱 Prompt 实例与中文讲解，按模型归档。",
