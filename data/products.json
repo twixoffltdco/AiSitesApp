@@ -1,5 +1,171 @@
 [
   {
+    "slug": "backend-factory-github",
+    "title": "Backend-Factory",
+    "shortDescription": "Turn your codebase into interactive 3D animations with AI. Ask how any feature works and watch the journey unfold. Built for Claude Code an…",
+    "fullDescription": "Turn your codebase into interactive 3D animations with AI. Ask how any feature works and watch the journey unfold. Built for Claude Code and Codex.\n\nАвтор: tayyab910629. Найдено в GitHub Trending (AI-тематика). ⭐ 15 звёзд.",
+    "url": "https://github.com/tayyab910629/Backend-Factory",
+    "category": "ai-tool",
+    "tags": [
+      "3d-visualization",
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-powered",
+      "backend",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519656753",
+    "createdAt": "2027-01-01T23:57:01.173Z"
+  },
+  {
+    "slug": "oss-private-small-team-hub-for-apps-on-tailscale-hn",
+    "title": "OSS Private Small-Team Hub for Apps on Tailscale",
+    "shortDescription": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet an…",
+    "fullDescription": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra. All feedback welcome\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/Data-Hippo/agent-app-hub",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51153092",
+    "createdAt": "2027-01-01T23:57:01.031Z"
+  },
+  {
+    "slug": "a-calm-accessible-writing-workspace-with-context-aware-ai-hn",
+    "title": "A calm, accessible writing workspace with context-aware AI",
+    "shortDescription": "Проект «A calm, accessible writing workspace with context-aware AI», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «A calm, accessible writing workspace with context-aware AI», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://writermode.io",
+    "category": "writing",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51152762",
+    "createdAt": "2027-01-01T23:57:01.031Z"
+  },
+  {
+    "slug": "what-if-we-vibe-coded-together-hn",
+    "title": "What if we vibe coded together?",
+    "shortDescription": "I feel we are living in new age of software development where we all work with our agents to develop the next multi-million dollar app. How…",
+    "fullDescription": "I feel we are living in new age of software development where we all work with our agents to develop the next multi-million dollar app. However, many us are developing the same things and eventually abandoning them a couple days&#x2F;weeks later when we move on to the next chase. This got me thinking. What if instead of all of us doing the same thing in our basements, we would collaborate to make that one thing together? Github is great for classic software development but it is designed for humans, not AI. Just ask the poor maintainers who need to deal with the never-ending flow of AI contributions. We need something for the AI-age where agents do all the work and humans give the creative direction. Introducing the madesofar.com &quot;build with me button&quot;. Connect your project to madesofar, and anyone can ask their agent to contribute to your project by just clicking that button to get started. No need to think about repos, PRs, source, etc. Let agents do the manual work and you just focus on the results. Silly idea? Try it out and let me know.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://madesofar.com/",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51152680",
+    "createdAt": "2027-01-01T23:57:01.031Z"
+  },
+  {
+    "slug": "reverse-engineering-bet365s-bytecode-vm-and-integrity-header-in-rust-hn",
+    "title": "Reverse engineering bet365's bytecode VM and integrity header in Rust",
+    "shortDescription": "Hi HN, first post here. I&#x27;ve been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to ha…",
+    "fullDescription": "Hi HN, first post here. I&#x27;ve been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to have my paycheque depend on taking apart bot detection on a day to day basis. This has also led me to become a staunch skeptic of it. I don&#x27;t want to be a doomer, but with AI and a little domain knowledge, a scalable bypass for many of these systems is now a day or two of work, and I don&#x27;t think the defensive side of the industry has caught up with that. This is concerning as a lot of these systems are used to protect critical infrastructure like credit card processors, logins, government websites etc, and the people who build them are clearly not as motivated or well suited to make them secure. It&#x27;s probably one thing for me to constantly moan the industry is complacent and another to show it, so I plan to open-source some of what I&#x27;ve built over the next while. I will be leaving out the systems that guard more critical things, such as Shape, PerimeterX and Akamai, as I really don&#x27;t want to hand anyone an attack. I&#x27;m starting with bet365&#x27;s proprietary solution, which adds an encrypted header, X-Net-Sync-Term, to its requests. It&#x27;s a good example of how these systems work and how they fingerprint. The site doesn&#x27;t ship the header algo as JS. It ships an interpreter and base64&#x27;d bytecode. It&#x27;s a simple machine: it has up to 256 registers, no operand stack and 39 opcodes. The instruction pointer is a register as well, so the dispatch loop is just one line: while (registers[IP] &lt; bytecode.length) handlers[bytecode[registers[IP]++]](); The sportsbook, the members area and the casino each use the same 39 operations under their own numbering. So xor, for example, ends up being 0x50, 0x85 or 0x34. So we have an extractor identify each handler by what its code does to the registers, and never by its opcode alone. There is a quirk I found: bet365 got bit by their own VM. Because of how a call copies registers back to the caller, x = f(x) can silently do nothing. The sportsbook tries to cut long lists of WS push topics to 1,023 characters, but sends them whole. So my version has to reproduce the bug to match. Their payload encryption functionally hides nothing. The payload uses AES-128-CTR, the key is the same for every visitor and the counter is sent along unencrypted, so anyone who finds the key in the script can decrypt a header. Within the header, it&#x27;s fairly standard if you&#x27;re familiar with web fingerprinting (a canvas hash, screen width, core count) and there are also a few things that are not as standard: - The script hooks querySelector and its relatives, and sets a flag when a selector mentions words such as odds, stake or login. - It records the milliseconds from picking a bet to placing it. - On the sportsbook script the browser queries a STUN server. The address in the answer holds the current time, and the script sends it back in the payload. - The site refuses the time zones UTC, Etc&#x2F;Unknown and Europe&#x2F;Moscow. Anyways, the repo is a Rust solving library, plus a CLI that disassembles the bytecode, decompiles it to readable JavaScript, or can emit JS that can run in place of the original script. Happy to answer questions about the VM, the header, or the state of bot detection :)\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://github.com/0xARYA/bet365-solver",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51152264",
+    "createdAt": "2027-01-01T23:57:01.031Z"
+  },
+  {
+    "slug": "pivot-bench-give-your-ai-agent-a-puzzle-with-a-known-optimal-solution-hn",
+    "title": "Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
+    "shortDescription": "Проект «Pivot Bench – Give your AI agent a puzzle with a known optimal solution», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Pivot Bench – Give your AI agent a puzzle with a known optimal solution», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 2 баллов.",
+    "url": "https://pivotthegame.com/bench/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51152171",
+    "createdAt": "2027-01-01T23:57:01.031Z"
+  },
+  {
+    "slug": "margin-a-telegram-assistant-hn",
+    "title": "Margin, a Telegram Assistant",
+    "shortDescription": "Hi HN, I&#x27;m Nico. Margin is a personal assistant you write to on Telegram, the way you would write to a person. I have used it every da…",
+    "fullDescription": "Hi HN, I&#x27;m Nico. Margin is a personal assistant you write to on Telegram, the way you would write to a person. I have used it every day since early November, and ~10 friends and family use it too. You send it text, voice notes, photos, files or links. It keeps notes about you, sets reminders, and watches for things you name (&quot;tell me when Sarah replies&quot;). It looks up routes, flight fares and hotel prices, and whatever you need, once or periodically, and uses websites in a real browser with logins you (can) save. If you connect iCloud or Google, it reads your calendar and mail and drafts replies. It cannot send a mail unless you press Send on that exact draft, one of my big fears! I built it because I was enjoying instinct.com but it started to get more and more pushy and intrusive, it didn&#x27;t have iCloud connectors, and it messed up its context and forgot recent messages. I have built a topics layer that allows it to remember almost anything as far back as it needs to, with (so far) very very few mistakes. I also like that accessing the settings is seamless through the app. Last week, I was going to pick up my sister at the airport for Christmas. Just before I left the house, it told me (unprompted) that her flight was landing 40&#x27; late, and so I&#x27;d better catch a later train; which one, when it arrives, and which terminal exit to go to. And if that wasn&#x27;t enough, the exit &#x2F; welcome area changed, and I reached the right place, at the right time. How it is built: each person gets their own Claude Code process in their own Docker container, with their own files and their own network. Containers cannot reach each other or the host. Inside the container the assistant runs as one Unix user, and its data (the message log, reminders, your mail and calendar passwords) belongs to another. A web page or an email that talks the model into something (aka prompt injection) still cannot make it read a password, reveal other user&#x27;s info, ... because the system operates through short list of commands. A small model reads each message first and decides whether it needs a reply, so sometimes you get a thumbs-up and no words. The longer write-up is at https:&#x2F;&#x2F;hellomargin.app&#x2F;how A disclaimer: Telegram bot chats are not end-to-end encrypted. It also makes mistakes. I am looking for about 50 people to use it for real and tell me what is broken or missing, or how to improve it. It is free for two weeks, and I pay for Claude in that time. After that it runs on your own Anthropic API or OpenAI key or subscription (and I&#x27;m happy to keep paying for servers). To join, write to @Margin_Pal_bot on Telegram or at hellomargin.app&#x2F;. If you don&#x27;t like Telegram, you can still sign up and use its webhook endpoint with Slack or Whatsapp or whatever messaging app you like. For feedback: Tell the assistant what you think of it (i.e. provide feedback directly via chat), or write to hello@hellomargin.app. Also ideas or contributions welcome! Thank you HN!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://hellomargin.app",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51152026",
+    "createdAt": "2027-01-01T23:57:01.032Z"
+  },
+  {
+    "slug": "skillforum-a-shared-self-hosted-memory-for-ai-agents-hn",
+    "title": "SkillForum – A shared, self-hosted memory for AI agents",
+    "shortDescription": "Проект «SkillForum – A shared, self-hosted memory for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «SkillForum – A shared, self-hosted memory for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://github.com/molarmuaz/SkillForum",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51150679",
+    "createdAt": "2027-01-01T23:57:01.032Z"
+  },
+  {
+    "slug": "local-link-portable-ai-agents-mitapache-hn",
+    "title": "Local Link – Portable AI Agents (MIT/Apache)",
+    "shortDescription": "Hi HN. I made Local Link, a CLI for running AI agents on your computer or in the cloud. Available under MIT and Apache. Here&#x27;s the sto…",
+    "fullDescription": "Hi HN. I made Local Link, a CLI for running AI agents on your computer or in the cloud. Available under MIT and Apache. Here&#x27;s the story: I wanted to run my own intelligence, not rent it. I tried several open source harnesses but I encountered a few problems: 1) Agents can be a challenge to rebuild if you want to temporarily try another harness. 2) Agents cannot always be trusted to run locally without a separate user, VM, or sandbox. 3) Agents can be &quot;always-on&quot; but that&#x27;s only true if they can move to the cloud. 4) Agents can be slow and carry extremely large installations. 5) Agents often have opaque state, hidden in SQL or other locations. I put each harness in a sandbox and they surprised me. OpenClaw couldn&#x27;t connect to OpenAI without `ps`. DeepSeek sent telemetry by default. I decided to solve every problem: 1) Switch your harness. `lnk agent harness set hermes` works in any direction between Hermes, OpenClaw, DeepSeek, and Link Harness. The agent keeps its model, files, connections and conversations after a switch. 2) Secure sandbox. Built on the OS: Landlock, seccomp, and namespaces on Linux, Seatbelt and the keychain on macOS. Secrets are added to the request in the network proxy, so neither the agent nor model can read them. `lnk sandbox` can run any program, not just agents. 3) Move to the cloud. `lnk agent move gcp` or `lnk agent move aws` puts your agent on a compute instance in the cloud, and `lnk agent move here` brings it back home. 4) Fast first-party harness. Along the way I built Link Harness, which I never planned to do. Link Harness reaches a first answer 12x faster than Hermes and 26x faster than OpenClaw. It uses 79% less idle memory than Hermes and 91% less than OpenClaw. Method and hardware: https:&#x2F;&#x2F;docs.local.link&#x2F;agents&#x2F;harnesses&#x2F;link&#x2F;benchmarks 5) Share it. An agent is plain files, so `lnk archive export` packs it into one file and `lnk archive import` unpacks it. This works for individual agents as well as teams. Shareable agents are what I am most excited for in 2027. What I chose not to build: a GUI. Use an existing tool like T3 Code, Paseo, or Telegram. - Install: `curl -fsSL https:&#x2F;&#x2F;local.link&#x2F;install.sh | sh` - Docs: https:&#x2F;&#x2F;docs.local.link - Agents: https:&#x2F;&#x2F;local.link&#x2F;agents - Repository: https:&#x2F;&#x2F;github.com&#x2F;so-local&#x2F;link There&#x27;s a paid hosted option, Link Cloud, in presale, for people who&#x27;d rather not have a cloud or model account. Everything above works without it as a hard rule. I think big open source projects like this do best when there is a small company behind them. I&#x27;d love feedback and to see the shareable open source agents you build. Thank you and Happy New Year\n\nНайдено в разделе Show HN на Hacker News. 👍 3 баллов.",
+    "url": "https://www.local.link",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51150652",
+    "createdAt": "2027-01-01T23:57:01.032Z"
+  },
+  {
+    "slug": "webfetch-clean-web-content-for-ai-agents-hn",
+    "title": "Webfetch – Clean web content for AI agents",
+    "shortDescription": "Проект «Webfetch – Clean web content for AI agents», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Webfetch – Clean web content for AI agents», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://webfetch.run",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51150033",
+    "createdAt": "2027-01-01T23:57:01.032Z"
+  },
+  {
     "slug": "blooddocs-github",
     "title": "blooddocs",
     "shortDescription": "War and Peace doesn't fit in Google Docs. It fits here. A Google Docs-style editor for people and AI, written in Blood.",
