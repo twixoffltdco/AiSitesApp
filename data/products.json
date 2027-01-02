@@ -1,5 +1,233 @@
 [
   {
+    "slug": "ai-agent-tool-calling-github-2",
+    "title": "ai-agent-tool-calling",
+    "shortDescription": "Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with z…",
+    "fullDescription": "Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with zero-dependency Node.js workspace baseline diagnostics.\n\nАвтор: operativegascalm. Найдено в GitHub Trending (AI-тематика). ⭐ 36 звёзд.",
+    "url": "https://skills.sh/operativegascalm/ai-agent-tool-calling",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519841096",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "langgraph-rag-workflows-github-2",
+    "title": "langgraph-rag-workflows",
+    "shortDescription": "Stateful Agent Orchestration, LangGraph & Hybrid RAG Pipelines",
+    "fullDescription": "Stateful Agent Orchestration, LangGraph & Hybrid RAG Pipelines\n\nАвтор: DustArrowStable. Найдено в GitHub Trending (AI-тематика). ⭐ 26 звёзд.",
+    "url": "https://skills.sh/DustArrowStable/langgraph-rag-workflows",
+    "category": "productivity",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519833475",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "vllm-langgraph-agent-mesh-github-2",
+    "title": "vllm-langgraph-agent-mesh",
+    "shortDescription": "Self-Hosted vLLM Inference with LangGraph Stateful Agent Topologies — production Agent Skills (vllm, langgraph, llm, ai, rag) with zero-dep…",
+    "fullDescription": "Self-Hosted vLLM Inference with LangGraph Stateful Agent Topologies — production Agent Skills (vllm, langgraph, llm, ai, rag) with zero-dependency Node.js workspace baseline diagnostics.\n\nАвтор: shieldpikemanclamp. Найдено в GitHub Trending (AI-тематика). ⭐ 23 звёзд.",
+    "url": "https://skills.sh/shieldpikemanclamp/vllm-langgraph-agent-mesh",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519848212",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "openai-gemini-multimodal-github-2",
+    "title": "openai-gemini-multimodal",
+    "shortDescription": "Multimodal LLM Pipelines across OpenAI Responses API & Google Gemini — curated by Ronin Breaker (@RoninBreaker) covering openai, gemini, ve…",
+    "fullDescription": "Multimodal LLM Pipelines across OpenAI Responses API & Google Gemini — curated by Ronin Breaker (@RoninBreaker) covering openai, gemini, vercel-ai-sdk, ai.\n\nАвтор: RoninBreaker. Найдено в GitHub Trending (AI-тематика). ⭐ 23 звёзд.",
+    "url": "https://skills.sh/RoninBreaker/openai-gemini-multimodal",
+    "category": "developer",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519833238",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "python-rag-vector-search-github",
+    "title": "python-rag-vector-search",
+    "shortDescription": "Production Hybrid Search, Embeddings, RAG & Vector Database Indexing — production Agent Skills (rag, vector-database, langchain-kit, langch…",
+    "fullDescription": "Production Hybrid Search, Embeddings, RAG & Vector Database Indexing — production Agent Skills (rag, vector-database, langchain-kit, langchain, python) with zero-dependency Node.js workspace baseline diagnostics.\n\nАвтор: MuseumGeninSubway. Найдено в GitHub Trending (AI-тематика). ⭐ 21 звёзд.",
+    "url": "https://skills.sh/MuseumGeninSubway/python-rag-vector-search",
+    "category": "ai-tool",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1519849348",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "nv-unlock-view-github",
+    "title": "NV-Unlock-View",
+    "shortDescription": "1-click bootable USB creator/updater (zero scripts/CMD), live GPU unlock viewer + Tensor benchmark & AI/CUDA optimizer for nv-uefi-unlocker",
+    "fullDescription": "1-click bootable USB creator/updater (zero scripts/CMD), live GPU unlock viewer + Tensor benchmark & AI/CUDA optimizer for nv-uefi-unlocker\n\nАвтор: Doc-Brown33. Найдено в GitHub Trending (AI-тематика). ⭐ 5 звёзд.",
+    "url": "https://github.com/Doc-Brown33/NV-Unlock-View",
+    "category": "developer",
+    "tags": [
+      "ai",
+      "benchmark",
+      "bootable-usb",
+      "cuda",
+      "gpu",
+      "nv-uefi-unlocker",
+      "github",
+      "open-source"
+    ],
+    "image": "/images/placeholder-github.svg",
+    "source": "github",
+    "sourceId": "1520654370",
+    "createdAt": "2027-01-02T12:31:39.348Z"
+  },
+  {
+    "slug": "switchboard-get-the-bang-for-ur-buck-with-ai-subscriptions-hn",
+    "title": "Switchboard (get the bang for ur buck with AI subscriptions)",
+    "shortDescription": "happy new year hn community! am new here but wanted to share something fun my neighbor and i built after spending a very sf jan 1 complaini…",
+    "fullDescription": "happy new year hn community! am new here but wanted to share something fun my neighbor and i built after spending a very sf jan 1 complaining about hitting usage limits when we were building over the holidays. naturally, we had to build something to help us make the most of our ai subscriptions and gsd. ft switchboard • auto-switch accounts before you hit a limit • hand off chats between claude code &#x2F; codex &#x2F; cursor • track spend + let auto-optimize (beta) pick the right models for each task to make the same subscriptions go even farther try it out!\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/switchboard2027/switchboard",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51158509",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
+    "slug": "bloodright-a-browser-test-driver-that-checks-the-click-was-saved-hn",
+    "title": "Bloodright, a browser test driver that checks the click was saved",
+    "shortDescription": "Проект «Bloodright, a browser test driver that checks the click was saved», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Bloodright, a browser test driver that checks the click was saved», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/test-zeus-ai/bloodright",
+    "category": "developer",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51157869",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
+    "slug": "snaipr-trying-to-bring-some-order-to-llm-research-hn",
+    "title": "Snaipr – trying to bring some order to LLM research",
+    "shortDescription": "Lately I was looking for some papers on analogical transfer across domains in LLM, and meanwhile I understood how hard it is to get an over…",
+    "fullDescription": "Lately I was looking for some papers on analogical transfer across domains in LLM, and meanwhile I understood how hard it is to get an overall view for a single topic and in general, even with AI tools So during these Christmas holidays I started to build Snaipr. The idea is to collect and analyze papers, connect theme with the each other, summarize theme, report the contradictions and the open questions and track where the research is going. While I was building it I also started to think that it can help to understand what will come in future. It is just a first version and it is a work in progress. I would really appreciate some feedback, inculding critical feedback, from people who follow the research or who are just trying to figure it out how do you stay updated with this stuff? Do you think a tool like this could be useful?\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://snaipr.com/",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51157584",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
+    "slug": "petcall-turn-a-spare-ipadphone-into-an-on-device-ai-pet-monitor-hn",
+    "title": "PetCall – Turn a spare iPad/phone into an on-device AI pet monitor",
+    "shortDescription": "Проект «PetCall – Turn a spare iPad/phone into an on-device AI pet monitor», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «PetCall – Turn a spare iPad/phone into an on-device AI pet monitor», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://orangestudiogo.pages.dev/petcall",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51157014",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
+    "slug": "quasnooze-is-a-local-first-ai-assistant-that-verifies-its-actions-hn",
+    "title": "Quasnooze is a local-first AI assistant that verifies its actions",
+    "shortDescription": "Проект «Quasnooze is a local-first AI assistant that verifies its actions», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Quasnooze is a local-first AI assistant that verifies its actions», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/RANJITHROSAN17/Quasnooze",
+    "category": "chatbot",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51156975",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
+    "slug": "anti-slop-rules-for-ai-coding-agents-to-filter-low-quality-ui-and-code-hn",
+    "title": "Anti-Slop, Rules for AI coding agents to filter low-quality UI and code",
+    "shortDescription": "Проект «Anti-Slop, Rules for AI coding agents to filter low-quality UI and code», опубликован сообществом Hacker News.",
+    "fullDescription": "Проект «Anti-Slop, Rules for AI coding agents to filter low-quality UI and code», опубликован сообществом Hacker News.\n\nНайдено в разделе Show HN на Hacker News. 👍 1 баллов.",
+    "url": "https://github.com/miqdadbadjuber/anti-slop",
+    "category": "ai-tool",
+    "tags": [
+      "hacker-news",
+      "show-hn"
+    ],
+    "image": "/images/placeholder-hn.svg",
+    "source": "hackernews",
+    "sourceId": "51156897",
+    "createdAt": "2027-01-02T12:31:40.820Z"
+  },
+  {
     "slug": "ai-agent-tool-calling-github",
     "title": "ai-agent-tool-calling",
     "shortDescription": "Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with z…",
